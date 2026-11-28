@@ -1,0 +1,694 @@
+{
+ "spec": "TS 36.300",
+ "version": "19.2.0",
+ "topics": [
+  {
+   "id": "network-slicing",
+   "title": "Network Slicing",
+   "summary": "E-UTRA support for network slicing with the 5GC.",
+   "clauses": [
+    "24.6"
+   ],
+   "related": [
+    "qos"
+   ]
+  },
+  {
+   "id": "ims-voice",
+   "title": "IMS Voice",
+   "summary": "E-UTRAN support for IMS and MMTEL voice and video.",
+   "clauses": [
+    "23.1.1",
+    "23.15.1",
+    "23.15.2",
+    "23.15.3"
+   ],
+   "related": [
+    "eps-interworking"
+   ]
+  },
+  {
+   "id": "eps-interworking",
+   "title": "EPS Interworking",
+   "summary": "E-UTRAN inter-RAT mobility and operation with the 5GC.",
+   "clauses": [
+    "10.2.0",
+    "10.2.1",
+    "10.2.2",
+    "10.2.2a",
+    "10.2.2b",
+    "10.2.2c",
+    "10.2.3",
+    "10.2.4",
+    "10.2.5",
+    "10.2.6",
+    "10.2.7",
+    "10.3.1",
+    "10.3.2",
+    "10.3.3",
+    "24.1",
+    "24.2.1",
+    "24.2.2",
+    "24.3",
+    "24.4",
+    "24.5",
+    "24.9"
+   ],
+   "related": [
+    "ims-voice"
+   ]
+  },
+  {
+   "id": "qos",
+   "title": "QoS",
+   "summary": "LTE bearer architecture and QoS treatment.",
+   "clauses": [
+    "13.0",
+    "13.1",
+    "13.2",
+    "13.3"
+   ],
+   "related": [
+    "network-slicing"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks",
+   "title": "Non-Terrestrial Networks",
+   "summary": "E-UTRAN support and architecture for satellite access.",
+   "clauses": [
+    "4.12",
+    "23.21.1",
+    "23.21.2",
+    "23.21.3",
+    "23.21.4",
+    "23.21.5",
+    "23.21.6",
+    "23.21.7",
+    "23.21.8",
+    "23.21.9",
+    "23.21.10",
+    "P"
+   ],
+   "related": [
+    "cellular-iot",
+    "ue-power-saving"
+   ]
+  },
+  {
+   "id": "cellular-iot",
+   "title": "Cellular Iot",
+   "summary": "LTE and NB-IoT support for low-complexity devices, enhanced coverage and early data.",
+   "clauses": [
+    "4.10",
+    "5.5a",
+    "7.3a.1",
+    "7.3a.2",
+    "7.3a.3",
+    "7.3b.1",
+    "7.3b.2",
+    "7.3b.3",
+    "7.3c.1",
+    "7.3c.2",
+    "7.3c.3",
+    "7.3d.1",
+    "7.3d.2",
+    "7.3d.3",
+    "7.3d.4",
+    "23.7",
+    "23.7a",
+    "23.7b"
+   ],
+   "related": [
+    "non-terrestrial-networks",
+    "ue-power-saving"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover",
+   "title": "Mobility in RRC_CONNECTED",
+   "summary": "Intra-E-UTRAN mobility and handover.",
+   "clauses": [
+    "10.0",
+    "10.1.0",
+    "10.1.1",
+    "10.1.2.0",
+    "10.1.2.1",
+    "10.1.2.1a",
+    "10.1.2.2",
+    "10.1.2.3",
+    "10.1.2.7",
+    "10.1.2.8",
+    "10.1.2.9",
+    "10.1.2.10",
+    "10.1.3",
+    "10.1.4",
+    "10.1.5",
+    "10.1.6",
+    "10.1.7",
+    "10.1.8",
+    "10.1.8a",
+    "10.1.9"
+   ],
+   "related": [
+    "mobility-measurements",
+    "mobility-overview-and-idle-inactive"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation",
+   "summary": "LTE carrier aggregation configuration and operation.",
+   "clauses": [
+    "5.5.0",
+    "5.5.1",
+    "6.4",
+    "7.5",
+    "11.2",
+    "J.1"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "ue-power-saving",
+   "title": "UE Power Saving",
+   "summary": "LTE connected-mode DRX and UE power optimization.",
+   "clauses": [
+    "12",
+    "16.3"
+   ],
+   "related": [
+    "non-terrestrial-networks",
+    "cellular-iot",
+    "paging"
+   ]
+  },
+  {
+   "id": "nr-sidelink-communication",
+   "title": "NR Sidelink Communication",
+   "summary": "E-UTRAN control of NR sidelink communication.",
+   "clauses": [
+    "23.19"
+   ],
+   "related": [
+    "lte-sidelink-communication"
+   ]
+  },
+  {
+   "id": "lte-sidelink-communication",
+   "title": "LTE Sidelink Communication",
+   "summary": "E-UTRA ProSe and V2X sidelink operation.",
+   "clauses": [
+    "5.6.0",
+    "5.6.1",
+    "5.6.2",
+    "5.6.3",
+    "5.6.4",
+    "5.6.5",
+    "5.6.6",
+    "8.3",
+    "23.10.1",
+    "23.10.2",
+    "23.10.3",
+    "23.10.4",
+    "23.11.1",
+    "23.11.2",
+    "23.11.3",
+    "23.14.1",
+    "N.1"
+   ],
+   "related": [
+    "nr-sidelink-communication"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity",
+   "title": "Multi-Radio Dual Connectivity",
+   "summary": "LTE dual connectivity architecture and procedures.",
+   "clauses": [
+    "4.9.1",
+    "4.9.2",
+    "4.9.3",
+    "6.5",
+    "7.6",
+    "M.1",
+    "M.2"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "overall-architecture-and-interfaces",
+   "title": "Overall Architecture and Interfaces",
+   "summary": "E-UTRAN architecture, radio protocol stack, NAS overview and S1/X2 interfaces.",
+   "clauses": [
+    "4.0",
+    "4.1",
+    "4.3.0",
+    "4.3.1",
+    "4.3.2",
+    "4.4",
+    "4.5",
+    "4.6.1",
+    "4.6.2",
+    "4.6.3",
+    "4.6.5",
+    "4.6.6",
+    "4.7.1",
+    "4.7.2",
+    "4.7.3",
+    "4.7.4",
+    "4.7.5",
+    "4.7.6",
+    "4.7.7",
+    "4.8.1",
+    "4.8.2",
+    "4.8.3",
+    "4.11",
+    "19.1",
+    "19.2.0",
+    "19.2.1",
+    "19.2.2",
+    "20.1",
+    "20.1.1",
+    "20.2.0",
+    "20.2.1",
+    "20.2.2",
+    "A",
+    "A.1",
+    "A.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "physical-layer",
+   "title": "Physical Layer",
+   "summary": "E-UTRA transmission schemes, channel structure and physical layer operation.",
+   "clauses": [
+    "5.0",
+    "5.1.1",
+    "5.1.1a",
+    "5.1.2",
+    "5.1.3",
+    "5.1.4",
+    "5.1.4a",
+    "5.1.5",
+    "5.1.5a",
+    "5.1.6",
+    "5.1.7",
+    "5.1.8",
+    "5.1.9",
+    "5.1.10",
+    "5.1.11",
+    "5.2.1",
+    "5.2.1a",
+    "5.2.2",
+    "5.2.3",
+    "5.2.3a",
+    "5.2.4",
+    "5.2.4a",
+    "5.2.5",
+    "5.2.5a",
+    "5.2.6",
+    "5.2.7",
+    "5.2.8",
+    "5.3.0",
+    "5.3.1",
+    "5.3.1a",
+    "5.4",
+    "5.7.0",
+    "5.7.1",
+    "5.7.2",
+    "5.8",
+    "5.9"
+   ],
+   "related": []
+  },
+  {
+   "id": "layer2-overview-and-sublayers",
+   "title": "Layer 2 Overview and Sublayers",
+   "summary": "E-UTRA MAC, RLC and PDCP architecture and operation.",
+   "clauses": [
+    "6.0",
+    "6.1.0",
+    "6.1.1",
+    "6.1.2",
+    "6.1.3",
+    "6.2.0",
+    "6.2.1",
+    "6.2.2",
+    "6.3.0",
+    "6.3.1",
+    "6.3.2",
+    "B",
+    "B.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "rrc-services-and-states",
+   "title": "RRC Services and States",
+   "summary": "E-UTRA RRC functions, services, states and NAS transport.",
+   "clauses": [
+    "7.0",
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.7"
+   ],
+   "related": []
+  },
+  {
+   "id": "system-information-and-access-control",
+   "title": "System Information and Access Control",
+   "summary": "E-UTRA system information and access control.",
+   "clauses": [
+    "7.4",
+    "24.7"
+   ],
+   "related": []
+  },
+  {
+   "id": "identities",
+   "title": "Identities",
+   "summary": "E-UTRAN UE, network and service identities.",
+   "clauses": [
+    "8.1",
+    "8.2",
+    "8.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "harq",
+   "title": "HARQ",
+   "summary": "E-UTRA HARQ and ARQ operation.",
+   "clauses": [
+    "9.0",
+    "9.1",
+    "9.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "mobility-measurements",
+   "title": "Measurements",
+   "summary": "E-UTRAN RRM and mobility measurement architecture.",
+   "clauses": [
+    "10.6",
+    "16.0",
+    "16.1.1",
+    "16.1.2",
+    "16.1.3",
+    "16.1.4",
+    "16.1.5",
+    "16.1.6",
+    "16.1.7",
+    "16.1.8",
+    "16.1.9",
+    "16.1.10",
+    "16.1.11",
+    "16.2.1",
+    "16.2.2"
+   ],
+   "related": [
+    "connected-mobility-handover",
+    "mobility-overview-and-idle-inactive"
+   ]
+  },
+  {
+   "id": "mobility-overview-and-idle-inactive",
+   "title": "Mobility Overview and RRC_IDLE/RRC_INACTIVE Mobility",
+   "summary": "E-UTRAN access restrictions, CSG and mobility priorities.",
+   "clauses": [
+    "10.4",
+    "10.4a",
+    "10.5.0",
+    "10.5.1",
+    "10.5.2",
+    "10.7.0",
+    "10.7.1",
+    "10.7.2",
+    "I",
+    "I.1",
+    "I.2"
+   ],
+   "related": [
+    "connected-mobility-handover",
+    "mobility-measurements"
+   ]
+  },
+  {
+   "id": "scheduling",
+   "title": "Scheduling",
+   "summary": "E-UTRAN scheduling, measurements and rate control.",
+   "clauses": [
+    "11.0",
+    "11.1",
+    "11.1.1",
+    "11.1.2",
+    "11.3",
+    "11.4.1",
+    "11.4.2",
+    "11.4.3",
+    "11.5",
+    "11.6",
+    "11.7"
+   ],
+   "related": []
+  },
+  {
+   "id": "security",
+   "title": "Security",
+   "summary": "E-UTRAN security architecture, termination and mobility.",
+   "clauses": [
+    "14.1",
+    "14.2",
+    "14.3.1",
+    "14.3.2",
+    "14.3.3",
+    "14.3.4",
+    "14.4",
+    "14.5",
+    "14.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "multicast-broadcast-services",
+   "title": "Multicast and Broadcast Services",
+   "summary": "LTE MBMS architecture, interfaces and procedures.",
+   "clauses": [
+    "15.0",
+    "15.1.0",
+    "15.1.1",
+    "15.1.2",
+    "15.1.3",
+    "15.2.1",
+    "15.2.2",
+    "15.3.1",
+    "15.3.2",
+    "15.3.3",
+    "15.3.4",
+    "15.3.5",
+    "15.3.5a",
+    "15.3.6",
+    "15.3.7",
+    "15.3.8",
+    "15.3.9",
+    "15.4",
+    "15.5",
+    "15.6",
+    "15.7.1",
+    "15.7a.1",
+    "15.8.1",
+    "15.8.2",
+    "15.8.3",
+    "15.9.1",
+    "15.9.2",
+    "15.9.3",
+    "15.10.1",
+    "15.10.2",
+    "15.11"
+   ],
+   "related": []
+  },
+  {
+   "id": "ue-capabilities",
+   "title": "UE Capabilities",
+   "summary": "E-UTRAN UE capability support.",
+   "clauses": [
+    "18",
+    "G"
+   ],
+   "related": []
+  },
+  {
+   "id": "self-configuration-and-self-optimisation",
+   "title": "Self-Configuration and Self-Optimisation",
+   "summary": "LTE self-configuration, self-optimization, trace and application layer measurement collection.",
+   "clauses": [
+    "22.2",
+    "22.3.1",
+    "22.3.2",
+    "22.3.2a",
+    "22.3.3",
+    "22.3.4",
+    "22.3.4a",
+    "22.3.4b",
+    "22.3.5",
+    "22.3.6",
+    "22.3.7",
+    "22.4.1",
+    "22.4.2",
+    "22.4.3",
+    "22.4.4",
+    "22.4.5",
+    "23.2.0",
+    "23.2.1",
+    "23.2.2",
+    "23.16"
+   ],
+   "related": []
+  },
+  {
+   "id": "non-3gpp-access",
+   "title": "Non-3GPP Access",
+   "summary": "LTE-WLAN aggregation, integration and interworking.",
+   "clauses": [
+    "22A.1.1",
+    "22A.1.2",
+    "22A.1.3",
+    "22A.1.4",
+    "22A.1.5",
+    "22A.1.6",
+    "22A.1.7",
+    "22A.1.8",
+    "22A.2.1",
+    "22A.2.2",
+    "22A.2.3",
+    "22A.2.4",
+    "22A.2.5",
+    "22A.2.6",
+    "22A.3.0",
+    "22A.3.1",
+    "22A.3.2",
+    "22B.1",
+    "22B.2.0",
+    "22B.2.1",
+    "22B.2.2",
+    "23.6.0",
+    "23.6.1",
+    "23.6.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "public-warning-system",
+   "title": "Public Warning System",
+   "summary": "E-UTRAN public warning support.",
+   "clauses": [
+    "23.3.0",
+    "23.3.1",
+    "23.3.2",
+    "23.3.3",
+    "23.3.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "interference-management",
+   "title": "Interference Management",
+   "summary": "E-UTRA coexistence, interference coordination and synchronization.",
+   "clauses": [
+    "23.4.1",
+    "23.4.2",
+    "23.5",
+    "23.8",
+    "23.9",
+    "K",
+    "K.1",
+    "K.1.1",
+    "K.1.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "ran-sharing",
+   "title": "Radio Access Network Sharing",
+   "summary": "E-UTRAN network sharing and resource usage reporting.",
+   "clauses": [
+    "23.12",
+    "24.8",
+    "O"
+   ],
+   "related": []
+  },
+  {
+   "id": "paging",
+   "title": "Paging",
+   "summary": "LTE paging signaling and resource optimization.",
+   "clauses": [
+    "23.13.1",
+    "23.13.2"
+   ],
+   "related": [
+    "ue-power-saving"
+   ]
+  },
+  {
+   "id": "aerial-ue-communication",
+   "title": "Aerial UE Communication",
+   "summary": "E-UTRAN support for aerial UEs.",
+   "clauses": [
+    "23.17.1",
+    "23.17.2",
+    "23.17.3",
+    "23.17.4",
+    "23.17.5",
+    "23.17.6",
+    "23.17.7"
+   ],
+   "related": []
+  },
+  {
+   "id": "pdcp-duplication",
+   "title": "PDCP Duplication",
+   "summary": "LTE PDCP duplication support.",
+   "clauses": [
+    "23.18"
+   ],
+   "related": []
+  },
+  {
+   "id": "multi-usim-devices",
+   "title": "Multi-USIM Devices",
+   "summary": "E-UTRAN support for multi-USIM devices.",
+   "clauses": [
+    "23.20.1",
+    "23.20.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "minimization-of-service-interruption",
+   "title": "Minimization of Service Interruption",
+   "summary": "E-UTRA service continuity with the 5GC.",
+   "clauses": [
+    "24.10"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "22.1"
+ ]
+}

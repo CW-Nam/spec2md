@@ -1,0 +1,297 @@
+{
+ "spec": "TS 36.104",
+ "version": "19.2.0",
+ "topics": [
+  {
+   "id": "cellular-iot",
+   "title": "Cellular Iot",
+   "summary": "LTE base station demodulation and reception performance for narrowband IoT.",
+   "clauses": [
+    "8.5.1",
+    "8.5.2",
+    "8.5.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-rf-requirements-and-applicability",
+   "title": "LTE RF Requirements and Applicability",
+   "summary": "This topic covers the material in clause 4 on general.",
+   "clauses": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-base-station-operating-bands-and-channel-arrangement",
+   "title": "LTE Base Station Operating bands and channel arrangement",
+   "summary": "This topic covers the material in clause 5 on operating bands and channel arrangement.",
+   "clauses": [
+    "5.1",
+    "5.5",
+    "5.6",
+    "5.7.1",
+    "5.7.1A",
+    "5.7.2",
+    "5.7.3",
+    "5.7.4",
+    "5.8"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-base-station-transmitter-characteristics",
+   "title": "LTE Base Station Transmitter characteristics",
+   "summary": "This topic covers the material in clause 6 on transmitter characteristics.",
+   "clauses": [
+    "6.1",
+    "6.2",
+    "6.2.1",
+    "6.2.2",
+    "6.2.3",
+    "6.2.4",
+    "6.2.5",
+    "6.3",
+    "6.3.1",
+    "6.3.2",
+    "6.3.3",
+    "6.4",
+    "6.4.1",
+    "6.4.2",
+    "6.5",
+    "6.5.1",
+    "6.5.2",
+    "6.5.3",
+    "6.5.4",
+    "6.6",
+    "6.6.0",
+    "6.6.1",
+    "6.6.2",
+    "6.6.3",
+    "6.6.3.1",
+    "6.6.3.2",
+    "6.6.3.2A",
+    "6.6.3.2B",
+    "6.6.3.2C",
+    "6.6.3.2D",
+    "6.6.3.2E",
+    "6.6.3.2F",
+    "6.6.3.2G",
+    "6.6.3.2H",
+    "6.6.3.3",
+    "6.6.3.4",
+    "6.6.4",
+    "6.7",
+    "6.7.1",
+    "6.7.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-base-station-receiver-characteristics",
+   "title": "LTE Base Station Receiver characteristics",
+   "summary": "This topic covers the material in clause 7 on receiver characteristics.",
+   "clauses": [
+    "7.1",
+    "7.2",
+    "7.2.1",
+    "7.3",
+    "7.3.1",
+    "7.4",
+    "7.4.1",
+    "7.5",
+    "7.5.1",
+    "7.6.1",
+    "7.6.1.1",
+    "7.6.2",
+    "7.6.3",
+    "7.7",
+    "7.7.1"
+   ],
+   "related": [
+    "lte-base-station-receiver-characteristics-clause-7-8"
+   ]
+  },
+  {
+   "id": "lte-base-station-receiver-characteristics-clause-7-8",
+   "title": "LTE Base Station Receiver characteristics — Receiver intermodulation (7.8)",
+   "summary": "This topic covers lTE Base Station Receiver characteristics material in the listed clauses between 7.8 and 7.8.1.",
+   "clauses": [
+    "7.8",
+    "7.8.1"
+   ],
+   "related": [
+    "lte-base-station-receiver-characteristics"
+   ]
+  },
+  {
+   "id": "lte-base-station-performance-requirement",
+   "title": "LTE Base Station Performance requirement",
+   "summary": "This topic covers the material in clause 8 on performance requirement.",
+   "clauses": [
+    "8.1",
+    "8.2.1",
+    "8.2.2",
+    "8.2.3",
+    "8.2.4",
+    "8.2.5",
+    "8.2.6",
+    "8.2.6A",
+    "8.2.7",
+    "8.2.8",
+    "8.2.9",
+    "8.2.10",
+    "8.3.1",
+    "8.3.2",
+    "8.3.3",
+    "8.3.4",
+    "8.3.5",
+    "8.3.6",
+    "8.3.7",
+    "8.3.8",
+    "8.3.9",
+    "8.3.10",
+    "8.3.11",
+    "8.4.1",
+    "8.4.2",
+    "8.6.1",
+    "8.7.1",
+    "8.7.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-base-station-reference-measurement-channels",
+   "title": "LTE Base Station Reference measurement channels",
+   "summary": "This topic covers the material in clause A on reference measurement channels.",
+   "clauses": [
+    "A",
+    "A.1",
+    "A.2",
+    "A.3",
+    "A.4",
+    "A.5",
+    "A.6",
+    "A.7",
+    "A.8",
+    "A.9",
+    "A.10",
+    "A.11",
+    "A.12",
+    "A.13",
+    "A.14",
+    "A.15",
+    "A.16.1",
+    "A.17",
+    "A.18",
+    "A.19",
+    "A.20",
+    "A.21",
+    "A.22",
+    "A.23",
+    "A.24",
+    "A.25"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-base-station-propagation-conditions",
+   "title": "LTE Base Station Propagation conditions",
+   "summary": "This topic covers the material in clause B on propagation conditions.",
+   "clauses": [
+    "B.1",
+    "B.2",
+    "B.3",
+    "B.4",
+    "B.5",
+    "B.5.1",
+    "B.5.2",
+    "B.5A",
+    "B.5A.1",
+    "B.5A.2",
+    "B.5A.3",
+    "B.6",
+    "B.6.1",
+    "B.6.2",
+    "B.6.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-base-station-characteristics-of-the-interfering-signals",
+   "title": "LTE Base Station Characteristics of the interfering signals",
+   "summary": "This topic covers the material in clause C on characteristics of the interfering signals.",
+   "clauses": [
+    "C"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-base-station-environmental-requirements-for-the-bs-equipment",
+   "title": "LTE Base Station Environmental requirements for the BS equipment",
+   "summary": "This topic covers the material in clause D on environmental requirements for the BS equipment.",
+   "clauses": [
+    "D"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-base-station-error-vector-magnitude",
+   "title": "LTE Base Station Error Vector Magnitude",
+   "summary": "This topic covers the material in clause E on error Vector Magnitude.",
+   "clauses": [
+    "E.1",
+    "E.2",
+    "E.3",
+    "E.4",
+    "E.5",
+    "E.5.1",
+    "E.6",
+    "E.7"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-base-station-unwanted-emission-requirements-for-multi-carrier-bs",
+   "title": "LTE Base Station Unwanted emission requirements for multi-carrier BS",
+   "summary": "This topic covers the material in clause F on unwanted emission requirements for multi-carrier BS.",
+   "clauses": [
+    "F.1",
+    "F.2",
+    "F.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-base-station-regional-requirement-for-protection-of-dtt",
+   "title": "LTE Base Station Regional requirement for protection of DTT",
+   "summary": "This topic covers the material in clause G on regional requirement for protection of DTT.",
+   "clauses": [
+    "G.1",
+    "G.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-base-station-calculation-of-eirp-based-on-manufacturer-declarations-and-site-specific-conditions",
+   "title": "LTE Base Station Calculation of EIRP based on manufacturer declarations and site specific conditions",
+   "summary": "This topic covers the material in clause H on calculation of EIRP based on manufacturer declarations and site specific conditions.",
+   "clauses": [
+    "H.1"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "3.3"
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "spec": "TS 38.323",
+ "version": "19.1.0",
+ "topics": [
+  {
+   "id": "pdcp-architecture-and-services",
+   "title": "PDCP Architecture, Services and Functions",
+   "summary": "Introduction, PDCP structure and entities, services to and from other layers, and the list of PDCP functions.",
+   "clauses": [
+    "4.1",
+    "4.2.1",
+    "4.2.2",
+    "4.3.1",
+    "4.3.2",
+    "4.4"
+   ],
+   "related": [
+    "pdcp-entity-handling",
+    "pdcp-data-transfer"
+   ]
+  },
+  {
+   "id": "pdcp-entity-handling",
+   "title": "PDCP Entity Handling",
+   "summary": "Establishment, re-establishment, release, suspension and reconfiguration of PDCP entities.",
+   "clauses": [
+    "5.1.1",
+    "5.1.2",
+    "5.1.3",
+    "5.1.4",
+    "5.1.5"
+   ],
+   "related": [
+    "pdcp-data-transfer",
+    "pdcp-state-variables-constants-and-timers"
+   ]
+  },
+  {
+   "id": "pdcp-data-transfer",
+   "title": "PDCP Data Transfer and Data PDU Format",
+   "summary": "Transmit and receive operations including sidelink, PDU types, Data PDU formats, general format rules, and the SN, Data, R and SDU Type fields.",
+   "clauses": [
+    "5.2.1",
+    "5.2.2",
+    "5.2.3",
+    "5.2.4",
+    "5.10",
+    "6.1.1",
+    "6.2.1",
+    "6.2.2",
+    "6.3.1",
+    "6.3.2",
+    "6.3.3",
+    "6.3.6",
+    "6.3.12"
+   ],
+   "related": [
+    "pdcp-ciphering-and-integrity-protection",
+    "pdcp-state-variables-constants-and-timers",
+    "pdcp-sdu-discard"
+   ]
+  },
+  {
+   "id": "pdcp-sdu-discard",
+   "title": "PDCP SDU Discard",
+   "summary": "Discarding of PDCP SDUs and PDUs in the transmitting PDCP entity.",
+   "clauses": [
+    "5.3"
+   ],
+   "related": [
+    "pdcp-sn-gap-report",
+    "pdcp-data-transfer",
+    "xr-delay-status-reporting-and-pdu-set-discard"
+   ]
+  },
+  {
+   "id": "pdcp-status-reporting-and-data-recovery",
+   "title": "PDCP Status Reporting and Data Recovery",
+   "summary": "PDCP status report transmit and receive operations, data recovery, and the FMC and Bitmap fields.",
+   "clauses": [
+    "5.4.1",
+    "5.4.2",
+    "5.5",
+    "6.3.9",
+    "6.3.10"
+   ],
+   "related": [
+    "pdcp-control-pdu-formats",
+    "pdcp-entity-handling"
+   ]
+  },
+  {
+   "id": "pdcp-control-pdu-formats",
+   "title": "PDCP Control PDU Formats",
+   "summary": "Control PDU definition and formats with the D/C and PDU Type fields.",
+   "clauses": [
+    "6.1.2",
+    "6.2.3",
+    "6.3.7",
+    "6.3.8"
+   ],
+   "related": [
+    "pdcp-status-reporting-and-data-recovery",
+    "rohc-header-compression",
+    "ehc-ethernet-header-compression",
+    "udc-uplink-data-compression",
+    "pdcp-sn-gap-report"
+   ]
+  },
+  {
+   "id": "pdcp-data-volume-calculation",
+   "title": "PDCP Data Volume Calculation",
+   "summary": "Data volume calculation for buffer status and for delay status reporting.",
+   "clauses": [
+    "5.6",
+    "5.15"
+   ],
+   "related": [
+    "pdcp-data-transfer",
+    "xr-delay-status-reporting-and-pdu-set-discard"
+   ]
+  },
+  {
+   "id": "rohc-header-compression",
+   "title": "Robust Header Compression (ROHC)",
+   "summary": "Supported ROHC profiles, configuration, parameters, compression and decompression, and interspersed ROHC feedback.",
+   "clauses": [
+    "5.7.1",
+    "5.7.2",
+    "5.7.3",
+    "5.7.4",
+    "5.7.5",
+    "5.7.6",
+    "6.3.11"
+   ],
+   "related": [
+    "ehc-ethernet-header-compression",
+    "pdcp-control-pdu-formats"
+   ]
+  },
+  {
+   "id": "pdcp-ciphering-and-integrity-protection",
+   "title": "PDCP Ciphering and Integrity Protection",
+   "summary": "Ciphering, deciphering, integrity protection and verification, and the MAC-I, COUNT and KNRP-sess ID fields.",
+   "clauses": [
+    "5.8",
+    "5.9",
+    "6.3.4",
+    "6.3.5",
+    "6.3.13"
+   ],
+   "related": [
+    "pdcp-data-transfer"
+   ]
+  },
+  {
+   "id": "pdcp-duplication",
+   "title": "PDCP Duplication",
+   "summary": "Activation and deactivation of PDCP duplication and duplicate PDU discard.",
+   "clauses": [
+    "5.11.1",
+    "5.11.2"
+   ],
+   "related": [
+    "pdcp-data-transfer",
+    "pdcp-sdu-discard"
+   ]
+  },
+  {
+   "id": "ehc-ethernet-header-compression",
+   "title": "Ethernet Header Compression (EHC)",
+   "summary": "EHC procedures, configuration, compression and decompression, feedback, and the EHC protocol principle, packet format and parameters.",
+   "clauses": [
+    "5.12.1",
+    "5.12.2",
+    "5.12.3",
+    "5.12.4",
+    "5.12.5",
+    "5.12.6",
+    "5.12.7",
+    "A.1",
+    "A.2.1",
+    "A.2.2"
+   ],
+   "related": [
+    "rohc-header-compression",
+    "pdcp-control-pdu-formats"
+   ]
+  },
+  {
+   "id": "udc-uplink-data-compression",
+   "title": "Uplink Data Compression (UDC)",
+   "summary": "UDC procedures, configuration, header, buffer reset, checksum error handling, the UDC protocol description, packet format, parameters, checksum example, and the FE field.",
+   "clauses": [
+    "5.14.1",
+    "5.14.2",
+    "5.14.3",
+    "5.14.4",
+    "5.14.5",
+    "5.14.6",
+    "5.14.7",
+    "5.14.8",
+    "6.3.14",
+    "B.1",
+    "B.2.1",
+    "B.2.2",
+    "B.2.3"
+   ],
+   "related": [
+    "pdcp-control-pdu-formats",
+    "uplink-data-switching-and-rlc-triggering"
+   ]
+  },
+  {
+   "id": "pdcp-sn-gap-report",
+   "title": "PDCP SN Gap Report",
+   "summary": "SN gap report transmit and receive operations and the FDC and Discard Bitmap fields.",
+   "clauses": [
+    "5.16.1",
+    "5.16.2",
+    "6.3.15",
+    "6.3.16"
+   ],
+   "related": [
+    "pdcp-sdu-discard",
+    "pdcp-control-pdu-formats"
+   ]
+  },
+  {
+   "id": "uplink-data-switching-and-rlc-triggering",
+   "title": "Uplink Data Switching and Triggering of RLC Functions",
+   "summary": "Uplink data switching between legs and the triggering of RLC functions by PDCP.",
+   "clauses": [
+    "5.13",
+    "5.17"
+   ],
+   "related": [
+    "pdcp-data-transfer",
+    "pdcp-duplication"
+   ]
+  },
+  {
+   "id": "pdcp-state-variables-constants-and-timers",
+   "title": "PDCP State Variables, Constants and Timers",
+   "summary": "State variables, constants and timers used by PDCP.",
+   "clauses": [
+    "7.1",
+    "7.2",
+    "7.3"
+   ],
+   "related": [
+    "pdcp-data-transfer",
+    "pdcp-entity-handling",
+    "xr-delay-status-reporting-and-pdu-set-discard"
+   ]
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2"
+ ]
+}

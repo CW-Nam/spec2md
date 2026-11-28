@@ -1,0 +1,228 @@
+{
+ "spec": "TS 36.212",
+ "version": "19.3.0",
+ "topics": [
+  {
+   "id": "cellular-iot",
+   "title": "Cellular Iot",
+   "summary": "NB-IoT physical channel mapping, coding and multiplexing.",
+   "clauses": [
+    "6.1",
+    "6.2",
+    "6.3.1",
+    "6.3.2",
+    "6.3.3",
+    "6.3.4",
+    "6.4.1",
+    "6.4.2",
+    "6.4.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-sidelink-communication",
+   "title": "LTE Sidelink Communication",
+   "summary": "LTE sidelink transport and control information mapping, coding and multiplexing.",
+   "clauses": [
+    "4.3",
+    "5.4.1",
+    "5.4.2",
+    "5.4.3",
+    "5.4.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "physical-channel-mapping",
+   "title": "Physical Channel Mapping",
+   "summary": "Transport and control information mapping to LTE physical channels.",
+   "clauses": [
+    "4",
+    "4.1",
+    "4.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-channel-coding",
+   "title": "LTE Channel Coding",
+   "summary": "LTE error detection, segmentation, channel coding and rate matching.",
+   "clauses": [
+    "5",
+    "5.1",
+    "5.1.1",
+    "5.1.2",
+    "5.1.3",
+    "5.1.4",
+    "5.1.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-uplink-transport-channel-processing",
+   "title": "LTE Uplink Transport Channel Processing",
+   "summary": "LTE uplink coding and multiplexing for shared data and control information.",
+   "clauses": [
+    "5.2",
+    "5.2.1"
+   ],
+   "related": [
+    "lte-uplink-transport-channel-processing-clause-5-2-2",
+    "lte-uplink-transport-channel-processing-clause-5-2-2-6",
+    "lte-uplink-transport-channel-processing-clause-5-2-2-6-2",
+    "lte-uplink-transport-channel-processing-clause-5-2-2-6a",
+    "lte-uplink-transport-channel-processing-clause-5-2-3"
+   ]
+  },
+  {
+   "id": "lte-uplink-transport-channel-processing-clause-5-2-2",
+   "title": "LTE Uplink Transport Channel Processing — Uplink shared channel (5.2.2)",
+   "summary": "This topic covers lTE Uplink Transport Channel Processing material in the listed clauses between 5.2.2 and 5.2.2.5.",
+   "clauses": [
+    "5.2.2",
+    "5.2.2.1",
+    "5.2.2.2",
+    "5.2.2.3",
+    "5.2.2.4",
+    "5.2.2.5"
+   ],
+   "related": [
+    "lte-uplink-transport-channel-processing"
+   ]
+  },
+  {
+   "id": "lte-uplink-transport-channel-processing-clause-5-2-2-6",
+   "title": "LTE Uplink Transport Channel Processing — Channel coding of control information (5.2.2.6)",
+   "summary": "This topic covers lTE Uplink Transport Channel Processing material in the listed clauses between 5.2.2.6 and 5.2.2.6.1.",
+   "clauses": [
+    "5.2.2.6",
+    "5.2.2.6.1"
+   ],
+   "related": [
+    "lte-uplink-transport-channel-processing"
+   ]
+  },
+  {
+   "id": "lte-uplink-transport-channel-processing-clause-5-2-2-6-2",
+   "title": "LTE Uplink Transport Channel Processing — Channel quality information formats for higher layer configured subband CQI reports (5.2.2.6.2)",
+   "summary": "This topic covers lTE Uplink Transport Channel Processing material in the listed clauses between 5.2.2.6.2 and 5.2.2.6.5.",
+   "clauses": [
+    "5.2.2.6.2",
+    "5.2.2.6.3",
+    "5.2.2.6.4",
+    "5.2.2.6.5"
+   ],
+   "related": [
+    "lte-uplink-transport-channel-processing"
+   ]
+  },
+  {
+   "id": "lte-uplink-transport-channel-processing-clause-5-2-2-6a",
+   "title": "LTE Uplink Transport Channel Processing — Channel coding of AUL-UCI (5.2.2.6A)",
+   "summary": "This topic covers lTE Uplink Transport Channel Processing material in the listed clauses between 5.2.2.6A and 5.2.2.8.",
+   "clauses": [
+    "5.2.2.6A",
+    "5.2.2.7",
+    "5.2.2.7A",
+    "5.2.2.7B",
+    "5.2.2.8"
+   ],
+   "related": [
+    "lte-uplink-transport-channel-processing"
+   ]
+  },
+  {
+   "id": "lte-uplink-transport-channel-processing-clause-5-2-3",
+   "title": "LTE Uplink Transport Channel Processing — Uplink control information on PUCCH (5.2.3)",
+   "summary": "This topic covers lTE Uplink Transport Channel Processing material in the listed clauses between 5.2.3 and 5.2.4.",
+   "clauses": [
+    "5.2.3",
+    "5.2.3.1",
+    "5.2.3.1A",
+    "5.2.3.2",
+    "5.2.3.3",
+    "5.2.3.3.1",
+    "5.2.3.3.2",
+    "5.2.3.4",
+    "5.2.4"
+   ],
+   "related": [
+    "lte-uplink-transport-channel-processing"
+   ]
+  },
+  {
+   "id": "lte-downlink-transport-channel-processing",
+   "title": "LTE Downlink Transport Channel Processing",
+   "summary": "LTE downlink transport and control channel coding and multiplexing.",
+   "clauses": [
+    "5.3",
+    "5.3.1",
+    "5.3.2"
+   ],
+   "related": [
+    "lte-downlink-transport-channel-processing-clause-5-3-3"
+   ]
+  },
+  {
+   "id": "lte-downlink-transport-channel-processing-clause-5-3-3",
+   "title": "LTE Downlink Transport Channel Processing — Downlink control information (5.3.3)",
+   "summary": "This topic covers lTE Downlink Transport Channel Processing material in the listed clauses between 5.3.3 and 5.3.5.",
+   "clauses": [
+    "5.3.3",
+    "5.3.3.1",
+    "5.3.3.1.1",
+    "5.3.3.1.1A",
+    "5.3.3.1.1B",
+    "5.3.3.1.1C",
+    "5.3.3.1.2",
+    "5.3.3.1.3",
+    "5.3.3.1.3A",
+    "5.3.3.1.4",
+    "5.3.3.1.4A",
+    "5.3.3.1.5",
+    "5.3.3.1.5A",
+    "5.3.3.1.5B",
+    "5.3.3.1.5C",
+    "5.3.3.1.5D",
+    "5.3.3.1.6",
+    "5.3.3.1.7",
+    "5.3.3.1.7A",
+    "5.3.3.1.8",
+    "5.3.3.1.8A",
+    "5.3.3.1.8B",
+    "5.3.3.1.9",
+    "5.3.3.1.9A",
+    "5.3.3.1.10",
+    "5.3.3.1.11",
+    "5.3.3.1.12",
+    "5.3.3.1.13",
+    "5.3.3.1.14",
+    "5.3.3.1.15",
+    "5.3.3.1.16",
+    "5.3.3.1.17",
+    "5.3.3.1.18",
+    "5.3.3.1.19",
+    "5.3.3.1.20",
+    "5.3.3.1.21",
+    "5.3.3.1.22",
+    "5.3.3.1.23",
+    "5.3.3.2",
+    "5.3.3.3",
+    "5.3.3.4",
+    "5.3.4",
+    "5.3.5"
+   ],
+   "related": [
+    "lte-downlink-transport-channel-processing"
+   ]
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "3.3"
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "spec": "TS 38.215",
+ "version": "19.4.0",
+ "topics": [
+  {
+   "id": "measurement-general",
+   "title": "Measurement Control and Capability Overview",
+   "summary": "Definitions, control of UE/NG-RAN measurements, and the introductory clauses of UE and NG-RAN measurement capabilities.",
+   "clauses": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "4",
+    "5.1",
+    "5.2"
+   ],
+   "related": [
+    "nr-cell-level-measurements",
+    "ng-ran-measurements"
+   ]
+  },
+  {
+   "id": "nr-cell-level-measurements",
+   "title": "NR Cell-Level Signal Measurements",
+   "summary": "SS and CSI based RSRP, RSRQ, SINR, per-branch RSRP and SGCS measurements.",
+   "clauses": [
+    "5.1.1",
+    "5.1.2",
+    "5.1.3",
+    "5.1.4",
+    "5.1.5",
+    "5.1.6",
+    "5.1.18",
+    "5.1.55"
+   ],
+   "related": [
+    "measurement-general",
+    "low-power-measurements",
+    "cli-and-rssi-measurements"
+   ]
+  },
+  {
+   "id": "low-power-measurements",
+   "title": "Low Power Reference Signal Measurements",
+   "summary": "LP-RSRP and LP-RSRQ measurements.",
+   "clauses": [
+    "5.1.53",
+    "5.1.54"
+   ],
+   "related": [
+    "nr-cell-level-measurements",
+    "paging-early-indication-and-low-power-wake-up"
+   ]
+  },
+  {
+   "id": "cli-and-rssi-measurements",
+   "title": "SRS-RSRP, CLI-RSSI and RSSI Measurements",
+   "summary": "SRS-RSRP, CLI-RSSI and RSSI measurements.",
+   "clauses": [
+    "5.1.19",
+    "5.1.20",
+    "5.1.21"
+   ],
+   "related": [
+    "nr-cell-level-measurements"
+   ]
+  },
+  {
+   "id": "inter-rat-measurements",
+   "title": "Inter-RAT Measurements",
+   "summary": "E-UTRA, UTRA FDD and IEEE 802.11 WLAN measurements and SFN and frame timing difference.",
+   "clauses": [
+    "5.1.12",
+    "5.1.14",
+    "5.1.15",
+    "5.1.16",
+    "5.1.17",
+    "5.1.32",
+    "5.1.33",
+    "5.1.34"
+   ],
+   "related": [
+    "measurement-general"
+   ]
+  },
+  {
+   "id": "gnss-measurements",
+   "title": "UE GNSS Measurements",
+   "summary": "UE GNSS timing of cell frames, code measurements and carrier phase measurements.",
+   "clauses": [
+    "5.1.9",
+    "5.1.10",
+    "5.1.11"
+   ],
+   "related": [
+    "ue-positioning-measurements"
+   ]
+  },
+  {
+   "id": "ue-positioning-measurements",
+   "title": "UE Downlink Positioning Measurements",
+   "summary": "UE measurements for positioning including RSTD, DL PRS, Rx-Tx time difference, carrier phase and timing drift.",
+   "clauses": [
+    "5.1.13",
+    "5.1.28",
+    "5.1.29",
+    "5.1.30",
+    "5.1.31",
+    "5.1.35",
+    "5.1.42",
+    "5.1.43",
+    "5.1.46",
+    "5.1.47"
+   ],
+   "related": [
+    "ng-ran-measurements",
+    "gnss-measurements",
+    "sidelink-positioning-measurements"
+   ]
+  },
+  {
+   "id": "sidelink-communication-measurements",
+   "title": "Sidelink Communication Measurements",
+   "summary": "PSBCH, PSSCH and PSCCH RSRP, SL RSSI, SL CR and SL CBR measurements.",
+   "clauses": [
+    "5.1.22",
+    "5.1.23",
+    "5.1.24",
+    "5.1.25",
+    "5.1.26",
+    "5.1.27"
+   ],
+   "related": [
+    "sidelink-positioning-measurements"
+   ]
+  },
+  {
+   "id": "sidelink-positioning-measurements",
+   "title": "Sidelink Positioning Measurements",
+   "summary": "Sidelink PRS, RTOA, AoA, Rx-Tx time difference, RSTD, PRS-RSSI, PRS-CR and PRS-CBR measurements.",
+   "clauses": [
+    "5.1.36",
+    "5.1.37",
+    "5.1.38",
+    "5.1.39",
+    "5.1.40",
+    "5.1.41",
+    "5.1.44",
+    "5.1.48",
+    "5.1.49"
+   ],
+   "related": [
+    "sidelink-communication-measurements",
+    "ue-positioning-measurements"
+   ]
+  },
+  {
+   "id": "cjt-calibration-measurements",
+   "title": "Coherent Joint Transmission Calibration Measurements",
+   "summary": "Coherent joint transmission calibration delay, frequency and phase offsets.",
+   "clauses": [
+    "5.1.50",
+    "5.1.51",
+    "5.1.52"
+   ],
+   "related": [
+    "measurement-general"
+   ]
+  },
+  {
+   "id": "time-domain-channel-measurements",
+   "title": "Time Domain Channel Measurements",
+   "summary": "TDCP at the UE and UL SRS-TDCT and UL SRS-TDCP at the NG-RAN.",
+   "clauses": [
+    "5.1.45",
+    "5.2.9",
+    "5.2.10"
+   ],
+   "related": [
+    "ng-ran-measurements"
+   ]
+  },
+  {
+   "id": "ng-ran-measurements",
+   "title": "NG-RAN Measurements",
+   "summary": "SSS transmit power, UL RTOA, gNB Rx-Tx time difference, UL AoA, UL SRS-RSRP and RSRPP, timing advance and UL RSCP.",
+   "clauses": [
+    "5.2.1",
+    "5.2.2",
+    "5.2.3",
+    "5.2.4",
+    "5.2.5",
+    "5.2.6",
+    "5.2.7",
+    "5.2.8"
+   ],
+   "related": [
+    "measurement-general",
+    "ue-positioning-measurements",
+    "time-domain-channel-measurements"
+   ]
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2"
+ ]
+}

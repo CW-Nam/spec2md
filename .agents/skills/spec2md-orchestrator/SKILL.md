@@ -57,4 +57,10 @@ uv run --project plugin python plugin/skills/topic-grouping/scripts/check_topics
 uv run --project plugin spec2md topics raw/38331-i10
 ```
 
+여러 규격에 걸친 현장 질문(예: 초기 접속 실패 지점, 빔 실패에서 RLF까지)은 규격마다 새 주제로 만들지 않는다. [시나리오 규칙](../../../plugin/skills/topic-grouping/references/scenarios.md)에 따라 `raw/scenarios.json`에 단계별로 규격·기존 주제 id·조항을 적는다. 새로 만들려는 규격별 주제가 기존 주제의 합집합과 같으면 만들지 않는다. 주제 ID를 없애거나 바꾼 뒤에는 시나리오도 검사한다.
+
+```text
+uv run --project plugin python plugin/skills/topic-grouping/scripts/check_scenarios.py raw --json _workspace/04_scenarios_check.json
+```
+
 실행한 단계별로 처리한 규격 수, 검사 통과와 실패, 남은 경고, 산출물과 보고서 경로를 요약한다.

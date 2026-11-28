@@ -1,0 +1,136 @@
+{
+ "spec": "TS 38.322",
+ "version": "19.3.0",
+ "topics": [
+  {
+   "id": "definitions-and-abbreviations",
+   "title": "Definitions and Abbreviations",
+   "summary": "Terms and abbreviations used in the RLC specification.",
+   "clauses": [
+    "3.1",
+    "3.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "rlc-architecture-and-services",
+   "title": "RLC Architecture, Services and Functions",
+   "summary": "RLC introduction, entity models, services to and from adjacent layers, and the list of RLC functions.",
+   "clauses": [
+    "4.1",
+    "4.2.1",
+    "4.3.1",
+    "4.3.2",
+    "4.4"
+   ],
+   "related": [
+    "rlc-entity-handling",
+    "rlc-data-transfer"
+   ]
+  },
+  {
+   "id": "rlc-entity-handling",
+   "title": "RLC Entity Establishment, Re-establishment and Release",
+   "summary": "Procedures for establishing, re-establishing and releasing RLC entities.",
+   "clauses": [
+    "5.1.1",
+    "5.1.2",
+    "5.1.3"
+   ],
+   "related": [
+    "rlc-architecture-and-services"
+   ]
+  },
+  {
+   "id": "rlc-data-transfer",
+   "title": "RLC Data Transfer (TM, UM, AM)",
+   "summary": "Transmit and receive data transfer procedures for TM, UM and AM RLC entities.",
+   "clauses": [
+    "5.2.1",
+    "5.2.2",
+    "5.2.3"
+   ],
+   "related": [
+    "rlc-arq",
+    "rlc-pdu-formats-and-parameters",
+    "rlc-state-variables-constants-and-timers"
+   ]
+  },
+  {
+   "id": "rlc-arq",
+   "title": "RLC ARQ Procedures",
+   "summary": "ARQ procedures of AM RLC covering retransmission, polling and status reporting.",
+   "clauses": [
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.3.4"
+   ],
+   "related": [
+    "rlc-data-transfer",
+    "rlc-pdu-formats-and-parameters"
+   ]
+  },
+  {
+   "id": "rlc-sdu-discard",
+   "title": "RLC SDU Discard",
+   "summary": "Procedure for discarding RLC SDUs.",
+   "clauses": [
+    "5.4"
+   ],
+   "related": [
+    "rlc-data-transfer"
+   ]
+  },
+  {
+   "id": "rlc-data-volume-calculation",
+   "title": "RLC Data Volume Calculation",
+   "summary": "Calculation of RLC data volume for reporting to lower layers.",
+   "clauses": [
+    "5.5"
+   ],
+   "related": [
+    "rlc-data-transfer",
+    "xr-delay-status-reporting-and-pdu-set-discard"
+   ]
+  },
+  {
+   "id": "rlc-pdu-formats-and-parameters",
+   "title": "RLC PDU Formats and Parameters",
+   "summary": "RLC data and control PDU structures, field parameters, and handling of PDUs with reserved or invalid values.",
+   "clauses": [
+    "5.6.1",
+    "6.1.1",
+    "6.1.2",
+    "6.1.3",
+    "6.2.1",
+    "6.2.2",
+    "6.2.3"
+   ],
+   "related": [
+    "rlc-data-transfer",
+    "rlc-arq"
+   ]
+  },
+  {
+   "id": "rlc-state-variables-constants-and-timers",
+   "title": "RLC State Variables, Constants, Timers and Configurable Parameters",
+   "summary": "State variables, constants, timers and configurable parameters used by RLC entities.",
+   "clauses": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4"
+   ],
+   "related": [
+    "rlc-data-transfer",
+    "rlc-arq"
+   ]
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2"
+ ]
+}

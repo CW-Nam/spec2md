@@ -3,8 +3,8 @@
 ## 목적과 데이터 흐름
 
 - 로컬 3GPP TS/TR `.docx`를 원문에 충실한 영어 Markdown으로 변환한다. 원본은 `3gpp-specs/`, 조항별 변환본과 주제 파일은 `raw/`, 참조 링크를 붙인 사본은 `linked/`, 위키는 `wiki/`에 둔다.
-- `raw/`와 `linked/`의 생성 파일은 직접 편집하지 않고 원본이나 변환 로직을 바탕으로 재생성한다. 주제 분류를 수정할 때는 `raw/{spec}/topics/topics.json`을 갱신한 뒤 `spec2md topics`를 실행한다. 위키의 출처 인용은 `linked/` 파일을 사용한다.
-- `3gpp-specs/`, `raw/`, `linked/`, `wiki/`는 Git 추적 대상에서 제외한다. `_workspace/`의 작업 산출물 중 `01_analyst_*.md`만 추적 대상으로 둔다.
+- `raw/`와 `linked/`의 생성 파일은 직접 편집하지 않고 원본이나 변환 로직을 바탕으로 재생성한다. 주제 분류를 수정할 때는 `raw/{spec}/topics/topics.json`을 갱신한 뒤 `spec2md topics`를 실행한다. 여러 규격에 걸친 질문은 규격별 주제로 만들지 않고 `raw/scenarios.json`에 시나리오로 적는다. 위키의 출처 인용은 `linked/` 파일을 사용한다.
+- `3gpp-specs/`, `raw/`, `linked/`, `wiki/`는 Git 추적 대상에서 제외한다. 예외로 `raw/*/topics/topics.json`과 `raw/scenarios.json`은 추적한다(재변환해도 지워지지 않는다). `_workspace/`의 작업 산출물 중 `01_analyst_*.md`만 추적 대상으로 둔다.
 
 ## 개발과 검증
 
@@ -35,6 +35,7 @@ uv run --project plugin spec2md topics raw/{spec}/
 | 일괄 변환 검사 | `spec2md-orchestrator/SKILL.md` | `check_all.py` |
 | 참조 링크 생성과 검사 | `spec-linking/SKILL.md` | `check_links.py`, `mk_unresolved.py`(검사 뒤 미해결 참조 점검·수정 HTML) |
 | 주제 분류와 검사 | `topic-grouping/SKILL.md` | `check_topics.py` |
+| 규격을 가로지르는 시나리오 | `topic-grouping/references/scenarios.md` | `check_scenarios.py` |
 | 위키 작성·질의·점검 | `llm-wiki/SKILL.md` | `lint_wiki.py` |
 
 검사 스크립트는 해당 스킬의 `scripts/`에 있다. `uv run --project plugin python plugin/skills/<스킬>/scripts/<스크립트>.py`에 작업에 필요한 인자를 붙여 실행한다. Claude Code 플러그인의 설치와 배포 절차는 `CLAUDE.md`와 `README.md`를 참고한다.

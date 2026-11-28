@@ -1,0 +1,2044 @@
+{
+ "release": "Rel-19",
+ "scenarios": [
+  {
+   "id": "initial-access-and-random-access",
+   "title": "NR Initial Access Failure Points",
+   "question": "Where in the sequence from cell search to RRC setup can NR initial access fail?",
+   "summary": "Cell search, SIB1 acquisition, access barring, 4-step and 2-step random access, and RRC connection establishment.",
+   "feature_areas": [
+    "random-access-and-timing-advance",
+    "system-information-and-access-control"
+   ],
+   "steps": [
+    {
+     "step": "Cell search and SS/PBCH block",
+     "refs": [
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "synchronization-cell-search"
+       ]
+      },
+      {
+       "spec": "38211-j50",
+       "topics": [
+        "synchronization-signals",
+        "pbch",
+        "ss-pbch-block"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "mib"
+       ]
+      },
+      {
+       "spec": "38304-j30",
+       "topics": [
+        "cell-selection-and-camping-states"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "CORESET#0 and SIB1 acquisition",
+     "refs": [
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "type0-pdcch-css"
+       ]
+      },
+      {
+       "spec": "38300-j40",
+       "clauses": [
+        "7.3.1",
+        "7.3.2"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "5.2.2.3",
+        "5.2.2.5",
+        "sib1",
+        "pdcch-configsib1",
+        "servingcellconfigcommonsib",
+        "bwp-downlinkcommon"
+       ]
+      },
+      {
+       "spec": "38304-j30",
+       "topics": [
+        "broadcast-information-reception"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Access barring check",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "unified-access-control"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "4-step random access: preamble and RAR",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "random-access-and-timing-advance"
+       ]
+      },
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "random-access-procedure"
+       ],
+       "clauses": [
+        "6.1.3.4"
+       ]
+      },
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "random-access-preamble",
+        "random-access-response-msg3",
+        "transmission-timing-adjustments"
+       ]
+      },
+      {
+       "spec": "38211-j50",
+       "topics": [
+        "prach"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "rach-configcommon",
+        "rach-configgeneric",
+        "bwp-uplinkcommon"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "2-step random access and fallback",
+     "refs": [
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "random-access-type2"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "rach-configcommontwostepra",
+        "rach-configgenerictwostepra",
+        "msga-configcommon",
+        "msga-pusch-config"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Msg3, contention resolution and RRC setup",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "rrc-connection-establishment"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "unified-access-control-barring",
+    "redcap-access-and-bwp"
+   ]
+  },
+  {
+   "id": "radio-link-failure-and-beam-failure",
+   "title": "From Beam Failure to Radio Link Failure and Re-establishment",
+   "question": "When does beam failure recovery stop being enough, so that the UE declares radio link failure and re-establishes the RRC connection?",
+   "summary": "Radio link monitoring, beam failure detection and recovery, RLF detection, consistent LBT failure, RRC re-establishment and RLF reporting.",
+   "feature_areas": [
+    "radio-link-failure-and-beam-failure"
+   ],
+   "steps": [
+    {
+     "step": "Radio link monitoring and beam failure detection",
+     "refs": [
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "radio-link-monitoring",
+        "beam-failure-recovery-link-recovery"
+       ]
+      },
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "beam-failure-detection-and-recovery"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "beam-failure-recovery-and-rlm"
+       ]
+      },
+      {
+       "spec": "38133-j60",
+       "topics": [
+        "radio-link-failure-and-beam-failure",
+        "radio-link-failure-and-beam-failure-clause-8-5"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Radio link failure detection (N310, T310, N311)",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "radio-link-failure-and-beam-failure"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "radio-link-failure"
+       ],
+       "clauses": [
+        "ue-timersandconstants"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Consistent LBT failure on shared spectrum",
+     "refs": [
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "lbt-operation"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "RRC re-establishment",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "rrc-reestablishment"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "RLF report retrieval",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "5.7.10.1",
+        "5.7.10.2",
+        "5.7.10.3",
+        "ueinformationrequest",
+        "varrlf-report"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "beam-management-and-tci-activation",
+    "measurement-triggered-handover",
+    "scg-and-mcg-failure-recovery"
+   ]
+  },
+  {
+   "id": "uplink-grant-scheduling",
+   "title": "Uplink Grant Latency",
+   "question": "Why does the UE get its uplink grant late although data is waiting in its buffer?",
+   "summary": "Scheduling request, buffer status and power headroom reports, PDCCH monitoring for uplink grants, grant reception and PUSCH timing, and configured grants.",
+   "feature_areas": [
+    "scheduling"
+   ],
+   "steps": [
+    {
+     "step": "Scheduling request",
+     "refs": [
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "scheduling-request"
+       ]
+      },
+      {
+       "spec": "38213-j50",
+       "clauses": [
+        "9.2.4"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "schedulingrequestconfig",
+        "schedulingrequestresourceconfig"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Buffer status and power headroom reports",
+     "refs": [
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "buffer-status-reporting",
+        "power-headroom-reporting"
+       ]
+      },
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "power-headroom-report"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "bsr-config",
+        "phr-config"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "PDCCH monitoring for uplink grants",
+     "refs": [
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "pdcch-search-space-monitoring"
+       ]
+      },
+      {
+       "spec": "38212-j40",
+       "topics": [
+        "dci-formats-0-0-0-2-0-3"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "pdcch-config",
+        "searchspace",
+        "controlresourceset"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Grant reception, multiplexing and PUSCH timing",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "scheduling"
+       ]
+      },
+      {
+       "spec": "38321-j40",
+       "clauses": [
+        "5.4.1",
+        "5.4.3"
+       ]
+      },
+      {
+       "spec": "38214-j50",
+       "topics": [
+        "pusch-resource-allocation"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "logicalchannelconfig"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Configured grant instead of dynamic grant",
+     "refs": [
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "configured-grant-and-semi-persistent-scheduling"
+       ]
+      },
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "pdcch-validation"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "drx-and-pdcch-monitoring-adaptation",
+    "uplink-power-and-coverage"
+   ]
+  },
+  {
+   "id": "small-data-transmission",
+   "title": "RRC Resume or Small Data Transmission",
+   "question": "When does a UE in RRC_INACTIVE resume the RRC connection, and when does it send small data without leaving RRC_INACTIVE?",
+   "summary": "Suspension to RRC_INACTIVE, the conditions for SDT, RA-SDT and CG-SDT transmission, and RRC resume with its failure handling.",
+   "feature_areas": [
+    "small-data-transmission",
+    "rrc-services-and-states",
+    "mobility-overview-and-idle-inactive"
+   ],
+   "steps": [
+    {
+     "step": "Suspension to RRC_INACTIVE",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "rrc-services-and-states"
+       ],
+       "clauses": [
+        "9.2.2"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "rrc-release-and-idle"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Conditions for SDT",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "small-data-transmission"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "small-data-transmission"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "RA-SDT and CG-SDT transmission",
+     "refs": [
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "small-data-transmission"
+       ]
+      },
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "pusch-rrc-inactive"
+       ]
+      },
+      {
+       "spec": "38133-j60",
+       "topics": [
+        "small-data-transmission"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "RRC resume and resume failure",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "rrc-resume"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "paging-early-indication-and-low-power-wake-up"
+   ]
+  },
+  {
+   "id": "conditional-l1-l2-triggered-mobility",
+   "title": "CHO, LTM and Conditional LTM Execution",
+   "question": "What makes the UE or the network execute a conditional handover, an LTM cell switch or a conditional LTM cell switch?",
+   "summary": "Candidate configuration, L1 measurement reporting, LTM cell switch commands and conditional execution, target uplink synchronization and RACH-less access, and candidate TCI activation.",
+   "feature_areas": [
+    "connected-mobility-handover"
+   ],
+   "steps": [
+    {
+     "step": "Candidate configuration",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "clauses": [
+        "9.2.3.4",
+        "9.2.3.5",
+        "9.2.3.7"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "conditional-mobility",
+        "ltm"
+       ],
+       "clauses": [
+        "5.3.5.13",
+        "5.3.5.18",
+        "varltm-executionconditionlist",
+        "varltm-servingcellnoresetid",
+        "varltm-servingcellnosecuritychange",
+        "varltm-servingcellue-measuredta-id"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "L1 measurement and reporting for LTM",
+     "refs": [
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "l1-measurement-event-triggered-report"
+       ]
+      },
+      {
+       "spec": "38133-j60",
+       "clauses": [
+        "10.1.19D",
+        "10.1.19E",
+        "10.1.20A",
+        "10.1.20B"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Cell switch command and conditional execution",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "clauses": [
+        "G"
+       ]
+      },
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "ltm-and-conditional-ltm"
+       ]
+      },
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "l1l2-triggered-mobility"
+       ]
+      },
+      {
+       "spec": "38133-j60",
+       "clauses": [
+        "6.3.1",
+        "6.3.2",
+        "8.20.1",
+        "8.20.2"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Target uplink synchronization and RACH-less access",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "clauses": [
+        "9.2.3.6"
+       ]
+      },
+      {
+       "spec": "38321-j40",
+       "clauses": [
+        "5.2b",
+        "6.1.3.4b",
+        "5.33"
+       ]
+      },
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "rach-less-handover"
+       ]
+      },
+      {
+       "spec": "38133-j60",
+       "clauses": [
+        "6.2.2C",
+        "8.2.2.2.20"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Candidate TCI state activation",
+     "refs": [
+      {
+       "spec": "38133-j60",
+       "clauses": [
+        "8.25.1",
+        "8.25.2",
+        "8.25.3"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "measurement-triggered-handover"
+   ]
+  },
+  {
+   "id": "paging-early-indication-and-low-power-wake-up",
+   "title": "Paging Early Indication and Low-Power Wake-Up",
+   "question": "When does the UE monitor PEI or LP-WUS instead of every paging occasion, and when does it fall back to normal paging monitoring?",
+   "summary": "Paging occasions and paging DRX, paging early indication and subgrouping, LP-WUS monitoring entry and exit, and low-power measurements.",
+   "feature_areas": [
+    "paging",
+    "ue-power-saving"
+   ],
+   "steps": [
+    {
+     "step": "Paging occasions and paging DRX",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "paging"
+       ]
+      },
+      {
+       "spec": "38304-j30",
+       "topics": [
+        "paging-drx"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "paging-and-short-message"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Paging early indication and subgrouping",
+     "refs": [
+      {
+       "spec": "38304-j30",
+       "topics": [
+        "paging-early-indication"
+       ]
+      },
+      {
+       "spec": "38213-j50",
+       "clauses": [
+        "10.4A"
+       ]
+      },
+      {
+       "spec": "38212-j40",
+       "clauses": [
+        "7.3.1.3"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "downlinkconfigcommonsib",
+        "pdcch-configcommon"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "LP-WUS monitoring entry and exit",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "ue-power-saving"
+       ]
+      },
+      {
+       "spec": "38304-j30",
+       "topics": [
+        "lp-wus-monitoring"
+       ],
+       "clauses": [
+        "5.2.4.12"
+       ]
+      },
+      {
+       "spec": "38213-j50",
+       "clauses": [
+        "10.4C",
+        "10.4D"
+       ]
+      },
+      {
+       "spec": "38211-j50",
+       "topics": [
+        "wake-up-and-low-power-sync-signals"
+       ]
+      },
+      {
+       "spec": "38212-j40",
+       "topics": [
+        "wake-up-information"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "physicalcellgroupconfig",
+        "ue-radiopaginginfo"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Low-power measurements and RRM requirements",
+     "refs": [
+      {
+       "spec": "38215-j40",
+       "topics": [
+        "low-power-measurements"
+       ]
+      },
+      {
+       "spec": "38133-j60",
+       "clauses": [
+        "4.8.1",
+        "4.8.2",
+        "5.9.1",
+        "5.9.2",
+        "A.21.1"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "drx-and-pdcch-monitoring-adaptation"
+   ]
+  },
+  {
+   "id": "on-demand-ssb-and-scell-activation",
+   "title": "On-Demand SSB and SCell Activation",
+   "question": "How does the network turn on SSB transmission for an SCell, and how long does SCell activation then take?",
+   "summary": "Network energy saving with on-demand SSB, the OD-SSB activation command, SCell activation, and OD-SSB-based activation delay and measurement requirements.",
+   "feature_areas": [
+    "carrier-aggregation-and-bandwidth-adaptation",
+    "network-energy-saving"
+   ],
+   "steps": [
+    {
+     "step": "Network energy saving and on-demand SSB",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "network-energy-saving"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "OD-SSB activation and deactivation",
+     "refs": [
+      {
+       "spec": "38321-j40",
+       "clauses": [
+        "5.18.42",
+        "6.1.3.88"
+       ]
+      },
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "ssb-transmission-adaptation"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "od-ssb-config",
+        "cellgroupconfig"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "SCell activation",
+     "refs": [
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "scell-and-scg-activation"
+       ]
+      },
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "scell-activation-timing"
+       ]
+      },
+      {
+       "spec": "38133-j60",
+       "clauses": [
+        "8.3.2",
+        "8.3.3"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "OD-SSB-based activation delay and measurements",
+     "refs": [
+      {
+       "spec": "38133-j60",
+       "clauses": [
+        "8.2.1.2.21",
+        "8.2.2.2.22",
+        "8.3.19",
+        "8.3.20",
+        "8.3.21",
+        "8.3.22",
+        "8.3.23",
+        "8.3.24",
+        "8.3.25",
+        "8.3.26",
+        "9.17.1",
+        "9.17.2",
+        "9.17.3",
+        "9.17.4",
+        "9.17.5"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "sib1-on-demand-request"
+   ]
+  },
+  {
+   "id": "uplink-transmission-switching",
+   "title": "Uplink Tx Switching",
+   "question": "How does the UE switch its transmit chains between uplink carriers or bands, and what does the switch cost?",
+   "summary": "Uplink Tx switching with CA and SUL, the switching procedure and period, RRC configuration and capabilities, interruptions, and related switching mechanisms.",
+   "feature_areas": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ],
+   "steps": [
+    {
+     "step": "Uplink Tx switching, CA and SUL",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "clauses": [
+        "5.4.1",
+        "5.4.2",
+        "5.4.3",
+        "5.4.4"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Switching procedure and switching period",
+     "refs": [
+      {
+       "spec": "38214-j50",
+       "topics": [
+        "uplink-switching-and-tdw"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "RRC configuration and UE capability",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "cellgroupconfig",
+        "bandcombinationlist"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Interruptions and output power dynamics",
+     "refs": [
+      {
+       "spec": "38133-j60",
+       "clauses": [
+        "8.2.1.2.14",
+        "8.2.2.2.10",
+        "8.2.2.2.10A",
+        "8.2.2.2.10B",
+        "8.2.2.2.10C",
+        "8.2.2.2.10D",
+        "8.2.2.2.10E"
+       ]
+      },
+      {
+       "spec": "38101-3-j70",
+       "clauses": [
+        "6.3B.4"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Related: SRS carrier switching and low-band CA via switching",
+     "refs": [
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "dl-ca-switching"
+       ],
+       "clauses": [
+        "11.4"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "srs-carrierswitching"
+       ]
+      },
+      {
+       "spec": "38133-j60",
+       "clauses": [
+        "8.2.1.2.12",
+        "8.2.2.2.9"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "uplink-power-and-coverage"
+   ]
+  },
+  {
+   "id": "xr-delay-status-reporting-and-pdu-set-discard",
+   "title": "XR Delay Status Reporting and PDU Set Discard",
+   "question": "How does the UE report how much time its XR data has left, and when does it discard a PDU Set?",
+   "summary": "XR awareness and PDU Sets, delay-critical data volume, the delay status report and its configuration, and PDU Set based discard.",
+   "feature_areas": [
+    "extended-reality-services"
+   ],
+   "steps": [
+    {
+     "step": "XR awareness and PDU Sets",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "extended-reality-services"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Delay-critical data volume",
+     "refs": [
+      {
+       "spec": "38323-j10",
+       "topics": [
+        "pdcp-data-volume-calculation"
+       ]
+      },
+      {
+       "spec": "38322-j30",
+       "topics": [
+        "rlc-data-volume-calculation"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Delay status report",
+     "refs": [
+      {
+       "spec": "38321-j40",
+       "clauses": [
+        "5.4.9",
+        "6.1.3.72"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "mac-cellgroupconfig",
+        "ul-delayvalueconfig",
+        "ul-excessdelayconfig"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "PDU Set discard",
+     "refs": [
+      {
+       "spec": "38323-j10",
+       "topics": [
+        "pdcp-sdu-discard"
+       ],
+       "clauses": [
+        "5.2.1",
+        "7.3"
+       ]
+      },
+      {
+       "spec": "38321-j40",
+       "clauses": [
+        "5.18.34",
+        "6.1.3.73"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "pdcp-config"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "uplink-grant-scheduling"
+   ]
+  },
+  {
+   "id": "measurement-triggered-handover",
+   "title": "Measurement-Triggered Handover and Handover Failure",
+   "question": "Why was a handover triggered late or why did it fail?",
+   "summary": "Measurement configuration and gaps, layer 3 filtering, measurement events and reporting, handover execution, handover failure and successful handover reports.",
+   "feature_areas": [
+    "mobility-measurements",
+    "connected-mobility-handover"
+   ],
+   "steps": [
+    {
+     "step": "Measurement configuration and gaps",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "mobility-measurements"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "5.5.1"
+       ]
+      },
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "measurement-gap-and-ul-gap-handling"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Layer 3 filtering and cell quality",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "5.5.3.1",
+        "5.5.3.2",
+        "5.5.3.3"
+       ]
+      },
+      {
+       "spec": "38215-j40",
+       "topics": [
+        "nr-cell-level-measurements"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Measurement events and reporting",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "5.5.4.1",
+        "5.5.4.2",
+        "5.5.4.3",
+        "5.5.4.4",
+        "5.5.4.5",
+        "5.5.4.6",
+        "5.5.4.7",
+        "5.5.4.8",
+        "5.5.4.9",
+        "5.5.5.1",
+        "5.5.5.2",
+        "5.5.5.3"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Handover execution",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "clauses": [
+        "9.2.3.1",
+        "9.2.3.2"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "5.3.5.1",
+        "5.3.5.3",
+        "5.3.5.5"
+       ]
+      },
+      {
+       "spec": "38133-j60",
+       "clauses": [
+        "6.1.1"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Handover failure and reporting",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "5.3.5.8",
+        "5.7.10.6"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "conditional-l1-l2-triggered-mobility",
+    "radio-link-failure-and-beam-failure"
+   ]
+  },
+  {
+   "id": "scg-and-mcg-failure-recovery",
+   "title": "SCG and MCG Failure Recovery in Dual Connectivity",
+   "question": "What happens when the SCG or the MCG fails in dual connectivity, and how is the connection recovered without re-establishment?",
+   "summary": "SCG failure detection and reporting, fast MCG failure recovery, and SCG activation and deactivation.",
+   "feature_areas": [
+    "multi-radio-dual-connectivity",
+    "radio-link-failure-and-beam-failure"
+   ],
+   "steps": [
+    {
+     "step": "Dual connectivity overview",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "multi-radio-dual-connectivity"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "SCG failure detection and reporting",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "5.7.3.1",
+        "5.7.3.2",
+        "5.7.3.3",
+        "5.7.3.4",
+        "5.7.3.5",
+        "scgfailureinformation",
+        "5.7.3a.1",
+        "5.7.3a.2",
+        "5.7.3a.3",
+        "scgfailureinformationeutra"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Fast MCG failure recovery",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "5.7.3b.1",
+        "5.7.3b.2",
+        "5.7.3b.3",
+        "5.7.3b.4",
+        "5.7.3b.5",
+        "mcgfailureinformation"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "SCG activation and deactivation",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "5.3.5.13a",
+        "5.3.5.13b",
+        "5.3.5.13b1"
+       ]
+      },
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "scell-and-scg-activation"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "radio-link-failure-and-beam-failure"
+   ]
+  },
+  {
+   "id": "unified-access-control-barring",
+   "title": "Access Barring Before RRC Setup",
+   "question": "Why does the UE not send RRCSetupRequest or RRCResumeRequest although it has a cell?",
+   "summary": "Access categories and the barring check, barring alleviation, and cell barring and reservation.",
+   "feature_areas": [
+    "system-information-and-access-control"
+   ],
+   "steps": [
+    {
+     "step": "Access control overview",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "clauses": [
+        "7.4"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Access categories and barring check",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "unified-access-control"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Cell barring and reservation",
+     "refs": [
+      {
+       "spec": "38304-j30",
+       "topics": [
+        "cell-reservations-and-access-restrictions"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Connection establishment initiation",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "5.3.3.2"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "initial-access-and-random-access"
+   ]
+  },
+  {
+   "id": "as-security-activation",
+   "title": "AS Security Activation and Integrity Failure",
+   "question": "How is AS security activated, and what happens when integrity protection fails?",
+   "summary": "Security mode command, PDCP ciphering and integrity protection, and integrity check failure handling.",
+   "feature_areas": [
+    "security"
+   ],
+   "steps": [
+    {
+     "step": "Security architecture",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "security"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Security mode command",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "as-security"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Ciphering and integrity protection in PDCP",
+     "refs": [
+      {
+       "spec": "38323-j10",
+       "topics": [
+        "pdcp-ciphering-and-integrity-protection"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Integrity check failure and re-establishment",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "5.3.7.2"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "radio-link-failure-and-beam-failure"
+   ]
+  },
+  {
+   "id": "ue-capability-and-band-combination",
+   "title": "UE Capability and Band Combinations",
+   "question": "How does the network learn which band combinations and features the UE supports?",
+   "summary": "Capability enquiry and transfer, band combinations and feature sets, and capability parameter definitions.",
+   "feature_areas": [
+    "ue-capabilities"
+   ],
+   "steps": [
+    {
+     "step": "Capability retrieval framework",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "ue-capabilities"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Capability enquiry and information",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "ue-capability-transfer"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Band combinations and feature sets",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "bandcombinationlist",
+        "featuresetcombination"
+       ]
+      },
+      {
+       "spec": "38306-j40",
+       "topics": [
+        "capability-parameters-introduction"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Capability constraints and conditionally mandatory features",
+     "refs": [
+      {
+       "spec": "38306-j40",
+       "topics": [
+        "ue-capability-constraints",
+        "conditionally-mandatory-features"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "uplink-transmission-switching"
+   ]
+  },
+  {
+   "id": "link-adaptation-and-retransmission",
+   "title": "Link Adaptation and Retransmission",
+   "question": "Why is downlink throughput low although the radio link is up?",
+   "summary": "CSI measurement and reporting, MCS and TBS determination, HARQ, RLC ARQ and PDCP status reporting.",
+   "feature_areas": [
+    "harq",
+    "rlc",
+    "physical-layer"
+   ],
+   "steps": [
+    {
+     "step": "CSI measurement and reporting",
+     "refs": [
+      {
+       "spec": "38214-j50",
+       "topics": [
+        "csi-cqi-and-resources"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "csi-measconfig",
+        "csi-reportconfig"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "MCS and TBS determination",
+     "refs": [
+      {
+       "spec": "38214-j50",
+       "topics": [
+        "pdsch-mcs-tbs",
+        "pusch-mcs-tbs"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "HARQ operation and feedback",
+     "refs": [
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "dl-sch-data-transfer"
+       ],
+       "clauses": [
+        "5.4.2"
+       ]
+      },
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "harq-ack-codebook-determination"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "RLC ARQ",
+     "refs": [
+      {
+       "spec": "38322-j30",
+       "topics": [
+        "rlc-arq"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "PDCP status report and data recovery",
+     "refs": [
+      {
+       "spec": "38323-j10",
+       "topics": [
+        "pdcp-status-reporting-and-data-recovery"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "beam-management-and-tci-activation"
+   ]
+  },
+  {
+   "id": "uplink-power-and-coverage",
+   "title": "Uplink Power Control and Coverage Limits",
+   "question": "Why is uplink coverage limited, and how do power control, power headroom and coverage enhancements interact?",
+   "summary": "PUSCH, PUCCH, SRS and PRACH power control, power headroom, and coverage enhancements.",
+   "feature_areas": [
+    "physical-layer",
+    "nr-coverage-enhancements"
+   ],
+   "steps": [
+    {
+     "step": "Uplink power control",
+     "refs": [
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "uplink-power-control-general",
+        "uplink-power-control-pusch",
+        "uplink-power-control-pucch",
+        "uplink-power-control-prach"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "power-control-configuration"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Power headroom",
+     "refs": [
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "power-headroom-report"
+       ]
+      },
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "power-headroom-reporting"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Coverage enhancements",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "nr-coverage-enhancements"
+       ]
+      },
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "pucch-repetition"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "uplink-grant-scheduling"
+   ]
+  },
+  {
+   "id": "drx-and-pdcch-monitoring-adaptation",
+   "title": "DRX and PDCCH Monitoring Adaptation",
+   "question": "How do DRX, wake-up signals and PDCCH monitoring adaptation trade latency for UE power?",
+   "summary": "Connected-mode DRX, wake-up signals before DRX on-duration, search space set group switching, PDCCH skipping and SCell dormancy.",
+   "feature_areas": [
+    "ue-power-saving"
+   ],
+   "steps": [
+    {
+     "step": "Power saving overview",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "ue-power-saving"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Connected-mode DRX",
+     "refs": [
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "drx"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "drx-config",
+        "drx-configsecondarygroup"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Wake-up signal in RRC_CONNECTED",
+     "refs": [
+      {
+       "spec": "38213-j50",
+       "clauses": [
+        "10.4D"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Search space set group switching, PDCCH skipping and SCell dormancy",
+     "refs": [
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "pdcch-monitoring-adaptation"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "paging-early-indication-and-low-power-wake-up",
+    "uplink-grant-scheduling"
+   ]
+  },
+  {
+   "id": "bwp-switching",
+   "title": "Bandwidth Part Switching",
+   "question": "When and how fast does the UE switch bandwidth parts?",
+   "summary": "BWP operation and switching triggers, BWP configuration, BWP switch delay and switching interruptions.",
+   "feature_areas": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ],
+   "steps": [
+    {
+     "step": "Bandwidth adaptation overview",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "clauses": [
+        "6.10",
+        "7.8"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "BWP operation and switching triggers",
+     "refs": [
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "bandwidth-part-operation"
+       ]
+      },
+      {
+       "spec": "38321-j40",
+       "topics": [
+        "bwp-and-sul-operation"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "BWP configuration",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "bwp-configuration-options"
+       ],
+       "clauses": [
+        "bwp",
+        "bwp-downlink",
+        "bwp-uplink",
+        "bwp-downlinkdedicated",
+        "bwp-uplinkdedicated"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "BWP switch delay and interruptions",
+     "refs": [
+      {
+       "spec": "38133-j60",
+       "clauses": [
+        "8.6.2",
+        "8.6.2A",
+        "8.6.2B",
+        "8.6.3",
+        "8.6.3A",
+        "8.6.4",
+        "8.2.1.2.7",
+        "8.2.2.2.5"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "redcap-access-and-bwp"
+   ]
+  },
+  {
+   "id": "beam-management-and-tci-activation",
+   "title": "Beam Management and TCI State Activation",
+   "question": "How is the serving beam indicated and changed before beam failure occurs?",
+   "summary": "Quasi co-location and TCI states, TCI activation and indication MAC CEs, L1-RSRP beam reporting and TCI switch delay.",
+   "feature_areas": [
+    "physical-layer"
+   ],
+   "steps": [
+    {
+     "step": "Quasi co-location and TCI states",
+     "refs": [
+      {
+       "spec": "38214-j50",
+       "topics": [
+        "antenna-ports-quasi-co-location"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "tci-state"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "TCI activation and indication",
+     "refs": [
+      {
+       "spec": "38321-j40",
+       "clauses": [
+        "5.18.4",
+        "5.18.5",
+        "5.18.23"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Beam reporting (L1-RSRP)",
+     "refs": [
+      {
+       "spec": "38214-j50",
+       "clauses": [
+        "5.2.1.4.3"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "TCI state switch delay",
+     "refs": [
+      {
+       "spec": "38133-j60",
+       "clauses": [
+        "8.10.1",
+        "8.10.2",
+        "8.10.4",
+        "8.10.5",
+        "8.10A.1",
+        "8.10A.2",
+        "8.10A.3",
+        "8.10A.4",
+        "8.10A.5"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "radio-link-failure-and-beam-failure"
+   ]
+  },
+  {
+   "id": "tdd-slot-configuration",
+   "title": "TDD Slot Configuration",
+   "question": "Which slots and symbols are downlink, uplink or flexible, and who decides?",
+   "summary": "Semi-static TDD UL/DL configuration, dynamic slot format indication, and subband full duplex.",
+   "feature_areas": [
+    "physical-layer",
+    "sbfd"
+   ],
+   "steps": [
+    {
+     "step": "Semi-static and dynamic slot configuration",
+     "refs": [
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "slot-format"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "tdd-ul-dl-configcommon",
+        "tdd-ul-dl-configdedicated",
+        "slotformatindicator",
+        "slotformatcombinationspercell"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Subband full duplex",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "sbfd"
+       ]
+      },
+      {
+       "spec": "38214-j50",
+       "topics": [
+        "sbfd"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": []
+  },
+  {
+   "id": "sib1-on-demand-request",
+   "title": "On-Demand SIB1 and System Information Requests",
+   "question": "How can a UE obtain SIB1 or other system information that the cell does not broadcast continuously?",
+   "summary": "Network energy saving with on-demand SIB1, the SIB1 request procedure, and on-demand system information requests.",
+   "feature_areas": [
+    "system-information-and-access-control",
+    "network-energy-saving"
+   ],
+   "steps": [
+    {
+     "step": "Network energy saving",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "network-energy-saving"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "SIB1 request procedure",
+     "refs": [
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "sib1-request"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "On-demand system information request",
+     "refs": [
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "5.2.2.3",
+        "rrcsysteminforequest",
+        "dedicatedsibrequest"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "on-demand-ssb-and-scell-activation",
+    "initial-access-and-random-access"
+   ]
+  },
+  {
+   "id": "ntn-timing-and-satellite-switch",
+   "title": "NTN Timing and Satellite Switch",
+   "question": "How does a UE keep uplink timing on a satellite link, and what happens when the serving satellite changes?",
+   "summary": "NTN timing and synchronization, transmission timing adjustment, NTN configuration, and mobility and satellite switch with resynchronization.",
+   "feature_areas": [
+    "non-terrestrial-networks"
+   ],
+   "steps": [
+    {
+     "step": "NTN timing and synchronization",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "clauses": [
+        "16.14.1",
+        "16.14.2"
+       ]
+      },
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "transmission-timing-adjustments"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "non-terrestrial-networks"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Mobility and satellite switch",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "clauses": [
+        "16.14.3",
+        "16.14.4"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "clauses": [
+        "5.7.19"
+       ]
+      },
+      {
+       "spec": "38133-j60",
+       "clauses": [
+        "6.1C.1",
+        "6.1C.2",
+        "6.1C.3"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": []
+  },
+  {
+   "id": "redcap-access-and-bwp",
+   "title": "RedCap Access and Bandwidth Restrictions",
+   "question": "How does a RedCap UE identify itself, get access, and operate within its reduced bandwidth?",
+   "summary": "RedCap identification, access and camping restrictions, physical-layer differences, and RedCap RRM requirements.",
+   "feature_areas": [
+    "reduced-capability-devices"
+   ],
+   "steps": [
+    {
+     "step": "Identification, access and camping restrictions",
+     "refs": [
+      {
+       "spec": "38300-j40",
+       "topics": [
+        "reduced-capability-devices"
+       ]
+      },
+      {
+       "spec": "38331-j40",
+       "topics": [
+        "reduced-capability-devices"
+       ]
+      },
+      {
+       "spec": "38306-j40",
+       "topics": [
+        "reduced-capability-devices"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "Physical-layer procedures",
+     "refs": [
+      {
+       "spec": "38213-j50",
+       "topics": [
+        "redcap-ue"
+       ]
+      }
+     ]
+    },
+    {
+     "step": "RRM requirements",
+     "refs": [
+      {
+       "spec": "38133-j60",
+       "clauses": [
+        "6.2.1B",
+        "6.2.2B"
+       ]
+      }
+     ]
+    }
+   ],
+   "related": [
+    "initial-access-and-random-access",
+    "bwp-switching"
+   ]
+  }
+ ]
+}

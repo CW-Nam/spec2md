@@ -1,0 +1,170 @@
+{
+ "spec": "TS 36.304",
+ "version": "19.3.0",
+ "topics": [
+  {
+   "id": "non-public-networks",
+   "title": "Non-Public Networks",
+   "summary": "E-UTRA cell restrictions and manual CSG selection.",
+   "clauses": [
+    "5.3",
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.5.1",
+    "5.5.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "eps-interworking",
+   "title": "EPS Interworking",
+   "summary": "UE camping on E-UTRA connected to the 5GC.",
+   "clauses": [
+    "12"
+   ],
+   "related": []
+  },
+  {
+   "id": "cellular-iot",
+   "title": "Cellular Iot",
+   "summary": "NB-IoT idle mode and coverage-related paging.",
+   "clauses": [
+    "4.4",
+    "7.6",
+    "7.7"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-sidelink-communication",
+   "title": "LTE Sidelink Communication",
+   "summary": "LTE idle mode sidelink operation, synchronization and cell selection.",
+   "clauses": [
+    "11.1",
+    "11.2",
+    "11.3",
+    "11.4",
+    "11.4.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "mobility-overview-and-idle-inactive",
+   "title": "Mobility Overview and RRC_IDLE/RRC_INACTIVE Mobility",
+   "summary": "LTE idle mode architecture, cell selection, reselection and tracking area registration.",
+   "clauses": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "5.2.2",
+    "5.2.3",
+    "5.2.4.1",
+    "5.2.4.2",
+    "5.2.4.2a",
+    "5.2.4.3",
+    "5.2.4.4",
+    "5.2.4.5",
+    "5.2.4.6",
+    "5.2.4.6a",
+    "5.2.4.7",
+    "5.2.4.8",
+    "5.2.4.9",
+    "5.2.4.10",
+    "5.2.4.11",
+    "5.2.4.12",
+    "5.2.4.13",
+    "5.2.6",
+    "5.2.7",
+    "5.2.7a",
+    "5.2.8",
+    "5.2.8a",
+    "5.2.9",
+    "5.4",
+    "10"
+   ],
+   "related": [
+    "mobility-measurements"
+   ]
+  },
+  {
+   "id": "plmn-selection-and-roaming",
+   "title": "PLMN Selection and Roaming",
+   "summary": "LTE PLMN selection in idle mode.",
+   "clauses": [
+    "5.1",
+    "5.1.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "non-3gpp-access",
+   "title": "Non-3GPP Access",
+   "summary": "LTE idle mode RAN-assisted WLAN interworking.",
+   "clauses": [
+    "5.6",
+    "5.6.1",
+    "5.6.2",
+    "5.6.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "system-information-and-access-control",
+   "title": "System Information and Access Control",
+   "summary": "E-UTRA system information reception in idle mode.",
+   "clauses": [
+    "6.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "multicast-broadcast-services",
+   "title": "Multicast and Broadcast Services",
+   "summary": "MBMS reception in LTE idle mode.",
+   "clauses": [
+    "6.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "paging",
+   "title": "Paging",
+   "summary": "LTE idle mode paging, eDRX, wake-up signaling and hashed IDs.",
+   "clauses": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5.1",
+    "7.5.2",
+    "7.5.3",
+    "7.5.4",
+    "7.5.5",
+    "B"
+   ],
+   "related": []
+  },
+  {
+   "id": "mobility-measurements",
+   "title": "Measurements",
+   "summary": "LTE idle mode logged and accessibility measurements.",
+   "clauses": [
+    "8",
+    "9"
+   ],
+   "related": [
+    "mobility-overview-and-idle-inactive"
+   ]
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "3.3",
+  "5.2.1"
+ ]
+}

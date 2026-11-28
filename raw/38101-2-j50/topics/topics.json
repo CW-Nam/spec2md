@@ -1,0 +1,316 @@
+{
+ "spec": "TS 38.101-2",
+ "version": "19.5.0",
+ "topics": [
+  {
+   "id": "mimo-and-beam-management",
+   "title": "MIMO and Beam Management",
+   "summary": "NR RF requirements for MIMO, beam correspondence and antenna operation across multiple directions.",
+   "clauses": [
+    "5.2D",
+    "5.2K",
+    "5.3D",
+    "5.3K",
+    "5.5D",
+    "5.5K",
+    "6.2D.1",
+    "6.2D.2",
+    "6.2D.3",
+    "6.2D.4",
+    "6.2K.1",
+    "6.2K.2",
+    "6.2K.3",
+    "6.2K.4",
+    "6.3D.0",
+    "6.3D.1",
+    "6.3D.2",
+    "6.3D.3",
+    "6.4D.0",
+    "6.4D.1",
+    "6.4D.2",
+    "6.4D.3",
+    "6.4D.4",
+    "6.5D.1",
+    "6.5D.2",
+    "6.5D.3",
+    "6.6.1",
+    "6.6.2",
+    "6.6.4",
+    "6.6.6",
+    "6.6.7",
+    "6.6.8",
+    "6.6N.1",
+    "6.6N.4",
+    "7.3K.0",
+    "7.3K.3",
+    "7.3K.6",
+    "F.10.2",
+    "F.10.3",
+    "L.1",
+    "L.2"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation",
+   "summary": "NR carrier aggregation RF requirements and applicable band combinations.",
+   "clauses": [
+    "5.2A.1",
+    "5.2A.2",
+    "5.3A.2",
+    "5.3A.4",
+    "5.4A.1",
+    "5.5A",
+    "5.5A.1",
+    "5.5A.2",
+    "5.5A.3"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation-clause-6",
+    "mimo-and-beam-management"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-6",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — Transmitter characteristics (6)",
+   "summary": "This topic covers carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation material in the listed clauses between 6.2A.1 and 7.3A.2.",
+   "clauses": [
+    "6.2A.1",
+    "6.2A.2",
+    "6.2A.3",
+    "6.2A.4",
+    "6.2A.5",
+    "6.3A.1",
+    "6.3A.2",
+    "6.3A.3",
+    "6.3A.4",
+    "6.4A.0",
+    "6.4A.1",
+    "6.4A.2",
+    "6.5A.1",
+    "6.5A.2",
+    "6.5A.3",
+    "6.6A",
+    "7.3A.2"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "ue-power-saving",
+   "title": "UE Power Saving",
+   "summary": "NR RF and demodulation requirements for low-power wake-up signaling.",
+   "clauses": [
+    "5.2M",
+    "5.3M.1",
+    "5.3M.2",
+    "7.1M",
+    "7.2M",
+    "7.3M.1",
+    "7.3M.2",
+    "7.3M.4",
+    "7.4M",
+    "7.5M.1",
+    "7.5M.2",
+    "7.5M.3",
+    "7.9M",
+    "A.3M"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-rf-requirements-and-applicability",
+   "title": "NR RF Requirements and Applicability",
+   "summary": "This topic covers the material in clause 4 on general.",
+   "clauses": [
+    "4.1",
+    "4.2",
+    "4.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-operating-bands-and-channel-arrangement",
+   "title": "NR UE Operating bands and channel arrangement",
+   "summary": "This topic covers the material in clause 5 on operating bands and channel arrangement.",
+   "clauses": [
+    "5.1",
+    "5.2",
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.3.4",
+    "5.3.5",
+    "5.4.1",
+    "5.4.2",
+    "5.4.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-transmitter-characteristics",
+   "title": "NR UE Transmitter characteristics",
+   "summary": "This topic covers the material in clause 6 on transmitter characteristics.",
+   "clauses": [
+    "6.1",
+    "6.2.1",
+    "6.2.2",
+    "6.2.3",
+    "6.2.4",
+    "6.2.5",
+    "6.3.1",
+    "6.3.2",
+    "6.3.3",
+    "6.3.4",
+    "6.4.1",
+    "6.4.2",
+    "6.5.1",
+    "6.5.2",
+    "6.5.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-receiver-characteristics",
+   "title": "NR UE Receiver characteristics",
+   "summary": "This topic covers the material in clause 7 on receiver characteristics.",
+   "clauses": [
+    "7.1",
+    "7.2",
+    "7.3.1",
+    "7.3.2",
+    "7.3.4",
+    "7.3A.3",
+    "7.4",
+    "7.4A",
+    "7.4A.1",
+    "7.4A.3",
+    "7.5",
+    "7.5A",
+    "7.5A.1",
+    "7.5A.2",
+    "7.5A.3",
+    "7.6.1",
+    "7.6.2",
+    "7.6A.2",
+    "7.9"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-measurement-channels",
+   "title": "NR UE Measurement channels",
+   "summary": "This topic covers the material in clause A on measurement channels.",
+   "clauses": [
+    "A.2.3",
+    "A.3.1",
+    "A.3.3",
+    "A.5.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-downlink-physical-channels",
+   "title": "NR UE Downlink physical channels",
+   "summary": "This topic covers the material in clause C on downlink physical channels.",
+   "clauses": [
+    "C.2",
+    "C.3.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-characteristics-of-the-interfering-signal",
+   "title": "NR UE Characteristics of the interfering signal",
+   "summary": "This topic covers the material in clause D on characteristics of the interfering signal.",
+   "clauses": [
+    "D.1",
+    "D.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-environmental-conditions",
+   "title": "NR UE Environmental conditions",
+   "summary": "This topic covers the material in clause E on environmental conditions.",
+   "clauses": [
+    "E.1",
+    "E.2",
+    "E.2.1",
+    "E.2.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-transmit-modulation",
+   "title": "NR UE Transmit modulation",
+   "summary": "This topic covers the material in clause F on transmit modulation.",
+   "clauses": [
+    "F.1",
+    "F.2",
+    "F.3",
+    "F.4",
+    "F.5.1",
+    "F.5.2",
+    "F.5.3",
+    "F.5.4",
+    "F.5.5",
+    "F.6",
+    "F.7",
+    "F.8.1",
+    "F.8.2",
+    "F.8.3",
+    "F.8.4",
+    "F.10.1",
+    "F.10.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-difference-of-relative-phase-and-power-errors",
+   "title": "NR UE Difference of relative phase and power errors",
+   "summary": "This topic covers the material in clause G on difference of relative phase and power errors.",
+   "clauses": [
+    "G.0",
+    "G.1",
+    "G.2",
+    "G.2.1",
+    "G.2.2",
+    "G.2.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-modified-mpr-behavior",
+   "title": "NR UE Modified MPR behavior",
+   "summary": "This topic covers the material in clause H on modified MPR behavior.",
+   "clauses": [
+    "H.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-ue-coordinate-system",
+   "title": "NR UE UE coordinate system",
+   "summary": "This topic covers the material in clause J on uE coordinate system.",
+   "clauses": [
+    "J.1",
+    "J.2",
+    "J.3"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "3.3"
+ ]
+}

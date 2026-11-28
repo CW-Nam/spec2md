@@ -1,0 +1,383 @@
+{
+ "spec": "TS 38.211",
+ "version": "19.5.0",
+ "topics": [
+  {
+   "id": "frame-structure-and-numerology",
+   "title": "Frame Structure and Numerologies",
+   "summary": "Frame, subframe and slot structure and supported numerologies.",
+   "clauses": [
+    "4.1",
+    "4.2",
+    "4.3.1",
+    "4.3.2"
+   ],
+   "related": [
+    "physical-resources-and-resource-grid"
+   ]
+  },
+  {
+   "id": "physical-resources-and-resource-grid",
+   "title": "Physical Resources and Resource Grid",
+   "summary": "Antenna ports, resource grid, resource elements, resource blocks, bandwidth parts, MBS frequency resource and carrier aggregation.",
+   "clauses": [
+    "4.4.1",
+    "4.4.2",
+    "4.4.3",
+    "4.4.4",
+    "4.4.5",
+    "4.4.6",
+    "4.5"
+   ],
+   "related": [
+    "frame-structure-and-numerology"
+   ]
+  },
+  {
+   "id": "modulation-mapper",
+   "title": "Modulation Mapper",
+   "summary": "Modulation mapping for BPSK through 1024QAM.",
+   "clauses": [
+    "5.1",
+    "5.1.1",
+    "5.1.2",
+    "5.1.3",
+    "5.1.4",
+    "5.1.5",
+    "5.1.6",
+    "5.1.7"
+   ],
+   "related": []
+  },
+  {
+   "id": "pseudo-random-sequence-generation",
+   "title": "Pseudo-Random Sequence Generation",
+   "summary": "Pseudo-random sequence generation used across channels and signals.",
+   "clauses": [
+    "5.2.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "low-papr-sequences",
+   "title": "Low-PAPR Sequence Generation",
+   "summary": "Low-PAPR sequence generation types 1 and 2.",
+   "clauses": [
+    "5.2.2",
+    "5.2.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "ofdm-signal-generation",
+   "title": "OFDM Baseband Signal Generation and Upconversion",
+   "summary": "OFDM baseband signal generation for all channels, PRACH and RIM-RS, and modulation and upconversion.",
+   "clauses": [
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "uplink-physical-channel-overview",
+   "title": "Uplink Physical Channels and Resources Overview",
+   "summary": "Overview of uplink physical channels, signals and physical resources.",
+   "clauses": [
+    "6.1.1",
+    "6.1.2",
+    "6.2",
+    "6.2.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "pusch-processing",
+   "title": "Physical Uplink Shared Channel Processing",
+   "summary": "PUSCH scrambling, modulation, layer mapping, transform precoding, precoding and resource mapping.",
+   "clauses": [
+    "6.3.1.1",
+    "6.3.1.2",
+    "6.3.1.2a",
+    "6.3.1.3",
+    "6.3.1.4",
+    "6.3.1.5",
+    "6.3.1.6",
+    "6.3.1.7"
+   ],
+   "related": [
+    "dmrs-for-pusch"
+   ]
+  },
+  {
+   "id": "pucch",
+   "title": "Physical Uplink Control Channel",
+   "summary": "PUCCH formats, sequences and mapping.",
+   "clauses": [
+    "6.3.2"
+   ],
+   "related": [
+    "dmrs-for-pucch"
+   ]
+  },
+  {
+   "id": "prach",
+   "title": "Physical Random Access Channel",
+   "summary": "PRACH sequence generation and mapping to physical resources.",
+   "clauses": [
+    "6.3.3.1",
+    "6.3.3.2"
+   ],
+   "related": [
+    "ofdm-signal-generation",
+    "initial-access-and-random-access"
+   ]
+  },
+  {
+   "id": "dmrs-for-pusch",
+   "title": "Demodulation Reference Signal for PUSCH",
+   "summary": "Uplink DMRS for PUSCH.",
+   "clauses": [
+    "6.4.1.1"
+   ],
+   "related": [
+    "pusch-processing"
+   ]
+  },
+  {
+   "id": "ptrs-for-pusch",
+   "title": "Phase-Tracking Reference Signals for PUSCH",
+   "summary": "Uplink PT-RS for PUSCH.",
+   "clauses": [
+    "6.4.1.2"
+   ],
+   "related": [
+    "pusch-processing"
+   ]
+  },
+  {
+   "id": "dmrs-for-pucch",
+   "title": "Demodulation Reference Signal for PUCCH",
+   "summary": "Uplink DMRS for PUCCH.",
+   "clauses": [
+    "6.4.1.3"
+   ],
+   "related": [
+    "pucch"
+   ]
+  },
+  {
+   "id": "sounding-reference-signal",
+   "title": "Sounding Reference Signal",
+   "summary": "Uplink SRS.",
+   "clauses": [
+    "6.4.1.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "downlink-physical-channel-overview",
+   "title": "Downlink Physical Channels and Resources Overview",
+   "summary": "Overview of downlink physical channels, signals and physical resources.",
+   "clauses": [
+    "7.1.1",
+    "7.1.2",
+    "7.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "pdsch",
+   "title": "Physical Downlink Shared Channel",
+   "summary": "PDSCH processing and mapping.",
+   "clauses": [
+    "7.3.1"
+   ],
+   "related": [
+    "dmrs-for-pdsch",
+    "ptrs-for-pdsch"
+   ]
+  },
+  {
+   "id": "pdcch",
+   "title": "Physical Downlink Control Channel",
+   "summary": "PDCCH processing and mapping.",
+   "clauses": [
+    "7.3.2"
+   ],
+   "related": [
+    "dmrs-for-pdcch"
+   ]
+  },
+  {
+   "id": "pbch",
+   "title": "Physical Broadcast Channel",
+   "summary": "PBCH processing.",
+   "clauses": [
+    "7.3.3"
+   ],
+   "related": [
+    "dmrs-for-pbch",
+    "ss-pbch-block"
+   ]
+  },
+  {
+   "id": "dmrs-for-pdsch",
+   "title": "Demodulation Reference Signals for PDSCH",
+   "summary": "Downlink DMRS for PDSCH.",
+   "clauses": [
+    "7.4.1.1"
+   ],
+   "related": [
+    "pdsch"
+   ]
+  },
+  {
+   "id": "ptrs-for-pdsch",
+   "title": "Phase-Tracking Reference Signals for PDSCH",
+   "summary": "Downlink PT-RS for PDSCH.",
+   "clauses": [
+    "7.4.1.2"
+   ],
+   "related": [
+    "pdsch"
+   ]
+  },
+  {
+   "id": "dmrs-for-pdcch",
+   "title": "Demodulation Reference Signals for PDCCH",
+   "summary": "Downlink DMRS for PDCCH.",
+   "clauses": [
+    "7.4.1.3"
+   ],
+   "related": [
+    "pdcch"
+   ]
+  },
+  {
+   "id": "dmrs-for-pbch",
+   "title": "Demodulation Reference Signals for PBCH",
+   "summary": "Downlink DMRS for PBCH.",
+   "clauses": [
+    "7.4.1.4"
+   ],
+   "related": [
+    "pbch"
+   ]
+  },
+  {
+   "id": "csi-reference-signals",
+   "title": "CSI Reference Signals",
+   "summary": "CSI-RS.",
+   "clauses": [
+    "7.4.1.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "rim-reference-signals",
+   "title": "RIM Reference Signals",
+   "summary": "RIM-RS.",
+   "clauses": [
+    "7.4.1.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "positioning-reference-signals",
+   "title": "Positioning Reference Signals",
+   "summary": "Downlink PRS.",
+   "clauses": [
+    "7.4.1.7"
+   ],
+   "related": []
+  },
+  {
+   "id": "synchronization-signals",
+   "title": "Synchronization Signals",
+   "summary": "PSS and SSS.",
+   "clauses": [
+    "7.4.2"
+   ],
+   "related": [
+    "ss-pbch-block"
+   ]
+  },
+  {
+   "id": "ss-pbch-block",
+   "title": "SS/PBCH Block",
+   "summary": "SS/PBCH block structure and mapping.",
+   "clauses": [
+    "7.4.3"
+   ],
+   "related": [
+    "synchronization-signals",
+    "pbch",
+    "initial-access-and-random-access"
+   ]
+  },
+  {
+   "id": "wake-up-and-low-power-sync-signals",
+   "title": "Wake-up Signal and Low-Power Synchronization Signal",
+   "summary": "WUS and LP-SS.",
+   "clauses": [
+    "7.4.4",
+    "7.4.5"
+   ],
+   "related": [
+    "paging-early-indication-and-low-power-wake-up"
+   ]
+  },
+  {
+   "id": "sidelink-overview-and-resources",
+   "title": "Sidelink Overview and Physical Resources",
+   "summary": "Sidelink physical channel and signal overview, numerologies, frame structure, antenna ports and resource grid.",
+   "clauses": [
+    "8.1.1",
+    "8.1.2",
+    "8.2.1",
+    "8.2.2",
+    "8.2.3",
+    "8.2.4",
+    "8.2.5",
+    "8.2.6",
+    "8.2.7",
+    "8.2.8",
+    "8.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "sidelink-physical-channels",
+   "title": "Sidelink Physical Channels",
+   "summary": "PSSCH, PSCCH, PSBCH and PSFCH.",
+   "clauses": [
+    "8.3.1",
+    "8.3.2",
+    "8.3.3",
+    "8.3.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "sidelink-reference-and-sync-signals",
+   "title": "Sidelink Reference and Synchronization Signals",
+   "summary": "Sidelink reference signals, S-SS and S-SS/PSBCH block.",
+   "clauses": [
+    "8.4.1",
+    "8.4.2",
+    "8.4.3"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "3.3"
+ ]
+}

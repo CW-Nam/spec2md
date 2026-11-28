@@ -1,6 +1,6 @@
 ---
 name: topic-grouping
-description: "spec2md로 조항별로 나눈 3GPP 규격 출력(raw/{spec}/manifest.json)을 읽고, 여러 조항을 LLM 위키 항목에 알맞은 주제(topic)로 묶는 topics/topics.json을 작성한다. '주제별로 묶어줘', '토픽 매니페스트 만들어줘', '주제 분류 다시', 조항-주제 매핑 수정에 사용한다. 조항 단위 변환 자체는 spec-md-conversion, 주제 파일 생성 명령 구현도 spec-md-conversion 스킬이 다룬다."
+description: "spec2md로 조항별로 나눈 3GPP 규격 출력(raw/{spec}/manifest.json)을 읽고, 여러 조항을 LLM 위키 항목에 알맞은 주제(topic)로 묶는 topics/topics.json을 작성한다. '주제별로 묶어줘', '토픽 매니페스트 만들어줘', '주제 분류 다시', 조항-주제 매핑 수정, 여러 규격에 걸친 질문을 묶는 시나리오(raw/scenarios.json) 작성·검사에 사용한다. 조항 단위 변환 자체는 spec-md-conversion, 주제 파일 생성 명령 구현도 spec-md-conversion 스킬이 다룬다."
 ---
 
 # 조항을 주제로 묶기
@@ -39,3 +39,9 @@ uv run --project "${CLAUDE_PLUGIN_ROOT}" python "${CLAUDE_SKILL_DIR}/scripts/che
 ## 다시 실행할 때
 
 기존 `topics.json`이 있으면 읽고, 요청받은 부분만 고친다. 기존 id는 바꾸지 않는다. 주제를 나누거나 합치면 `related`에 이전 id를 남긴다.
+
+## 규격을 가로지르는 질문(시나리오)
+
+"초기 접속은 어디서 실패했나?"처럼 여러 규격에 걸친 질문은 규격별 주제로 만들지 않는다. `raw/scenarios.json`에 시나리오로 적는다. 시나리오는 단계마다 규격과 기존 주제 id(필요하면 조항 번호)를 가리킨다. 기존 주제의 합집합에 불과한 규격별 주제를 만들면 같은 본문이 위키에 두 번 들어가기 때문이다. 형식, 작성 원칙, 검사 방법은 `references/scenarios.md`에 있다.
+
+`topics.json`에서 주제 id를 없애거나 바꿨다면 `check_scenarios.py raw`도 다시 실행한다. 시나리오가 그 id를 가리키고 있을 수 있다.

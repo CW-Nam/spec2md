@@ -1,0 +1,871 @@
+{
+ "spec": "TS 38.300",
+ "version": "19.4.0",
+ "topics": [
+  {
+   "id": "overall-architecture-and-interfaces",
+   "title": "Overall Architecture and Interfaces",
+   "summary": "Overall NG-RAN architecture, functional split, NG and Xn interfaces, radio protocol architecture and transport of NAS messages.",
+   "clauses": [
+    "4.1",
+    "4.2",
+    "4.3.1",
+    "4.3.2",
+    "4.4.1",
+    "4.4.2",
+    "7.6"
+   ],
+   "related": [
+    "ran-sharing",
+    "multi-radio-dual-connectivity",
+    "integrated-access-and-backhaul"
+   ]
+  },
+  {
+   "id": "ran-sharing",
+   "title": "Radio Access Network Sharing",
+   "summary": "RAN sharing and the RAN sharing architecture with multiple cell ID broadcast.",
+   "clauses": [
+    "4.6",
+    "E"
+   ],
+   "related": [
+    "overall-architecture-and-interfaces"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity",
+   "title": "Multi-Radio Dual Connectivity",
+   "summary": "MR-DC architecture and dual connectivity in Layer 2.",
+   "clauses": [
+    "4.5",
+    "6.8"
+   ],
+   "related": [
+    "overall-architecture-and-interfaces",
+    "layer2-overview-and-sublayers"
+   ]
+  },
+  {
+   "id": "integrated-access-and-backhaul",
+   "title": "Integrated Access and Backhaul",
+   "summary": "IAB architecture, protocol stacks, user plane, signalling, mobile IAB, BAP sublayer and IAB resource configuration.",
+   "clauses": [
+    "4.7.1",
+    "4.7.2",
+    "4.7.3",
+    "4.7.4",
+    "4.7.5",
+    "6.11.1",
+    "6.11.2",
+    "6.11.3",
+    "10.9"
+   ],
+   "related": [
+    "network-controlled-repeaters"
+   ]
+  },
+  {
+   "id": "non-public-networks",
+   "title": "Non-Public Networks",
+   "summary": "NPN overview plus SNPN and PNI-NPN support.",
+   "clauses": [
+    "4.8",
+    "16.6.1",
+    "16.6.2",
+    "16.6.3",
+    "16.6.4",
+    "16.6.5",
+    "16.6.6",
+    "16.7.1",
+    "16.7.2",
+    "16.7.3",
+    "16.7.4",
+    "16.7.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "network-controlled-repeaters",
+   "title": "Network-Controlled Repeaters",
+   "summary": "Network-controlled repeater architecture, capabilities, signalling, OAM and management.",
+   "clauses": [
+    "4.9.1",
+    "4.9.2",
+    "4.9.3",
+    "4.9.4",
+    "4.9.5"
+   ],
+   "related": [
+    "integrated-access-and-backhaul"
+   ]
+  },
+  {
+   "id": "nr-femto-nodes-and-wireless-access-backhaul",
+   "title": "NR Femto Nodes and Wireless Access Backhaul",
+   "summary": "Support of NR femto nodes (architecture, functional split, interfaces, access control) and wireless access backhaul.",
+   "clauses": [
+    "4.10.1",
+    "4.10.2",
+    "4.10.3",
+    "4.10.4",
+    "4.11"
+   ],
+   "related": []
+  },
+  {
+   "id": "physical-layer",
+   "title": "Physical Layer",
+   "summary": "Waveform, numerology, frame structure, downlink and uplink transmission, channels and procedures, transport channels and access to shared spectrum, plus deployment annexes on multiple SSBs and shared spectrum.",
+   "clauses": [
+    "5.1",
+    "5.2.1",
+    "5.2.2",
+    "5.2.3",
+    "5.2.4",
+    "5.2.5",
+    "5.2.6",
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.3.4",
+    "5.3.5",
+    "5.3.6",
+    "5.5",
+    "5.6.1",
+    "5.6.2",
+    "B.2",
+    "B.3"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation",
+    "random-access-and-timing-advance",
+    "physical-layer-downlink",
+    "physical-layer-uplink",
+    "physical-layer-ca-transport-channels-and-shared-spectrum",
+    "annexes-informative"
+   ]
+  },
+  {
+   "id": "layer2-overview-and-sublayers",
+   "title": "Layer 2 Overview and Sublayers",
+   "summary": "Layer 2 structure with MAC, RLC and PDCP services, logical channels, HARQ, ARQ, L2 data flow and multi-TRP operation.",
+   "clauses": [
+    "6.1",
+    "6.2.1",
+    "6.2.2",
+    "6.2.3",
+    "6.2.4",
+    "6.3.1",
+    "6.3.2",
+    "6.3.3",
+    "6.4.1",
+    "6.6",
+    "6.12.0",
+    "6.12.1"
+   ],
+   "related": [
+    "qos",
+    "carrier-aggregation-and-bandwidth-adaptation",
+    "multi-radio-dual-connectivity",
+    "scheduling"
+   ]
+  },
+  {
+   "id": "rrc-services-and-states",
+   "title": "RRC Services and States",
+   "summary": "RRC services and functions, RRC protocol states and segmentation of RRC messages.",
+   "clauses": [
+    "7.1",
+    "7.2",
+    "7.10"
+   ],
+   "related": [
+    "system-information-and-access-control",
+    "ue-capabilities",
+    "rrc-services-states-and-system-information",
+    "small-data-transmission"
+   ]
+  },
+  {
+   "id": "system-information-and-access-control",
+   "title": "System Information and Access Control",
+   "summary": "System information overview, scheduling and modification, and access control.",
+   "clauses": [
+    "7.3.1",
+    "7.3.2",
+    "7.3.3",
+    "7.4"
+   ],
+   "related": [
+    "rrc-services-and-states",
+    "rrc-services-states-and-system-information",
+    "initial-access-and-random-access"
+   ]
+  },
+  {
+   "id": "ue-capabilities",
+   "title": "UE Capabilities",
+   "summary": "UE capability retrieval framework, UE assistance information and UE capabilities.",
+   "clauses": [
+    "7.5",
+    "7.9",
+    "14"
+   ],
+   "related": [
+    "rrc-services-and-states",
+    "rrc-services-states-and-system-information"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation",
+   "summary": "Carrier aggregation, supplementary uplink, uplink Tx switching, bandwidth adaptation and activation/deactivation across the physical layer, Layer 2 and RRC, plus the SUL deployment annex.",
+   "clauses": [
+    "5.4.1",
+    "5.4.2",
+    "5.4.3",
+    "5.4.4",
+    "6.7",
+    "6.9",
+    "6.10",
+    "7.7",
+    "7.8",
+    "10.6",
+    "B.1"
+   ],
+   "related": [
+    "physical-layer",
+    "layer2-overview-and-sublayers",
+    "scheduling",
+    "on-demand-ssb-and-scell-activation",
+    "uplink-transmission-switching"
+   ]
+  },
+  {
+   "id": "identities",
+   "title": "Identities",
+   "summary": "UE identities, network identities, user data transport on the CN-RAN interface, and the I-RNTI reference profiles and structure annexes.",
+   "clauses": [
+    "8.1",
+    "8.2",
+    "8.3",
+    "C",
+    "F"
+   ],
+   "related": [
+    "sidelink-identities",
+    "annexes-informative"
+   ]
+  },
+  {
+   "id": "sidelink-identities",
+   "title": "Sidelink Identities",
+   "summary": "Identities used for NR sidelink, V2X sidelink and related communication.",
+   "clauses": [
+    "8.4"
+   ],
+   "related": [
+    "nr-sidelink-communication"
+   ]
+  },
+  {
+   "id": "mobility-overview-and-idle-inactive",
+   "title": "Mobility Overview and RRC_IDLE/RRC_INACTIVE Mobility",
+   "summary": "Mobility overview, mobility in RRC_IDLE and RRC_INACTIVE, extended DRX for idle and inactive UEs, and the SPID priority mapping annex.",
+   "clauses": [
+    "9.1",
+    "9.2.1",
+    "9.2.2",
+    "9.2.10",
+    "D"
+   ],
+   "related": [
+    "paging",
+    "annexes-informative",
+    "small-data-transmission"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover",
+   "title": "Mobility in RRC_CONNECTED",
+   "summary": "Handover, re-establishment, conditional handover, L1/L2 triggered mobility, RACH-less handover and the mobility latency annex.",
+   "clauses": [
+    "9.2.3.1",
+    "9.2.3.2",
+    "9.2.3.3",
+    "9.2.3.4",
+    "9.2.3.5",
+    "9.2.3.6",
+    "9.2.3.7",
+    "G"
+   ],
+   "related": [
+    "annexes-informative",
+    "radio-link-failure-and-beam-failure",
+    "conditional-l1-l2-triggered-mobility"
+   ]
+  },
+  {
+   "id": "mobility-measurements",
+   "title": "Measurements",
+   "summary": "Measurement framework for mobility.",
+   "clauses": [
+    "9.2.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "paging",
+   "title": "Paging",
+   "summary": "Paging procedure and paging collision avoidance.",
+   "clauses": [
+    "9.2.5",
+    "20.2"
+   ],
+   "related": [
+    "paging-early-indication-and-low-power-wake-up"
+   ]
+  },
+  {
+   "id": "random-access-and-timing-advance",
+   "title": "Random Access and Timing Advance",
+   "summary": "Random access procedure and timing advance.",
+   "clauses": [
+    "9.2.6",
+    "9.2.9"
+   ],
+   "related": [
+    "sbfd",
+    "initial-access-and-random-access"
+   ]
+  },
+  {
+   "id": "radio-link-failure-and-beam-failure",
+   "title": "Radio Link Failure and Beam Failure Recovery",
+   "summary": "Radio link failure, beam failure detection and recovery, and the RRC re-establishment procedure.",
+   "clauses": [
+    "9.2.3.3",
+    "9.2.7",
+    "9.2.8"
+   ],
+   "related": [
+    "connected-mobility-handover"
+   ]
+  },
+  {
+   "id": "inter-rat-mobility-and-access-restrictions",
+   "title": "Inter-RAT Mobility and Access Restrictions",
+   "summary": "Mobility between NR and E-UTRA or UTRA, and roaming and access restrictions.",
+   "clauses": [
+    "9.3.1",
+    "9.3.2",
+    "9.3.3",
+    "9.3.4",
+    "9.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "scheduling",
+   "title": "Scheduling",
+   "summary": "Basic scheduler operation, downlink and uplink scheduling, measurements, rate control, E-UTRA-NR resource coordination, cross carrier scheduling, IDC autonomous denial and multi-cell scheduling.",
+   "clauses": [
+    "10.1",
+    "10.2",
+    "10.3",
+    "10.4",
+    "10.5.1",
+    "10.5.2",
+    "10.7",
+    "10.8",
+    "10.10",
+    "10.11"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation",
+    "layer2-overview-and-sublayers",
+    "uplink-grant-scheduling",
+    "xr-delay-status-reporting-and-pdu-set-discard"
+   ]
+  },
+  {
+   "id": "ue-power-saving",
+   "title": "UE Power Saving",
+   "summary": "UE power saving features.",
+   "clauses": [
+    "11"
+   ],
+   "related": [
+    "paging-early-indication-and-low-power-wake-up"
+   ]
+  },
+  {
+   "id": "qos",
+   "title": "QoS",
+   "summary": "SDAP sublayer, QoS framework, explicit congestion notification and QoS handling in RAN.",
+   "clauses": [
+    "6.5",
+    "12.1",
+    "12.2",
+    "A.1",
+    "A.2",
+    "A.3",
+    "A.4",
+    "A.5",
+    "A.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "security",
+   "title": "Security",
+   "summary": "Security principles, termination points, state transitions and mobility.",
+   "clauses": [
+    "13.1",
+    "13.2",
+    "13.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "self-configuration-and-self-optimisation",
+   "title": "Self-Configuration and Self-Optimisation",
+   "summary": "Self-configuration, support for energy saving and self-optimisation.",
+   "clauses": [
+    "15.3.1",
+    "15.3.2",
+    "15.3.3",
+    "15.3.4",
+    "15.4.1",
+    "15.4.2",
+    "15.4.3",
+    "15.5.1",
+    "15.5.2",
+    "15.5.3",
+    "15.5.4",
+    "15.5.5",
+    "15.5.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "urllc",
+   "title": "URLLC",
+   "summary": "Support for URLLC and IIoT features.",
+   "clauses": [
+    "16.1.1",
+    "16.1.2",
+    "16.1.3",
+    "16.1.4",
+    "16.1.5",
+    "16.1.6",
+    "16.1.7",
+    "16.1.8"
+   ],
+   "related": [
+    "urllc-and-ims-voice"
+   ]
+  },
+  {
+   "id": "ims-voice",
+   "title": "IMS Voice",
+   "summary": "Support for IMS voice and MMTEL voice and video enhancements.",
+   "clauses": [
+    "16.2.0",
+    "16.2.1"
+   ],
+   "related": [
+    "urllc-and-ims-voice"
+   ]
+  },
+  {
+   "id": "network-slicing",
+   "title": "Network Slicing",
+   "summary": "Network slicing principles, AMF selection, resource isolation, slice-based cell reselection and signalling.",
+   "clauses": [
+    "16.3.1",
+    "16.3.2",
+    "16.3.3",
+    "16.3.3a",
+    "16.3.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "public-warning-system",
+   "title": "Public Warning System",
+   "summary": "Public warning system support.",
+   "clauses": [
+    "16.4"
+   ],
+   "related": [
+    "emergency-services",
+    "public-warning-and-emergency-services"
+   ]
+  },
+  {
+   "id": "emergency-services",
+   "title": "Emergency Services",
+   "summary": "IMS emergency call, eCall over IMS, fallback and barring exemption for emergency calls.",
+   "clauses": [
+    "16.5.1",
+    "16.5.2",
+    "16.5.3",
+    "16.5.4",
+    "16.5.5"
+   ],
+   "related": [
+    "public-warning-system",
+    "public-warning-and-emergency-services"
+   ]
+  },
+  {
+   "id": "time-sensitive-communications",
+   "title": "Time Sensitive Communications and TSN Transport",
+   "summary": "Time sensitive communications, timing synchronization monitoring, and TSN enabled transport network.",
+   "clauses": [
+    "16.8.1",
+    "16.8.2",
+    "16.8.3",
+    "16.17"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-sidelink-communication",
+   "title": "NR Sidelink Communication",
+   "summary": "NR sidelink physical layer, architecture, resource allocation, Uu control, discovery, SL DRX, IUC, SL-U and sidelink CA.",
+   "clauses": [
+    "5.7.1",
+    "5.7.2",
+    "5.7.3",
+    "5.7.4",
+    "5.7.5",
+    "5.7.6",
+    "16.9.1",
+    "16.9.2",
+    "16.9.3",
+    "16.9.4",
+    "16.9.5",
+    "16.9.6",
+    "16.9.7",
+    "16.9.8",
+    "16.9.9",
+    "16.9.10"
+   ],
+   "related": [
+    "sidelink-identities"
+   ]
+  },
+  {
+   "id": "multicast-broadcast-services",
+   "title": "Multicast and Broadcast Services",
+   "summary": "MBS architecture, group scheduling, and multicast and broadcast handling.",
+   "clauses": [
+    "16.10.1",
+    "16.10.2",
+    "16.10.3",
+    "16.10.4",
+    "16.10.5",
+    "16.10.6"
+   ],
+   "related": [
+    "minimization-of-service-interruption"
+   ]
+  },
+  {
+   "id": "minimization-of-service-interruption",
+   "title": "Minimization of Service Interruption",
+   "summary": "Minimization of service interruption support.",
+   "clauses": [
+    "16.11"
+   ],
+   "related": [
+    "multicast-broadcast-services"
+   ]
+  },
+  {
+   "id": "sidelink-relay",
+   "title": "Sidelink Relay",
+   "summary": "L2 U2N and U2U relay architecture, discovery, selection, control plane and service continuity.",
+   "clauses": [
+    "16.12.1",
+    "16.12.2",
+    "16.12.3",
+    "16.12.4",
+    "16.12.5",
+    "16.12.6",
+    "16.12.7"
+   ],
+   "related": [
+    "multi-path-relay"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices",
+   "title": "RedCap, eRedCap and 2Rx XR Devices",
+   "summary": "Support for reduced capability devices and 2Rx XR devices, including access restrictions and BWP operation.",
+   "clauses": [
+    "16.13.1",
+    "16.13.2",
+    "16.13.3",
+    "16.13.4",
+    "16.13.5",
+    "16.22.1",
+    "16.22.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "non-terrestrial-networks",
+   "title": "Non-Terrestrial Networks",
+   "summary": "NTN timing, mobility, switchover, signalling, location and enhancements, plus the NTN implementation example annex.",
+   "clauses": [
+    "16.14.1",
+    "16.14.2",
+    "16.14.3",
+    "16.14.4",
+    "16.14.5",
+    "16.14.6",
+    "16.14.7",
+    "16.14.8",
+    "16.14.9",
+    "16.14.10",
+    "16.14.11",
+    "16.14.12",
+    "16.14.13",
+    "16.14.14",
+    "B.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "extended-reality-services",
+   "title": "eXtended Reality Services",
+   "summary": "XR awareness, power saving, capacity, PDU set handling, measurement gaps and ECN marking for L4S.",
+   "clauses": [
+    "16.15.1",
+    "16.15.2",
+    "16.15.3",
+    "16.15.4",
+    "16.15.5",
+    "16.15.6",
+    "16.16"
+   ],
+   "related": [
+    "xr-delay-status-reporting-and-pdu-set-discard"
+   ]
+  },
+  {
+   "id": "aerial-ue-communication",
+   "title": "Aerial UE Communication",
+   "summary": "Aerial UE identification, reporting, configurations and interference mitigation.",
+   "clauses": [
+    "16.18.1",
+    "16.18.2",
+    "16.18.3",
+    "16.18.4",
+    "16.18.5",
+    "16.18.6",
+    "16.18.7",
+    "16.18.8",
+    "16.18.9",
+    "16.18.10",
+    "16.18.11"
+   ],
+   "related": []
+  },
+  {
+   "id": "air-to-ground-networks",
+   "title": "Air to Ground Networks",
+   "summary": "Overview, timing and synchronization, and mobility for air to ground networks.",
+   "clauses": [
+    "16.19.1",
+    "16.19.2",
+    "16.19.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "ai-ml-for-ng-ran",
+   "title": "AI/ML for NG-RAN",
+   "summary": "General, principles, data collection and OAM requirements for AI/ML in NG-RAN.",
+   "clauses": [
+    "16.20.1",
+    "16.20.2",
+    "16.20.3",
+    "16.20.4"
+   ],
+   "related": [
+    "ai-ml-for-nr-air-interface"
+   ]
+  },
+  {
+   "id": "multi-path-relay",
+   "title": "Multi-Path Relay",
+   "summary": "Multi-path relay architecture and control plane procedure.",
+   "clauses": [
+    "16.21.1",
+    "16.21.2",
+    "16.21.3"
+   ],
+   "related": [
+    "sidelink-relay"
+   ]
+  },
+  {
+   "id": "ambient-iot",
+   "title": "Ambient IoT",
+   "summary": "A-IoT architecture, physical and MAC layer functions, inventory and command procedures and session release.",
+   "clauses": [
+    "16.23.1",
+    "16.23.2",
+    "16.23.3",
+    "16.23.4",
+    "16.23.5",
+    "16.23.6",
+    "16.23.7",
+    "16.23.8",
+    "16.23.9",
+    "16.23.10"
+   ],
+   "related": []
+  },
+  {
+   "id": "interference-management",
+   "title": "Interference Management",
+   "summary": "Remote and cross-link interference management.",
+   "clauses": [
+    "17.1",
+    "17.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "small-data-transmission",
+   "title": "Small Data Transmission",
+   "summary": "Small data transmission from RRC_INACTIVE over RACH or configured grant, with or without UE context relocation, and MT-SDT.",
+   "clauses": [
+    "18.0",
+    "18.1",
+    "18.2",
+    "18.3",
+    "18.4"
+   ],
+   "related": [
+    "rrc-services-and-states",
+    "mobility-overview-and-idle-inactive"
+   ]
+  },
+  {
+   "id": "nr-coverage-enhancements",
+   "title": "NR Coverage Enhancements",
+   "summary": "Support for NR coverage enhancements.",
+   "clauses": [
+    "19"
+   ],
+   "related": []
+  },
+  {
+   "id": "multi-usim-devices",
+   "title": "Multi-USIM Devices",
+   "summary": "General aspects, UE notification on network switching and temporary UE capability restriction.",
+   "clauses": [
+    "20.1",
+    "20.3",
+    "20.4"
+   ],
+   "related": [
+    "paging"
+   ]
+  },
+  {
+   "id": "qoe-measurements",
+   "title": "QoE Measurements",
+   "summary": "QoE measurement collection, continuity, RAN visible QoE and alignment with MDT.",
+   "clauses": [
+    "21.1",
+    "21.2.1",
+    "21.2.2",
+    "21.2.3",
+    "21.2.4",
+    "21.2.5",
+    "21.3",
+    "21.4",
+    "21.5",
+    "21.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "ai-ml-for-nr-air-interface",
+   "title": "AI/ML for NR Air Interface",
+   "summary": "AI/ML overview, beam management, CSI prediction, positioning and data collection.",
+   "clauses": [
+    "22.1",
+    "22.2.1",
+    "22.2.3",
+    "22.2.4",
+    "22.3",
+    "22.4",
+    "22.5.1",
+    "22.5.2"
+   ],
+   "related": [
+    "ai-ml-for-ng-ran"
+   ]
+  },
+  {
+   "id": "sbfd",
+   "title": "SBFD",
+   "summary": "SBFD general aspects and SBFD random access.",
+   "clauses": [
+    "23.1",
+    "23.2"
+   ],
+   "related": [
+    "random-access-and-timing-advance"
+   ]
+  },
+  {
+   "id": "positioning",
+   "title": "Positioning",
+   "summary": "NR downlink, uplink and sidelink positioning signals and measurements, including AI/ML-based positioning.",
+   "clauses": [
+    "5.2.6",
+    "5.3.6",
+    "5.7.6",
+    "22.4"
+   ],
+   "related": [
+    "physical-layer",
+    "nr-sidelink-communication",
+    "ai-ml-for-nr-air-interface"
+   ]
+  },
+  {
+   "id": "network-energy-saving",
+   "title": "Network Energy Saving",
+   "summary": "NG-RAN network energy saving functions and associated management requirements.",
+   "clauses": [
+    "15.4.1",
+    "15.4.2",
+    "15.4.3"
+   ],
+   "related": [
+    "self-configuration-and-self-optimisation",
+    "ue-power-saving",
+    "on-demand-ssb-and-scell-activation"
+   ]
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "15.1"
+ ]
+}

@@ -64,6 +64,15 @@ description: "링크된 3GPP 규격 사본(linked/)을 근거로 영어 LLM 위�
    - 반영 에이전트는 front matter를 만든다: `type`·`title`은 제안에서, `sources`는 기존 값과 제안의 합집합, `specs`는 출처 조항 파일 front matter의 `spec`·`version`(`"TS 38.321 19.4.0"`), `updated`는 오늘 날짜.
 4. 반영 에이전트의 보고(만들고 고친 페이지 수, lint 결과, 남은 CONFLICT)를 사용자에게 전한다.
 
+## 시나리오 ingest — 규격을 가로지르는 질문 하나
+
+단위는 `raw/scenarios.json`의 시나리오 하나다. 형식은 `topic-grouping` 스킬의 `references/scenarios.md`에 있다.
+
+1. `uv run --project "${CLAUDE_PLUGIN_ROOT}" python "${CLAUDE_PLUGIN_ROOT}/skills/topic-grouping/scripts/check_scenarios.py" raw --json _workspace/04_scenarios_check.json`을 실행한다. ERROR가 있으면 멈추고 보고한다. JSON의 `steps[].files`가 단계별 읽기 목록이다. 읽을 때는 각 `file` 경로 앞에 `linked/`를 붙인 사본을 쓴다.
+2. 단계 순서대로 읽는다. 시나리오가 `large`면 단계 하나씩 읽고 메모한 뒤 다음 단계로 간다. 나가는 참조와 들어오는 참조는 따라가지 않는다. 시나리오가 이미 범위를 정했기 때문이다.
+3. `answers/{scenario id}.md`(type `answer`)를 쓴다. Question 절에는 `question`을 그대로 쓴다. Answer 절은 단계 이름을 소제목으로 삼아 각 단계에서 무엇이 결정되고 무엇이 실패할 수 있는지 출처 링크와 함께 쓴다. Sources 절도 둔다. `feature_areas`에 해당하는 feature 페이지가 있으면 그 페이지의 Related에서 링크한다.
+4. `index.md`의 `## Answers`와 `log.md`(`## [YYYY-MM-DD] ingest | scenario {id}`)를 갱신하고 lint를 실행한다. 여러 시나리오를 한 번에 넣을 때는 위 "일괄 ingest"처럼 제안은 병렬로, 반영은 하나로 한다. 제안 파일 이름은 `_workspace/wiki/scenario_{id}.json`이다.
+
 ## query — 위키로 답하기
 
 1. `wiki/SCHEMA.md` → `wiki/index.md` → 관련 feature·concept 페이지 → 그 페이지의 출처 `linked/` 조항 순서로 내려간다.

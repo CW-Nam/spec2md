@@ -55,6 +55,7 @@ description: "3GPP 규격 .docx를 LLM 위키용 조항·주제별 Markdown raw 
 | 링크만 다시("링크 다시", "linked 갱신") | 3.5 (`spec-linking` 스킬). 변환 도구를 고친 경우 3을 먼저 |
 | 위키 만들어줘·위키에 질문 | 이 스킬이 다루지 않는다. `spec2md:llm-wiki`로 넘기고, `linked/`가 없거나 `raw/`보다 오래됐으면 3.5를 먼저 실행 |
 | 주제 묶음만 요청 | 4. 이미 `topics.json`이 있으면 기존 결과를 고치는 작업이다 |
+| 여러 규격에 걸친 질문·시나리오("초기 접속 실패 분석 묶어줘") | 규격별 주제를 만들지 않고 `raw/scenarios.json`에 시나리오로 쓴다(`topic-grouping` 스킬 `references/scenarios.md`). `check_scenarios.py raw`로 확인한다 |
 | `_workspace/`가 있고 완전히 새 입력 세트 | 기존 `_workspace/`를 `_workspace_{YYYYMMDD_HHMM}/`로 옮기고 새로 시작 |
 
 `3gpp-specs/`가 비어 있으면 사용자에게 docx를 `3gpp-specs/`에 넣어 달라고 요청하고 멈춘다.

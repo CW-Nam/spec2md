@@ -1,0 +1,581 @@
+{
+ "spec": "TS 38.213",
+ "version": "19.5.0",
+ "topics": [
+  {
+   "id": "synchronization-cell-search",
+   "title": "Cell Search and Synchronization",
+   "summary": "Cell search and synchronization procedures for the UE.",
+   "clauses": [
+    "4",
+    "4.1"
+   ],
+   "related": [
+    "initial-access-and-random-access"
+   ]
+  },
+  {
+   "id": "transmission-timing-adjustments",
+   "title": "Transmission Timing Adjustments",
+   "summary": "UE transmission timing adjustment procedures.",
+   "clauses": [
+    "4.2"
+   ],
+   "related": [
+    "initial-access-and-random-access"
+   ]
+  },
+  {
+   "id": "scell-activation-timing",
+   "title": "Secondary Cell Activation/Deactivation Timing",
+   "summary": "Timing for secondary cell activation and deactivation.",
+   "clauses": [
+    "4.3"
+   ],
+   "related": [
+    "on-demand-ssb-and-scell-activation"
+   ]
+  },
+  {
+   "id": "ssb-transmission-adaptation",
+   "title": "SS/PBCH Block Transmission Adaptation",
+   "summary": "Activation, adaptation and deactivation of SS/PBCH block transmission.",
+   "clauses": [
+    "4.4",
+    "11.6"
+   ],
+   "related": [
+    "cell-operation-adaptation",
+    "on-demand-ssb-and-scell-activation"
+   ]
+  },
+  {
+   "id": "radio-link-monitoring",
+   "title": "Radio Link Monitoring",
+   "summary": "Radio link monitoring procedures.",
+   "clauses": [
+    "5"
+   ],
+   "related": [
+    "beam-failure-recovery-link-recovery",
+    "radio-link-failure-and-beam-failure"
+   ]
+  },
+  {
+   "id": "beam-failure-recovery-link-recovery",
+   "title": "Link Recovery (BFD, BFR, Candidate Beam)",
+   "summary": "Link recovery procedures including beam failure detection, candidate beam identification and beam failure recovery.",
+   "clauses": [
+    "6"
+   ],
+   "related": [
+    "radio-link-monitoring",
+    "radio-link-failure-and-beam-failure"
+   ]
+  },
+  {
+   "id": "uplink-power-control-general",
+   "title": "Uplink Power Control General",
+   "summary": "General introduction to uplink power control.",
+   "clauses": [
+    "7"
+   ],
+   "related": []
+  },
+  {
+   "id": "uplink-power-control-pusch",
+   "title": "PUSCH Power Control",
+   "summary": "Uplink power control for the physical uplink shared channel.",
+   "clauses": [
+    "7.1",
+    "7.1.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "uplink-power-control-pucch",
+   "title": "PUCCH Power Control",
+   "summary": "Uplink power control for the physical uplink control channel.",
+   "clauses": [
+    "7.2",
+    "7.2.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "uplink-power-control-srs",
+   "title": "SRS Power Control",
+   "summary": "Uplink power control for sounding reference signals.",
+   "clauses": [
+    "7.3",
+    "7.3.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "uplink-power-control-prach",
+   "title": "PRACH Power Control",
+   "summary": "Uplink power control for the physical random access channel.",
+   "clauses": [
+    "7.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "power-reduction-prioritization",
+   "title": "Transmission Power Reduction Prioritization",
+   "summary": "Prioritization for transmission power reductions.",
+   "clauses": [
+    "7.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "power-control-dual-connectivity",
+   "title": "Power Control for Dual Connectivity",
+   "summary": "Uplink power control in EN-DC, NE-DC and NR-DC.",
+   "clauses": [
+    "7.6",
+    "7.6.1",
+    "7.6.1A",
+    "7.6.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "power-headroom-report",
+   "title": "Power Headroom Report",
+   "summary": "Type 1, Type 2 and Type 3 power headroom reports.",
+   "clauses": [
+    "7.7",
+    "7.7.1",
+    "7.7.2",
+    "7.7.3"
+   ],
+   "related": [
+    "uplink-grant-scheduling"
+   ]
+  },
+  {
+   "id": "random-access-preamble",
+   "title": "Random Access Preamble",
+   "summary": "Random access procedure overview and preamble transmission.",
+   "clauses": [
+    "8",
+    "8.1"
+   ],
+   "related": [
+    "initial-access-and-random-access"
+   ]
+  },
+  {
+   "id": "random-access-type2",
+   "title": "Type-2 Random Access",
+   "summary": "PUSCH and random access response for the Type-2 random access procedure.",
+   "clauses": [
+    "8.1A",
+    "8.2A"
+   ],
+   "related": [
+    "initial-access-and-random-access"
+   ]
+  },
+  {
+   "id": "random-access-response-msg3",
+   "title": "Random Access Response, Msg3 and Contention Resolution",
+   "summary": "Type-1 random access response, PUSCH scheduled by RAR UL grant and contention resolution PDSCH.",
+   "clauses": [
+    "8.2",
+    "8.3",
+    "8.4"
+   ],
+   "related": [
+    "initial-access-and-random-access"
+   ]
+  },
+  {
+   "id": "uci-reporting-general",
+   "title": "UE Procedure for Reporting Control Information",
+   "summary": "General UE procedure for reporting control information.",
+   "clauses": [
+    "9",
+    "9.A"
+   ],
+   "related": []
+  },
+  {
+   "id": "harq-ack-codebook-determination",
+   "title": "HARQ-ACK Codebook Determination",
+   "summary": "Common, CBG-based, Type-1 and Type-3 HARQ-ACK codebook determination and retransmission.",
+   "clauses": [
+    "9.1",
+    "9.1.1",
+    "9.1.2",
+    "9.1.4",
+    "9.1.5"
+   ],
+   "related": [
+    "harq-ack-codebook-type2"
+   ]
+  },
+  {
+   "id": "harq-ack-codebook-type2",
+   "title": "Type-2 HARQ-ACK Codebook",
+   "summary": "Type-2 HARQ-ACK codebook determination, in PUCCH and PUSCH, with grouping and retransmission.",
+   "clauses": [
+    "9.1.3",
+    "9.1.3.1",
+    "9.1.3.2",
+    "9.1.3.3"
+   ],
+   "related": [
+    "harq-ack-codebook-determination"
+   ]
+  },
+  {
+   "id": "pucch-uci-reporting",
+   "title": "UCI Reporting on PUCCH",
+   "summary": "PUCCH resource sets, formats and UE procedures for reporting HARQ-ACK, SR and multiple UCI types.",
+   "clauses": [
+    "9.2",
+    "9.2.1",
+    "9.2.2",
+    "9.2.3",
+    "9.2.4",
+    "9.2.4A",
+    "9.2.5"
+   ],
+   "related": [
+    "uplink-grant-scheduling"
+   ]
+  },
+  {
+   "id": "pucch-repetition",
+   "title": "PUCCH Repetition",
+   "summary": "PUCCH repetition procedure.",
+   "clauses": [
+    "9.2.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "uci-reporting-pusch",
+   "title": "UCI Reporting on PUSCH",
+   "summary": "UCI reporting on PUSCH including UTO-UCI.",
+   "clauses": [
+    "9.3",
+    "9.3.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "pdcch-reception-general",
+   "title": "UE Procedure for Receiving Control Information",
+   "summary": "General UE procedure for receiving control information.",
+   "clauses": [
+    "10"
+   ],
+   "related": []
+  },
+  {
+   "id": "pdcch-search-space-monitoring",
+   "title": "PDCCH Reception Determination",
+   "summary": "UE procedure for determining physical downlink control channel assignments and cross-carrier scheduling.",
+   "clauses": [
+    "10.1",
+    "10.1.1"
+   ],
+   "related": [
+    "uplink-grant-scheduling"
+   ]
+  },
+  {
+   "id": "pdcch-validation",
+   "title": "PDCCH Validation",
+   "summary": "PDCCH validation for DL SPS, UL grant Type 2 and SL configured grant Type 2.",
+   "clauses": [
+    "10.2",
+    "10.2A"
+   ],
+   "related": [
+    "uplink-grant-scheduling"
+   ]
+  },
+  {
+   "id": "pdcch-monitoring-adaptation",
+   "title": "PDCCH Monitoring Adaptation",
+   "summary": "PDCCH monitoring indication, dormancy, search space set group switching and skipping.",
+   "clauses": [
+    "10.3",
+    "10.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "pdcch-wus-paging-early-indication",
+   "title": "PDCCH Monitoring Activation, WUS and Early Indication",
+   "summary": "Early paging indication, TRS indication and PDCCH monitoring activation by WUS.",
+   "clauses": [
+    "10.4A",
+    "10.4B",
+    "10.4C",
+    "10.4D"
+   ],
+   "related": [
+    "paging-early-indication-and-low-power-wake-up"
+   ]
+  },
+  {
+   "id": "pusch-harq-ack-and-gap-cancellation",
+   "title": "PUSCH HARQ-ACK Information and Measurement Gap Cancellation",
+   "summary": "HARQ-ACK information for PUSCH and cancelation of RRM measurement gaps.",
+   "clauses": [
+    "10.5",
+    "10.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "group-common-signalling",
+   "title": "UE-Group Common Signalling",
+   "summary": "General UE-group common signalling.",
+   "clauses": [
+    "11"
+   ],
+   "related": []
+  },
+  {
+   "id": "slot-format",
+   "title": "Slot Configuration and Slot Format",
+   "summary": "Slot configuration and UE procedure for determining slot format.",
+   "clauses": [
+    "11.1",
+    "11.1.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "interruption-cancellation-indication",
+   "title": "Interrupted Transmission and Cancellation Indication",
+   "summary": "Interrupted transmission indication and cancellation indication.",
+   "clauses": [
+    "11.2",
+    "11.2A"
+   ],
+   "related": []
+  },
+  {
+   "id": "group-tpc-srs-switching",
+   "title": "Group TPC Commands and SRS Switching",
+   "summary": "Group TPC commands for PUCCH/PUSCH and SRS switching.",
+   "clauses": [
+    "11.3",
+    "11.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "cell-operation-adaptation",
+   "title": "Adaptation of Cell Operation",
+   "summary": "Adaptation of cell operation.",
+   "clauses": [
+    "11.5"
+   ],
+   "related": [
+    "ssb-transmission-adaptation"
+   ]
+  },
+  {
+   "id": "bandwidth-part-operation",
+   "title": "Bandwidth Part Operation",
+   "summary": "Bandwidth part operation.",
+   "clauses": [
+    "12"
+   ],
+   "related": []
+  },
+  {
+   "id": "type0-pdcch-css",
+   "title": "Type0-PDCCH CSS Monitoring",
+   "summary": "UE procedure for monitoring Type0-PDCCH common search space sets.",
+   "clauses": [
+    "13"
+   ],
+   "related": [
+    "initial-access-and-random-access"
+   ]
+  },
+  {
+   "id": "iab-operation",
+   "title": "Integrated Access-Backhaul Operation",
+   "summary": "Integrated access-backhaul operation.",
+   "clauses": [
+    "14"
+   ],
+   "related": []
+  },
+  {
+   "id": "daps-handover",
+   "title": "Dual Active Protocol Stack Handover",
+   "summary": "Dual active protocol stack based handover.",
+   "clauses": [
+    "15"
+   ],
+   "related": []
+  },
+  {
+   "id": "sidelink-general-sync",
+   "title": "Sidelink General and Synchronization",
+   "summary": "Sidelink UE procedures overview and synchronization.",
+   "clauses": [
+    "16",
+    "16.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "sidelink-power-control",
+   "title": "Sidelink Power Control",
+   "summary": "Sidelink power control, prioritization and carrier aggregation.",
+   "clauses": [
+    "16.2.0",
+    "16.2.1",
+    "16.2.2",
+    "16.2.3",
+    "16.2.3A",
+    "16.2.4",
+    "16.2.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "sidelink-control-information",
+   "title": "Sidelink Control Information Procedures",
+   "summary": "Sidelink procedures for PSFCH and PSCCH control information, including SL PRS resources.",
+   "clauses": [
+    "16.3",
+    "16.3.0",
+    "16.3.1",
+    "16.4",
+    "16.4A"
+   ],
+   "related": []
+  },
+  {
+   "id": "sidelink-harq-ack-uplink",
+   "title": "Sidelink HARQ-ACK Reporting on Uplink",
+   "summary": "Reporting sidelink HARQ-ACK on uplink and codebook determination.",
+   "clauses": [
+    "16.5",
+    "16.5.1",
+    "16.5.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "sidelink-lte-coexistence",
+   "title": "LTE Sidelink and Coexistence",
+   "summary": "LTE sidelink transmission and in-device or co-channel coexistence.",
+   "clauses": [
+    "16.6",
+    "16.7"
+   ],
+   "related": []
+  },
+  {
+   "id": "redcap-ue",
+   "title": "Reduced Capability UE",
+   "summary": "Procedures for RedCap UEs and half-duplex UEs in paired spectrum.",
+   "clauses": [
+    "17",
+    "17.1",
+    "17.1A",
+    "17.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "multicast-broadcast-services",
+   "title": "Multicast Broadcast Services",
+   "summary": "Multicast broadcast services procedures.",
+   "clauses": [
+    "18"
+   ],
+   "related": []
+  },
+  {
+   "id": "pusch-rrc-inactive",
+   "title": "PUSCH Transmission in RRC_INACTIVE",
+   "summary": "Configured-grant and random-access based PUSCH transmission in RRC_INACTIVE.",
+   "clauses": [
+    "19",
+    "19.1",
+    "19.2"
+   ],
+   "related": [
+    "small-data-transmission"
+   ]
+  },
+  {
+   "id": "network-controlled-repeater",
+   "title": "Network Controlled Repeater",
+   "summary": "Network controlled repeater procedures.",
+   "clauses": [
+    "20"
+   ],
+   "related": []
+  },
+  {
+   "id": "l1l2-triggered-mobility",
+   "title": "L1/L2-Triggered Mobility",
+   "summary": "L1/L2-triggered mobility procedures including RACH-less LTM cell switch.",
+   "clauses": [
+    "21",
+    "21.1"
+   ],
+   "related": [
+    "conditional-l1-l2-triggered-mobility"
+   ]
+  },
+  {
+   "id": "rach-less-handover",
+   "title": "RACH-less Handover PUSCH Transmission",
+   "summary": "Configured-grant and dynamic-grant PUSCH transmission in RACH-less handover.",
+   "clauses": [
+    "22",
+    "22.1",
+    "22.2"
+   ],
+   "related": [
+    "conditional-l1-l2-triggered-mobility"
+   ]
+  },
+  {
+   "id": "sib1-request",
+   "title": "SIB1 Reception Request",
+   "summary": "UE procedure to request SIB1 reception.",
+   "clauses": [
+    "23"
+   ],
+   "related": []
+  },
+  {
+   "id": "dl-ca-switching",
+   "title": "Downlink Carrier Aggregation via Switching",
+   "summary": "Downlink carrier aggregation via switching.",
+   "clauses": [
+    "24"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3",
+  "3.1",
+  "3.2",
+  "3.3"
+ ]
+}

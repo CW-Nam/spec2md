@@ -14,7 +14,7 @@
 
 - `raw/`는 원문에 충실한 변환본이고, `linked/`는 그 사본에 링크를 더한 것이다. 둘 다 생성물이라 직접 고치지 않고 다시 만든다.
 - 위키는 `linked/`만 인용한다.
-- `3gpp-specs/`, `raw/`, `linked/`, `wiki/`는 git에 올리지 않는다.
+- `3gpp-specs/`, `raw/`, `linked/`, `wiki/`는 git에 올리지 않는다. 예외로 사람이 고르는 `raw/*/topics/topics.json`과 `raw/scenarios.json`은 추적한다.
 
 ## 설치
 
@@ -104,6 +104,7 @@ uv run --project plugin spec2md topics raw/38213-j50/                # topics/to
 | `plugin/skills/spec2md-orchestrator/scripts/check_all.py` | `3gpp-specs/` 전체에 대한 raw 출력 |
 | `plugin/skills/spec-linking/scripts/check_links.py` | `linked/`의 링크·앵커·원문 일치 |
 | `plugin/skills/topic-grouping/scripts/check_topics.py` | `topics.json` |
+| `plugin/skills/topic-grouping/scripts/check_scenarios.py` | `raw/scenarios.json`(규격을 가로지르는 질문의 단계별 주제·조항 색인) |
 | `plugin/skills/llm-wiki/scripts/lint_wiki.py` | `wiki/` |
 
 출력 형식의 기준은 [`plugin/skills/spec-md-conversion/references/output-contract.md`](plugin/skills/spec-md-conversion/references/output-contract.md)다. 형식을 바꾸면 변환 도구와 검사 스크립트를 함께 고친다.

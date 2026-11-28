@@ -1,0 +1,638 @@
+{
+ "spec": "TS 24.301",
+ "version": "19.8.0",
+ "topics": [
+  {
+   "id": "non-terrestrial-networks",
+   "title": "Non-Terrestrial Networks",
+   "summary": "EPS NAS for satellite E-UTRAN access.",
+   "clauses": [
+    "4.9A",
+    "4.11.1",
+    "4.11.2",
+    "4.11.3",
+    "4.11.4",
+    "4.11.5"
+   ],
+   "related": [
+    "cellular-iot"
+   ]
+  },
+  {
+   "id": "cellular-iot",
+   "title": "Cellular Iot",
+   "summary": "EPS NAS for NB-IoT and wideband IoT, including NB-IoT capability handling.",
+   "clauses": [
+    "4.7",
+    "4.8.1",
+    "4.8.2",
+    "4.9"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "eps-nas-general",
+   "title": "EPS NAS General",
+   "summary": "EPS NAS architecture, mode of operation and common message encoding.",
+   "clauses": [
+    "4.1",
+    "4.2",
+    "4.2A",
+    "4.3.1",
+    "4.3.2",
+    "4.5",
+    "4.6.1",
+    "5.1.1",
+    "5.1.2",
+    "5.1.3",
+    "5.1.4",
+    "5.1.5",
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.3.3a",
+    "5.3.4",
+    "5.3.5",
+    "5.3.6",
+    "5.3.7",
+    "5.3.7a",
+    "5.3.7b",
+    "5.3.8",
+    "5.3.9",
+    "5.3.9A",
+    "5.3.10",
+    "5.3.11",
+    "5.3.12",
+    "5.3.13",
+    "5.3.14",
+    "5.3.15",
+    "5.3.16",
+    "5.3.17",
+    "5.3.18",
+    "5.3.19",
+    "5.3.20",
+    "5.3.21",
+    "5.3.23",
+    "8.1",
+    "9.1",
+    "9.2",
+    "9.4",
+    "9.6",
+    "9.7",
+    "9.8",
+    "9.9.1",
+    "9.9.2",
+    "10.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "security",
+   "title": "Security",
+   "summary": "EPS NAS authentication, identification, integrity and security mode control.",
+   "clauses": [
+    "4.4.1",
+    "4.4.2",
+    "4.4.3",
+    "4.4.4",
+    "4.4.5",
+    "5.4.2",
+    "5.4.3",
+    "5.4.4",
+    "8.2.5",
+    "8.2.6",
+    "8.2.7",
+    "8.2.8",
+    "8.2.18",
+    "8.2.19",
+    "8.2.20",
+    "8.2.21",
+    "8.2.22",
+    "8.2.23",
+    "9.3.1",
+    "9.3.2",
+    "9.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "eps-mobility-management",
+   "title": "EPS Mobility Management",
+   "summary": "EPS mobility management states, attach, detach, tracking area updates and EMM information elements.",
+   "clauses": [
+    "5.2.1",
+    "5.2.2",
+    "5.2.3",
+    "5.4.1",
+    "5.4.5"
+   ],
+   "related": [
+    "eps-mobility-management-clause-5-5-1",
+    "eps-mobility-management-clause-5-5-2",
+    "eps-mobility-management-clause-5-5-3-1",
+    "eps-mobility-management-clause-5-5-3-3",
+    "eps-mobility-management-clause-5-5-4",
+    "eps-mobility-management-clause-5-7",
+    "eps-mobility-management-clause-8",
+    "eps-mobility-management-clause-9-9-3-0a",
+    "eps-mobility-management-clause-9-9-3-62",
+    "eps-mobility-management-clause-10",
+    "eps-session-and-bearer-management"
+   ]
+  },
+  {
+   "id": "eps-mobility-management-clause-5-5-1",
+   "title": "EPS Mobility Management — Attach procedure (5.5.1)",
+   "summary": "This topic covers ePS Mobility Management material in the listed clauses between 5.5.1.1 and 5.5.1.3.",
+   "clauses": [
+    "5.5.1.1",
+    "5.5.1.2.1",
+    "5.5.1.2.2",
+    "5.5.1.2.3",
+    "5.5.1.2.4",
+    "5.5.1.2.4A",
+    "5.5.1.2.5",
+    "5.5.1.2.5A",
+    "5.5.1.2.5B",
+    "5.5.1.2.5B1",
+    "5.5.1.2.5C",
+    "5.5.1.2.6",
+    "5.5.1.2.6A",
+    "5.5.1.2.7",
+    "5.5.1.3"
+   ],
+   "related": [
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-mobility-management-clause-5-5-2",
+   "title": "EPS Mobility Management — Detach procedure (5.5.2)",
+   "summary": "This topic covers detach procedure in clause 5.5.2.",
+   "clauses": [
+    "5.5.2"
+   ],
+   "related": [
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-mobility-management-clause-5-5-3-1",
+   "title": "EPS Mobility Management (5.5.3.1)",
+   "summary": "This topic covers ePS Mobility Management material in the listed clauses between 5.5.3.1 and 5.5.3.2.7.",
+   "clauses": [
+    "5.5.3.1",
+    "5.5.3.2.1",
+    "5.5.3.2.2",
+    "5.5.3.2.3",
+    "5.5.3.2.4",
+    "5.5.3.2.4A",
+    "5.5.3.2.5",
+    "5.5.3.2.5A",
+    "5.5.3.2.5B",
+    "5.5.3.2.6",
+    "5.5.3.2.6A",
+    "5.5.3.2.7"
+   ],
+   "related": [
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-mobility-management-clause-5-5-3-3",
+   "title": "EPS Mobility Management — Combined tracking area updating procedure (5.5.3.3)",
+   "summary": "This topic covers ePS Mobility Management material in the listed clauses between 5.5.3.3.1 and 5.5.3.3.7.",
+   "clauses": [
+    "5.5.3.3.1",
+    "5.5.3.3.2",
+    "5.5.3.3.3",
+    "5.5.3.3.4",
+    "5.5.3.3.5",
+    "5.5.3.3.6",
+    "5.5.3.3.7"
+   ],
+   "related": [
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-mobility-management-clause-5-5-4",
+   "title": "EPS Mobility Management — eCall inactivity procedure (5.5.4)",
+   "summary": "This topic covers ePS Mobility Management material in the listed clauses between 5.5.4 and 5.5.6.",
+   "clauses": [
+    "5.5.4",
+    "5.5.5",
+    "5.5.6"
+   ],
+   "related": [
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-mobility-management-clause-5-7",
+   "title": "EPS Mobility Management — Reception of an EMM STATUS message by an EMM entity (5.7)",
+   "summary": "This topic covers reception of an EMM STATUS message by an EMM entity in clause 5.7.",
+   "clauses": [
+    "5.7"
+   ],
+   "related": [
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-mobility-management-clause-8",
+   "title": "EPS Mobility Management — Message functional definitions and contents (8)",
+   "summary": "This topic covers ePS Mobility Management material in the listed clauses between 8.2.1 and 8.2.29.",
+   "clauses": [
+    "8.2.1",
+    "8.2.2",
+    "8.2.3",
+    "8.2.4",
+    "8.2.9",
+    "8.2.10",
+    "8.2.11",
+    "8.2.13",
+    "8.2.16",
+    "8.2.17",
+    "8.2.26",
+    "8.2.27",
+    "8.2.28",
+    "8.2.29"
+   ],
+   "related": [
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-mobility-management-clause-9-9-3-0a",
+   "title": "EPS Mobility Management — Additional update result (9.9.3.0A)",
+   "summary": "This topic covers ePS Mobility Management material in the listed clauses between 9.9.3.0A and 9.9.3.61.",
+   "clauses": [
+    "9.9.3.0A",
+    "9.9.3.0B",
+    "9.9.3.1",
+    "9.9.3.2",
+    "9.9.3.3",
+    "9.9.3.3A",
+    "9.9.3.4",
+    "9.9.3.4A",
+    "9.9.3.4B",
+    "9.9.3.5",
+    "9.9.3.6",
+    "9.9.3.7",
+    "9.9.3.8",
+    "9.9.3.9",
+    "9.9.3.10",
+    "9.9.3.11",
+    "9.9.3.12",
+    "9.9.3.12A",
+    "9.9.3.13",
+    "9.9.3.14",
+    "9.9.3.15",
+    "9.9.3.16",
+    "9.9.3.16A",
+    "9.9.3.16B",
+    "9.9.3.17",
+    "9.9.3.18",
+    "9.9.3.19",
+    "9.9.3.20",
+    "9.9.3.20A",
+    "9.9.3.21",
+    "9.9.3.22",
+    "9.9.3.23",
+    "9.9.3.24",
+    "9.9.3.24A",
+    "9.9.3.25",
+    "9.9.3.25A",
+    "9.9.3.26",
+    "9.9.3.26A",
+    "9.9.3.27",
+    "9.9.3.28",
+    "9.9.3.29",
+    "9.9.3.30",
+    "9.9.3.31",
+    "9.9.3.32",
+    "9.9.3.33",
+    "9.9.3.34",
+    "9.9.3.35",
+    "9.9.3.36",
+    "9.9.3.37",
+    "9.9.3.37A",
+    "9.9.3.38",
+    "9.9.3.39",
+    "9.9.3.40",
+    "9.9.3.41",
+    "9.9.3.42",
+    "9.9.3.43",
+    "9.9.3.44",
+    "9.9.3.45",
+    "9.9.3.46",
+    "9.9.3.47",
+    "9.9.3.48",
+    "9.9.3.49",
+    "9.9.3.50",
+    "9.9.3.51",
+    "9.9.3.52",
+    "9.9.3.53",
+    "9.9.3.54",
+    "9.9.3.55",
+    "9.9.3.56",
+    "9.9.3.57",
+    "9.9.3.58",
+    "9.9.3.59",
+    "9.9.3.60",
+    "9.9.3.61"
+   ],
+   "related": [
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-mobility-management-clause-9-9-3-62",
+   "title": "EPS Mobility Management — WUS assistance information (9.9.3.62)",
+   "summary": "This topic covers ePS Mobility Management material in the listed clauses between 9.9.3.62 and 9.9.3.77.",
+   "clauses": [
+    "9.9.3.62",
+    "9.9.3.63",
+    "9.9.3.64",
+    "9.9.3.65",
+    "9.9.3.66",
+    "9.9.3.67",
+    "9.9.3.68",
+    "9.9.3.69",
+    "9.9.3.70",
+    "9.9.3.71",
+    "9.9.3.72",
+    "9.9.3.73",
+    "9.9.3.74",
+    "9.9.3.75",
+    "9.9.3.76",
+    "9.9.3.77"
+   ],
+   "related": [
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-mobility-management-clause-10",
+   "title": "EPS Mobility Management — List of system parameters (10)",
+   "summary": "This topic covers ePS Mobility Management material in the listed clauses between 10.2 and D.1.",
+   "clauses": [
+    "10.2",
+    "A.1",
+    "A.2",
+    "A.3",
+    "A.4",
+    "A.5",
+    "C",
+    "D.1"
+   ],
+   "related": [
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-service-request-and-reachability",
+   "title": "EPS Service Request and Reachability",
+   "summary": "EPS service requests, paging and reachability.",
+   "clauses": [
+    "5.6.1.1",
+    "5.6.1.2",
+    "5.6.1.3",
+    "5.6.1.4",
+    "5.6.1.5",
+    "5.6.1.5A",
+    "5.6.1.5B",
+    "5.6.1.6",
+    "5.6.1.7",
+    "5.6.2",
+    "8.2.14",
+    "8.2.15",
+    "8.2.24",
+    "8.2.25",
+    "8.2.33",
+    "8.2.34"
+   ],
+   "related": []
+  },
+  {
+   "id": "eps-session-and-bearer-management",
+   "title": "EPS Session and Bearer Management",
+   "summary": "EPS session and bearer procedures, ESM messages and parameters.",
+   "clauses": [
+    "6.1.1",
+    "6.1.2",
+    "6.1.3",
+    "6.1.4",
+    "6.1.4A",
+    "6.1.5",
+    "6.2.1",
+    "6.2.2",
+    "6.2A",
+    "6.3.1",
+    "6.3.2",
+    "6.3.3",
+    "6.3.4",
+    "6.3.5",
+    "6.3.5A",
+    "6.3.6",
+    "6.3.7",
+    "6.3.8",
+    "6.3.9",
+    "6.3.10",
+    "6.3.11",
+    "6.3.12",
+    "6.3.13",
+    "6.3.14",
+    "6.4.1",
+    "6.4.2",
+    "6.4.3",
+    "6.4.4"
+   ],
+   "related": [
+    "eps-session-and-bearer-management-clause-6-5",
+    "eps-session-and-bearer-management-clause-8",
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-session-and-bearer-management-clause-6-5",
+   "title": "EPS Session and Bearer Management — UE requested ESM procedures (6.5)",
+   "summary": "This topic covers ePS Session and Bearer Management material in the listed clauses between 6.5.0 and 6.7.",
+   "clauses": [
+    "6.5.0",
+    "6.5.1.1",
+    "6.5.1.2",
+    "6.5.1.3",
+    "6.5.1.4",
+    "6.5.1.4A",
+    "6.5.1.4C",
+    "6.5.1.5",
+    "6.5.1.6",
+    "6.5.1.7",
+    "6.5.2",
+    "6.5.3",
+    "6.5.4",
+    "6.5.5",
+    "6.6.1",
+    "6.6.2",
+    "6.6.3",
+    "6.6.4",
+    "6.6.5",
+    "6.7"
+   ],
+   "related": [
+    "eps-session-and-bearer-management"
+   ]
+  },
+  {
+   "id": "eps-session-and-bearer-management-clause-8",
+   "title": "EPS Session and Bearer Management — Message functional definitions and contents (8)",
+   "summary": "This topic covers ePS Session and Bearer Management material in the listed clauses between 8.3.1 and B.2.",
+   "clauses": [
+    "8.3.1",
+    "8.3.2",
+    "8.3.3",
+    "8.3.4",
+    "8.3.5",
+    "8.3.6",
+    "8.3.7",
+    "8.3.8",
+    "8.3.9",
+    "8.3.10",
+    "8.3.11",
+    "8.3.12",
+    "8.3.12A",
+    "8.3.13",
+    "8.3.14",
+    "8.3.15",
+    "8.3.16",
+    "8.3.17",
+    "8.3.18",
+    "8.3.18A",
+    "8.3.19",
+    "8.3.20",
+    "8.3.21",
+    "8.3.22",
+    "8.3.23",
+    "8.3.24",
+    "8.3.25",
+    "9.9.4.1",
+    "9.9.4.2",
+    "9.9.4.2A",
+    "9.9.4.3",
+    "9.9.4.4",
+    "9.9.4.5",
+    "9.9.4.6",
+    "9.9.4.7",
+    "9.9.4.7A",
+    "9.9.4.8",
+    "9.9.4.9",
+    "9.9.4.10",
+    "9.9.4.11",
+    "9.9.4.12",
+    "9.9.4.13",
+    "9.9.4.13A",
+    "9.9.4.14",
+    "9.9.4.15",
+    "9.9.4.16",
+    "9.9.4.17",
+    "9.9.4.18",
+    "9.9.4.19",
+    "9.9.4.20",
+    "9.9.4.21",
+    "9.9.4.22",
+    "9.9.4.23",
+    "9.9.4.24",
+    "9.9.4.25",
+    "9.9.4.26",
+    "9.9.4.27",
+    "9.9.4.28",
+    "9.9.4.29",
+    "9.9.4.30",
+    "10.3",
+    "B.1",
+    "B.2"
+   ],
+   "related": [
+    "eps-session-and-bearer-management"
+   ]
+  },
+  {
+   "id": "eps-nas-transport-and-error-handling",
+   "title": "EPS NAS Transport and Error Handling",
+   "summary": "EPS NAS transport, EMM data transport and malformed message handling.",
+   "clauses": [
+    "5.6.3",
+    "5.6.4",
+    "5.6.5",
+    "7.1",
+    "7.2",
+    "7.3.1",
+    "7.3.2",
+    "7.4",
+    "7.5.1",
+    "7.5.2",
+    "7.5.3",
+    "7.6.1",
+    "7.6.2",
+    "7.6.3",
+    "7.7",
+    "7.7.1",
+    "7.7.2",
+    "7.8",
+    "8.2.12",
+    "8.2.30",
+    "8.2.31",
+    "8.2.32",
+    "8.2.35"
+   ],
+   "related": []
+  },
+  {
+   "id": "multi-usim-devices",
+   "title": "Multi-USIM Devices",
+   "summary": "EPS NAS support for multi-USIM devices.",
+   "clauses": [
+    "4.10"
+   ],
+   "related": []
+  },
+  {
+   "id": "minimization-of-service-interruption",
+   "title": "Minimization of Service Interruption",
+   "summary": "EPS disaster-condition service access.",
+   "clauses": [
+    "4.12"
+   ],
+   "related": []
+  },
+  {
+   "id": "ue-capabilities",
+   "title": "UE Capabilities",
+   "summary": "Guidelines for extending MS and UE capability information elements.",
+   "clauses": [
+    "E"
+   ],
+   "related": []
+  },
+  {
+   "id": "eps-access-congestion-control",
+   "title": "EPS Access Congestion Control",
+   "summary": "Application-specific congestion control for EPS data communication.",
+   "clauses": [
+    "F"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2"
+ ]
+}

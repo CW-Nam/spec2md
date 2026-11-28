@@ -1,0 +1,2882 @@
+{
+ "spec": "TS 36.133",
+ "version": "19.6.0",
+ "topics": [
+  {
+   "id": "non-terrestrial-networks",
+   "title": "Non-Terrestrial Networks",
+   "summary": "Satellite access and NTN-TDD RRM requirements and tests for LTE-M and NB-IoT.",
+   "clauses": [
+    "4.6A",
+    "4.6A.1",
+    "4.6A.2",
+    "4.6A.2.1",
+    "4.6A.2.1A",
+    "4.6A.2.2",
+    "4.6A.2.3",
+    "4.6A.2.3A",
+    "4.6A.2.4",
+    "4.6A.2.5",
+    "4.6A.2.6",
+    "4.6A.2.7",
+    "4.6A.2.7A",
+    "4.6A.2.8",
+    "4.6A.2.9",
+    "4.6A.3",
+    "4.6B",
+    "4.6B.1",
+    "4.6B.2",
+    "4.7A",
+    "4.7A.1",
+    "4.7A.2",
+    "4.7A.2.1",
+    "4.7A.2.2",
+    "4.7A.2.3",
+    "4.7A.3",
+    "4.7A.4",
+    "5.5A.2",
+    "5.5A.3"
+   ],
+   "related": [
+    "non-terrestrial-networks-clause-6",
+    "non-terrestrial-networks-clause-8",
+    "non-terrestrial-networks-clause-a-13-1",
+    "non-terrestrial-networks-clause-a-13-4",
+    "non-terrestrial-networks-clause-a-14-1",
+    "non-terrestrial-networks-clause-a-14-3",
+    "non-terrestrial-networks-clause-a-14-4",
+    "non-terrestrial-networks-clause-a-14-5",
+    "reduced-capability-devices",
+    "cellular-iot"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-6",
+   "title": "Non-Terrestrial Networks — RRC Connection Mobility Control (6)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between 6.5A.2 and 7.28A.2.",
+   "clauses": [
+    "6.5A.2",
+    "6.5B.2",
+    "6.6A.2",
+    "6.6A.3",
+    "6.6A.4",
+    "6.6B.2",
+    "6.6B.3",
+    "6.7A.2",
+    "6.8A.2",
+    "6.9A.2",
+    "6.9B.2",
+    "7.19A.2",
+    "7.19A.3",
+    "7.19A.4",
+    "7.20A.2",
+    "7.20B.2",
+    "7.21A.2",
+    "7.21B.2",
+    "7.22A.2",
+    "7.22B.2",
+    "7.23A.2",
+    "7.23B.2",
+    "7.24A.2",
+    "7.27A.2",
+    "7.28A.2"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-8",
+   "title": "Non-Terrestrial Networks — UE Measurements Procedures in RRC_CONNECTED State (8)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between 8.13A.2 and 8.14B.6.",
+   "clauses": [
+    "8.13A.2",
+    "8.13A.3",
+    "8.14A.2",
+    "8.14A.3",
+    "8.14A.4",
+    "8.14A.6",
+    "8.14B.2",
+    "8.14B.4",
+    "8.14B.6"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-a-13-1",
+   "title": "Non-Terrestrial Networks — RRC_IDLE state for satellite access (A.13.1)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between A.13.1.1.1 and A.13.3.2.",
+   "clauses": [
+    "A.13.1.1.1",
+    "A.13.1.1.2",
+    "A.13.1.1.3",
+    "A.13.1.1.4",
+    "A.13.1.1.5",
+    "A.13.1.1.6",
+    "A.13.1.1.7",
+    "A.13.1.1.8",
+    "A.13.3.1",
+    "A.13.3.2"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-a-13-4",
+   "title": "Non-Terrestrial Networks — Timing and signalling characteristics for satellite access (A.13.4)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between A.13.4.1 and A.13.6.",
+   "clauses": [
+    "A.13.4.1",
+    "A.13.4.2",
+    "A.13.4.3.1",
+    "A.13.4.3.2",
+    "A.13.4.3.3",
+    "A.13.4.3.4",
+    "A.13.4.3.5",
+    "A.13.4.3.6",
+    "A.13.4.3.7",
+    "A.13.4.3.8",
+    "A.13.4.3.9",
+    "A.13.5",
+    "A.13.6"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-a-14-1",
+   "title": "Non-Terrestrial Networks — RRC_IDLE state for satellite access (A.14.1)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between A.14.1.1.1 and A.14.2.1.12.",
+   "clauses": [
+    "A.14.1.1.1",
+    "A.14.1.1.2",
+    "A.14.1.1.3",
+    "A.14.1.1.4",
+    "A.14.1.1.5",
+    "A.14.1.1.6",
+    "A.14.1.1.7",
+    "A.14.1.1.8",
+    "A.14.1.1.9",
+    "A.14.1.1.10",
+    "A.14.2.1",
+    "A.14.2.1.7",
+    "A.14.2.1.8",
+    "A.14.2.1.9",
+    "A.14.2.1.10",
+    "A.14.2.1.11",
+    "A.14.2.1.12"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-a-14-3",
+   "title": "Non-Terrestrial Networks — RRC connection mobility control for satellite access (A.14.3)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between A.14.3.1 and A.14.3.2.",
+   "clauses": [
+    "A.14.3.1",
+    "A.14.3.2"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-a-14-4",
+   "title": "Non-Terrestrial Networks — Timing and signalling characteristics for satellite access (A.14.4)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between A.14.4.1 and A.14.4.3.8.",
+   "clauses": [
+    "A.14.4.1",
+    "A.14.4.2",
+    "A.14.4.3.1",
+    "A.14.4.3.2",
+    "A.14.4.3.3",
+    "A.14.4.3.4",
+    "A.14.4.3.5",
+    "A.14.4.3.6",
+    "A.14.4.3.7",
+    "A.14.4.3.8"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-a-14-5",
+   "title": "Non-Terrestrial Networks — UE measurement procedures in RRC_CONNECTED state for satellite access (A.14.5)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between A.14.5 and A.14.6.",
+   "clauses": [
+    "A.14.5",
+    "A.14.5.1",
+    "A.14.5.2.1",
+    "A.14.5.2.2",
+    "A.14.5.2.3",
+    "A.14.5.2.4",
+    "A.14.5.2.5",
+    "A.14.5.2.6",
+    "A.14.5.2.7",
+    "A.14.5.2.8",
+    "A.14.5.2.9",
+    "A.14.6"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices",
+   "title": "RedCap, eRedCap and 2Rx XR Devices",
+   "summary": "E-UTRA inter-RAT measurement requirements for NR RedCap UEs.",
+   "clauses": [
+    "8.20.2",
+    "8.20.3"
+   ],
+   "related": [
+    "non-terrestrial-networks",
+    "cellular-iot"
+   ]
+  },
+  {
+   "id": "cellular-iot",
+   "title": "Cellular Iot",
+   "summary": "LTE-M and NB-IoT RRM requirements for access, timing, mobility and measurements.",
+   "clauses": [
+    "4.6",
+    "4.6.1",
+    "4.6.2",
+    "4.6.3",
+    "4.7",
+    "4.7.1",
+    "4.7.2",
+    "4.7.3",
+    "4.7.4",
+    "4.8.1",
+    "4.8.2",
+    "4.8.3",
+    "4.8.4",
+    "4.8.5",
+    "4.8.6",
+    "4.8.7",
+    "4.8.8",
+    "4A.2.2",
+    "4A.2.3",
+    "4A.2.4",
+    "5.5.2",
+    "5.5.3"
+   ],
+   "related": [
+    "cellular-iot-clause-6",
+    "cellular-iot-clause-8-13-2",
+    "cellular-iot-clause-8-13-3",
+    "cellular-iot-clause-8-14",
+    "reduced-capability-devices",
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "cellular-iot-clause-6",
+   "title": "Cellular Iot — RRC Connection Mobility Control (6)",
+   "summary": "This topic covers cellular Iot material in the listed clauses between 6.5.2 and 7.28.2.",
+   "clauses": [
+    "6.5.2",
+    "6.6.2",
+    "6.6.3",
+    "6.7.2",
+    "6.8.2",
+    "6.9.2",
+    "7.19.2",
+    "7.19.3",
+    "7.19.4",
+    "7.19.5",
+    "7.20.2",
+    "7.21.2",
+    "7.22.2",
+    "7.23.2",
+    "7.24.2",
+    "7.26.2",
+    "7.27.2",
+    "7.28.2"
+   ],
+   "related": [
+    "cellular-iot"
+   ]
+  },
+  {
+   "id": "cellular-iot-clause-8-13-2",
+   "title": "Cellular Iot — Requirements for UE category M1 with CE mode A (8.13.2)",
+   "summary": "This topic covers cellular Iot material in the listed clauses between 8.13.2 and 8.13.2.8.",
+   "clauses": [
+    "8.13.2",
+    "8.13.2.1",
+    "8.13.2.3",
+    "8.13.2.4",
+    "8.13.2.5",
+    "8.13.2.6",
+    "8.13.2.7",
+    "8.13.2.8"
+   ],
+   "related": [
+    "cellular-iot"
+   ]
+  },
+  {
+   "id": "cellular-iot-clause-8-13-3",
+   "title": "Cellular Iot — Requirements for UE category M1 with CE mode B (8.13.3)",
+   "summary": "This topic covers cellular Iot material in the listed clauses between 8.13.3 and 8.13.3.8.",
+   "clauses": [
+    "8.13.3",
+    "8.13.3.1",
+    "8.13.3.3",
+    "8.13.3.4",
+    "8.13.3.5",
+    "8.13.3.6",
+    "8.13.3.7",
+    "8.13.3.8"
+   ],
+   "related": [
+    "cellular-iot"
+   ]
+  },
+  {
+   "id": "cellular-iot-clause-8-14",
+   "title": "Cellular Iot — Measurements for UE category NB1 (8.14)",
+   "summary": "This topic covers cellular Iot material in the listed clauses between 8.14.2 and 8.16.3.",
+   "clauses": [
+    "8.14.2",
+    "8.14.3",
+    "8.14.4",
+    "8.14.5",
+    "8.14.6",
+    "8.16.2",
+    "8.16.3"
+   ],
+   "related": [
+    "cellular-iot"
+   ]
+  },
+  {
+   "id": "positioning",
+   "title": "Positioning",
+   "summary": "LTE positioning-related RSTD, angle and timing advance measurement requirements.",
+   "clauses": [
+    "8.4.2",
+    "8.4.3",
+    "8.4.4",
+    "8.4.5",
+    "10.2.1",
+    "10.3.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "connected-mobility-handover",
+   "title": "Mobility in RRC_CONNECTED",
+   "summary": "LTE connected-state handover requirements and tests.",
+   "clauses": [
+    "5",
+    "5.1.2",
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.3.4",
+    "5.3.4A",
+    "5.3.4B",
+    "5.3.5",
+    "5.4.1",
+    "5.4.2",
+    "5.7.2"
+   ],
+   "related": [
+    "connected-mobility-handover-clause-a-5-1-1",
+    "connected-mobility-handover-clause-a-5-1-31",
+    "connected-mobility-handover-clause-a-5-1-57",
+    "connected-mobility-handover-clause-a-5-152-1",
+    "mobility-overview-and-idle-inactive"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover-clause-a-5-1-1",
+   "title": "Mobility in RRC_CONNECTED — E-UTRAN FDD - FDD Intra frequency handover (A.5.1.1)",
+   "summary": "This topic covers mobility in RRC_CONNECTED material in the listed clauses between A.5.1.1 and A.5.1.30.",
+   "clauses": [
+    "A.5.1.1",
+    "A.5.1.2",
+    "A.5.1.3",
+    "A.5.1.4",
+    "A.5.1.5",
+    "A.5.1.6",
+    "A.5.1.7",
+    "A.5.1.8",
+    "A.5.1.9",
+    "A.5.1.10",
+    "A.5.1.11",
+    "A.5.1.12",
+    "A.5.1.13",
+    "A.5.1.14",
+    "A.5.1.15",
+    "A.5.1.16",
+    "A.5.1.17",
+    "A.5.1.18",
+    "A.5.1.19",
+    "A.5.1.20",
+    "A.5.1.21",
+    "A.5.1.22",
+    "A.5.1.23",
+    "A.5.1.24",
+    "A.5.1.25",
+    "A.5.1.26",
+    "A.5.1.27",
+    "A.5.1.28",
+    "A.5.1.29",
+    "A.5.1.30"
+   ],
+   "related": [
+    "connected-mobility-handover"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover-clause-a-5-1-31",
+   "title": "Mobility in RRC_CONNECTED — E-UTRAN HD-FDD inter frequency handover for Cat-M1 UEs in CEModeB (A.5.1.31)",
+   "summary": "This topic covers mobility in RRC_CONNECTED material in the listed clauses between A.5.1.31 and A.5.1.56.",
+   "clauses": [
+    "A.5.1.31",
+    "A.5.1.32",
+    "A.5.1.33",
+    "A.5.1.34",
+    "A.5.1.35",
+    "A.5.1.36",
+    "A.5.1.37",
+    "A.5.1.38",
+    "A.5.1.39",
+    "A.5.1.40",
+    "A.5.1.41",
+    "A.5.1.42",
+    "A.5.1.43",
+    "A.5.1.44",
+    "A.5.1.45",
+    "A.5.1.46",
+    "A.5.1.47",
+    "A.5.1.48",
+    "A.5.1.49",
+    "A.5.1.50",
+    "A.5.1.51",
+    "A.5.1.53",
+    "A.5.1.54",
+    "A.5.1.55",
+    "A.5.1.56"
+   ],
+   "related": [
+    "connected-mobility-handover"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover-clause-a-5-1-57",
+   "title": "Mobility in RRC_CONNECTED — E-UTRAN FDD – TDD Inter-band Inter-frequency async DAPS handover (A.5.1.57)",
+   "summary": "This topic covers mobility in RRC_CONNECTED material in the listed clauses between A.5.1.57 and A.5.1.58.",
+   "clauses": [
+    "A.5.1.57",
+    "A.5.1.58"
+   ],
+   "related": [
+    "connected-mobility-handover"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover-clause-a-5-152-1",
+   "title": "Mobility in RRC_CONNECTED (A.5.152.1)",
+   "summary": "This topic covers mobility in RRC_CONNECTED material in the listed clauses between A.5.152.1 and A.5.3.",
+   "clauses": [
+    "A.5.152.1",
+    "A.5.2.1",
+    "A.5.2.2",
+    "A.5.2.3",
+    "A.5.2.4",
+    "A.5.2.5",
+    "A.5.2.6",
+    "A.5.2.7",
+    "A.5.2.8",
+    "A.5.2.9",
+    "A.5.2.10",
+    "A.5.2.10A",
+    "A.5.2.10B",
+    "A.5.2.11",
+    "A.5.3"
+   ],
+   "related": [
+    "connected-mobility-handover"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation",
+   "summary": "LTE carrier aggregation activation, timing, interruptions and measurement requirements.",
+   "clauses": [
+    "4.9.2",
+    "7.7.2",
+    "7.7.3",
+    "7.7.4",
+    "7.7.5",
+    "7.7.6",
+    "7.7.7",
+    "7.7.8",
+    "7.7.9",
+    "7.7.10",
+    "7.7.11",
+    "7.7.12",
+    "7.7.13",
+    "7.7.14",
+    "7.7.15",
+    "7.7.16",
+    "7.7.17",
+    "7.7.18",
+    "7.7.19",
+    "7.8.2",
+    "7.9.2",
+    "7.9.3",
+    "7.9.4",
+    "7.10.2",
+    "7.33.2",
+    "8.3.2",
+    "8.3.3",
+    "8.7.2",
+    "8.7.3",
+    "8.12.2",
+    "8.12.3"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "lte-sidelink-communication",
+   "title": "LTE Sidelink Communication",
+   "summary": "LTE ProSe and V2X sidelink timing, measurements, synchronization and tests.",
+   "clauses": [
+    "4.5.2",
+    "7.16.2",
+    "7.16.3",
+    "7.16.4",
+    "7.16.5",
+    "7.16.6",
+    "8.10.2",
+    "9.9.2",
+    "9.9.3",
+    "9.10.2",
+    "9.10.3",
+    "9.10.4",
+    "11.2.2",
+    "11.3.2",
+    "11.4.2",
+    "11.5.2",
+    "11.7.2",
+    "12.2",
+    "12.2.1",
+    "12.3",
+    "12.4",
+    "13.2.2",
+    "13.2.3",
+    "13.2.4",
+    "13.4",
+    "13.5.2",
+    "13.5.3",
+    "13.6",
+    "13.7.1",
+    "13.7.2",
+    "13.7.3",
+    "13.7.4",
+    "13.8",
+    "13.9",
+    "13.10"
+   ],
+   "related": [
+    "lte-sidelink-communication-clause-a"
+   ]
+  },
+  {
+   "id": "lte-sidelink-communication-clause-a",
+   "title": "LTE Sidelink Communication — Test Cases (A)",
+   "summary": "This topic covers lTE Sidelink Communication material in the listed clauses between A.3.2.4 and B.6.5.",
+   "clauses": [
+    "A.3.2.4",
+    "A.3.21",
+    "A.3.24",
+    "A.10.1",
+    "A.10.2",
+    "A.10.3",
+    "A.10.4",
+    "A.11.1",
+    "A.11.2",
+    "A.12.1",
+    "A.12.2",
+    "A.12.3",
+    "A.12.4",
+    "A.12.5",
+    "A.12.6",
+    "A.12.7",
+    "A.12.8",
+    "B.6.1",
+    "B.6.2",
+    "B.6.3",
+    "B.6.4",
+    "B.6.5"
+   ],
+   "related": [
+    "lte-sidelink-communication"
+   ]
+  },
+  {
+   "id": "random-access-and-timing-advance",
+   "title": "Random Access and Timing Advance",
+   "summary": "LTE random access and UE timing advance requirements.",
+   "clauses": [
+    "6.2.2",
+    "6.2.3",
+    "6.2.3A",
+    "6.2.4A",
+    "7.3.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "multi-radio-dual-connectivity",
+   "title": "Multi-Radio Dual Connectivity",
+   "summary": "LTE dual connectivity interruption, PSCell timing and measurement requirements.",
+   "clauses": [
+    "7.12.2",
+    "7.13.1",
+    "7.13.2",
+    "7.14.2",
+    "7.14.3",
+    "7.15.2",
+    "7.17.2",
+    "7.31.2",
+    "7.31.3",
+    "7.31A.2",
+    "7.31A.3",
+    "7.32.2",
+    "7.36.2",
+    "7.38.2",
+    "7.38.3"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity-clause-8",
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-8",
+   "title": "Multi-Radio Dual Connectivity — UE Measurements Procedures in RRC_CONNECTED State (8)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 8.8.2 and 8.19.7.",
+   "clauses": [
+    "8.8.2",
+    "8.8.3",
+    "8.8.4",
+    "8.8.5",
+    "8.8.6",
+    "8.8.7",
+    "8.8.8",
+    "8.17.1A",
+    "8.17.2",
+    "8.17.3",
+    "8.17.4",
+    "8.17.4A",
+    "8.17.5",
+    "8.17.6",
+    "8.17.7",
+    "8.17.8",
+    "8.17.9",
+    "8.17.10",
+    "8.17.11",
+    "8.17.12",
+    "8.17.13",
+    "8.17.14",
+    "8.17.15",
+    "8.17.16",
+    "8.17.17",
+    "8.17.18",
+    "8.17.19",
+    "8.19.2",
+    "8.19.3",
+    "8.19.5",
+    "8.19.6",
+    "8.19.7"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "mobility-overview-and-idle-inactive",
+   "title": "Mobility Overview and RRC_IDLE/RRC_INACTIVE Mobility",
+   "summary": "LTE idle and inactive cell selection, reselection and related tests.",
+   "clauses": [
+    "4.1",
+    "4.2.2",
+    "4.2.2.1",
+    "4.2.2.3",
+    "4.2.2.4",
+    "4.2.2.5",
+    "4.2.2.5.1",
+    "4.2.2.5.2",
+    "4.2.2.5.3",
+    "4.2.2.5.4",
+    "4.2.2.5.5",
+    "4.2.2.5.6",
+    "4.2.2.5.7",
+    "4.2.2.5.8",
+    "4.2.2.6",
+    "4.2.2.7",
+    "4.2.2.9",
+    "4.2.2.9a",
+    "4.2.2.10",
+    "4.2.2.14",
+    "4.3",
+    "4.3.2",
+    "4.3.3",
+    "4.3.4",
+    "4.3.5",
+    "4A.1",
+    "4A.1.2"
+   ],
+   "related": [
+    "mobility-overview-and-idle-inactive-clause-a-4-2-1",
+    "mobility-overview-and-idle-inactive-clause-a-4-2-25",
+    "mobility-overview-and-idle-inactive-clause-a-4-2-46",
+    "mobility-overview-and-idle-inactive-clause-a-4-3",
+    "mobility-overview-and-idle-inactive-clause-a-4-7",
+    "connected-mobility-handover"
+   ]
+  },
+  {
+   "id": "mobility-overview-and-idle-inactive-clause-a-4-2-1",
+   "title": "Mobility Overview and RRC_IDLE/RRC_INACTIVE Mobility — E-UTRAN FDD – FDD Intra frequency case (A.4.2.1)",
+   "summary": "This topic covers mobility Overview and RRC_IDLE/RRC_INACTIVE Mobility material in the listed clauses between A.4.2.1 and A.4.2.24.",
+   "clauses": [
+    "A.4.2.1",
+    "A.4.2.2",
+    "A.4.2.3",
+    "A.4.2.4",
+    "A.4.2.5",
+    "A.4.2.6",
+    "A.4.2.7",
+    "A.4.2.8",
+    "A.4.2.9",
+    "A.4.2.10",
+    "A.4.2.11",
+    "A.4.2.12",
+    "A.4.2.13",
+    "A.4.2.14",
+    "A.4.2.15",
+    "A.4.2.16",
+    "A.4.2.17",
+    "A.4.2.18",
+    "A.4.2.19",
+    "A.4.2.20",
+    "A.4.2.21",
+    "A.4.2.22",
+    "A.4.2.23",
+    "A.4.2.24"
+   ],
+   "related": [
+    "mobility-overview-and-idle-inactive"
+   ]
+  },
+  {
+   "id": "mobility-overview-and-idle-inactive-clause-a-4-2-25",
+   "title": "Mobility Overview and RRC_IDLE/RRC_INACTIVE Mobility — E-UTRAN FDD – FDD Inter frequency case for Cat-M1 UE in normal coverage (A.4.2.25)",
+   "summary": "This topic covers mobility Overview and RRC_IDLE/RRC_INACTIVE Mobility material in the listed clauses between A.4.2.25 and A.4.2.45.",
+   "clauses": [
+    "A.4.2.25",
+    "A.4.2.26",
+    "A.4.2.27",
+    "A.4.2.28",
+    "A.4.2.29",
+    "A.4.2.30",
+    "A.4.2.31",
+    "A.4.2.32",
+    "A.4.2.33",
+    "A.4.2.34",
+    "A.4.2.35",
+    "A.4.2.36",
+    "A.4.2.37",
+    "A.4.2.38",
+    "A.4.2.39",
+    "A.4.2.40",
+    "A.4.2.41",
+    "A.4.2.42",
+    "A.4.2.43",
+    "A.4.2.44",
+    "A.4.2.45"
+   ],
+   "related": [
+    "mobility-overview-and-idle-inactive"
+   ]
+  },
+  {
+   "id": "mobility-overview-and-idle-inactive-clause-a-4-2-46",
+   "title": "Mobility Overview and RRC_IDLE/RRC_INACTIVE Mobility (A.4.2.46)",
+   "summary": "This topic covers mobility Overview and RRC_IDLE/RRC_INACTIVE Mobility material in the listed clauses between A.4.2.46 and A.4.2.56.",
+   "clauses": [
+    "A.4.2.46",
+    "A.4.2.47",
+    "A.4.2.48",
+    "A.4.2.49",
+    "A.4.2.50",
+    "A.4.2.51",
+    "A.4.2.52",
+    "A.4.2.53",
+    "A.4.2.54",
+    "A.4.2.55",
+    "A.4.2.56"
+   ],
+   "related": [
+    "mobility-overview-and-idle-inactive"
+   ]
+  },
+  {
+   "id": "mobility-overview-and-idle-inactive-clause-a-4-3",
+   "title": "Mobility Overview and RRC_IDLE/RRC_INACTIVE Mobility — E-UTRAN to UTRAN Cell Re-Selection (A.4.3)",
+   "summary": "This topic covers mobility Overview and RRC_IDLE/RRC_INACTIVE Mobility material in the listed clauses between A.4.3.1 and A.4.6.",
+   "clauses": [
+    "A.4.3.1",
+    "A.4.3.2",
+    "A.4.3.2A",
+    "A.4.3.3",
+    "A.4.3.3A",
+    "A.4.3.4",
+    "A.4.4",
+    "A.4.5",
+    "A.4.6"
+   ],
+   "related": [
+    "mobility-overview-and-idle-inactive"
+   ]
+  },
+  {
+   "id": "mobility-overview-and-idle-inactive-clause-a-4-7",
+   "title": "Mobility Overview and RRC_IDLE/RRC_INACTIVE Mobility — Idle State Positioning Measurement for UE category NB1 (A.4.7)",
+   "summary": "This topic covers idle State Positioning Measurement for UE category NB1 in clause A.4.7.",
+   "clauses": [
+    "A.4.7"
+   ],
+   "related": [
+    "mobility-overview-and-idle-inactive"
+   ]
+  },
+  {
+   "id": "multicast-broadcast-services",
+   "title": "Multicast and Broadcast Services",
+   "summary": "LTE broadcast and MBMS measurement, timing and interruption requirements.",
+   "clauses": [
+    "4.4.2",
+    "4.4.3",
+    "4.4.4",
+    "7.25.1",
+    "7.25.2",
+    "7.29.2",
+    "7.30.2",
+    "8.9.2",
+    "8.9.3",
+    "8.9.4",
+    "9.8.2",
+    "9.8.3",
+    "9.8.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-rrm-test-methods",
+   "title": "LTE RRM Test Methods",
+   "summary": "LTE RRM test notation, conditions and statistical methods.",
+   "clauses": [
+    "3.4",
+    "3.5.1",
+    "3.5.1A",
+    "3.6.1",
+    "3.6.2",
+    "3.6.3",
+    "3.6.4",
+    "3.6.5",
+    "3.6.6",
+    "3.6.7"
+   ],
+   "related": [
+    "lte-rrm-test-methods-clause-a-1",
+    "lte-rrm-test-methods-clause-a-3-1",
+    "lte-rrm-test-methods-clause-a-3-2",
+    "lte-rrm-test-methods-clause-a-3-23"
+   ]
+  },
+  {
+   "id": "lte-rrm-test-methods-clause-a-1",
+   "title": "LTE RRM Test Methods — Purpose of annex (A.1)",
+   "summary": "This topic covers lTE RRM Test Methods material in the listed clauses between A.1 and A.2.1.",
+   "clauses": [
+    "A.1",
+    "A.2",
+    "A.2.1"
+   ],
+   "related": [
+    "lte-rrm-test-methods"
+   ]
+  },
+  {
+   "id": "lte-rrm-test-methods-clause-a-3-1",
+   "title": "LTE RRM Test Methods — Reference Measurement Channels (A.3.1)",
+   "summary": "This topic covers lTE RRM Test Methods material in the listed clauses between A.3.1.1 and A.3.1.6.",
+   "clauses": [
+    "A.3.1.1",
+    "A.3.1.2",
+    "A.3.1.3",
+    "A.3.1.4",
+    "A.3.1.5",
+    "A.3.1.6"
+   ],
+   "related": [
+    "lte-rrm-test-methods"
+   ]
+  },
+  {
+   "id": "lte-rrm-test-methods-clause-a-3-2",
+   "title": "LTE RRM Test Methods — OFDMA Channel Noise Generator (OCNG) (A.3.2)",
+   "summary": "This topic covers lTE RRM Test Methods material in the listed clauses between A.3.2.1 and A.3.22.",
+   "clauses": [
+    "A.3.2.1",
+    "A.3.2.2",
+    "A.3.2.3",
+    "A.3.3",
+    "A.3.4",
+    "A.3.5",
+    "A.3.6",
+    "A.3.7",
+    "A.3.8",
+    "A.3.9",
+    "A.3.10",
+    "A.3.11",
+    "A.3.12",
+    "A.3.13",
+    "A.3.14",
+    "A.3.15",
+    "A.3.16",
+    "A.3.17",
+    "A.3.18",
+    "A.3.19",
+    "A.3.20",
+    "A.3.22"
+   ],
+   "related": [
+    "lte-rrm-test-methods"
+   ]
+  },
+  {
+   "id": "lte-rrm-test-methods-clause-a-3-23",
+   "title": "LTE RRM Test Methods — Category NB2 UE Test Cases (A.3.23)",
+   "summary": "This topic covers lTE RRM Test Methods material in the listed clauses between A.3.23 and A.3.28.",
+   "clauses": [
+    "A.3.23",
+    "A.3.25",
+    "A.3.26",
+    "A.3.27",
+    "A.3.28"
+   ],
+   "related": [
+    "lte-rrm-test-methods"
+   ]
+  },
+  {
+   "id": "lte-rrm-rrc-connection-mobility-control",
+   "title": "LTE RRM RRC Connection Mobility Control",
+   "summary": "This topic covers the material in clause 6 on rRC Connection Mobility Control.",
+   "clauses": [
+    "6.1",
+    "6.1.2",
+    "6.3.2",
+    "6.4.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-rrm-timing-and-signalling-characteristics",
+   "title": "LTE RRM Timing and signalling characteristics",
+   "summary": "This topic covers the material in clause 7 on timing and signalling characteristics.",
+   "clauses": [
+    "7.1.2",
+    "7.2.2",
+    "7.4.1",
+    "7.4.2",
+    "7.5.2",
+    "7.6.2",
+    "7.11.2",
+    "7.11.3",
+    "7.18.2",
+    "7.18.3",
+    "7.35.2",
+    "7.37.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-in-rrc-connected-state",
+   "title": "LTE RRM UE Measurements Procedures in RRC_CONNECTED State",
+   "summary": "This topic covers the material in clause 8 on uE Measurements Procedures in RRC_CONNECTED State.",
+   "clauses": [
+    "8.1.2.1",
+    "8.1.2.2",
+    "8.1.2.3",
+    "8.1.2.3.1",
+    "8.1.2.3.2",
+    "8.1.2.3.3",
+    "8.1.2.3.4",
+    "8.1.2.3.5",
+    "8.1.2.3.6",
+    "8.1.2.3.7",
+    "8.1.2.3.8",
+    "8.1.2.3.9",
+    "8.1.2.3.10"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures-in-rrc-connected-state-clause-8-1-2-4",
+    "lte-rrm-ue-measurements-procedures-in-rrc-connected-state-clause-8-1-2-6",
+    "lte-rrm-ue-measurements-procedures-in-rrc-connected-state-clause-8-2",
+    "lte-rrm-ue-measurements-procedures-in-rrc-connected-state-clause-8-11"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-in-rrc-connected-state-clause-8-1-2-4",
+   "title": "LTE RRM UE Measurements Procedures in RRC_CONNECTED State — Inter RAT measurements (8.1.2.4)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures in RRC_CONNECTED State material in the listed clauses between 8.1.2.4 and 8.1.2.5.",
+   "clauses": [
+    "8.1.2.4",
+    "8.1.2.4.1",
+    "8.1.2.4.2",
+    "8.1.2.4.3",
+    "8.1.2.4.4",
+    "8.1.2.4.5",
+    "8.1.2.4.6",
+    "8.1.2.4.7",
+    "8.1.2.4.8",
+    "8.1.2.4.9",
+    "8.1.2.4.10",
+    "8.1.2.4.11",
+    "8.1.2.4.12",
+    "8.1.2.4.13",
+    "8.1.2.4.14",
+    "8.1.2.4.15",
+    "8.1.2.4.16",
+    "8.1.2.4.17",
+    "8.1.2.4.18",
+    "8.1.2.4.19",
+    "8.1.2.4.20",
+    "8.1.2.4.21",
+    "8.1.2.4.21A",
+    "8.1.2.4.22",
+    "8.1.2.4.22A",
+    "8.1.2.4.25",
+    "8.1.2.4.26",
+    "8.1.2.4.27",
+    "8.1.2.4.28",
+    "8.1.2.4.29",
+    "8.1.2.4.30",
+    "8.1.2.5"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures-in-rrc-connected-state"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-in-rrc-connected-state-clause-8-1-2-6",
+   "title": "LTE RRM UE Measurements Procedures in RRC_CONNECTED State — E-UTRAN Inter-Frequency OTDOA Measurements (8.1.2.6)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures in RRC_CONNECTED State material in the listed clauses between 8.1.2.6 and 8.1.2.9.",
+   "clauses": [
+    "8.1.2.6",
+    "8.1.2.6.1",
+    "8.1.2.6.2",
+    "8.1.2.6.3",
+    "8.1.2.6.4",
+    "8.1.2.6.5",
+    "8.1.2.6.6",
+    "8.1.2.6.7",
+    "8.1.2.6.8",
+    "8.1.2.7",
+    "8.1.2.8",
+    "8.1.2.9"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures-in-rrc-connected-state"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-in-rrc-connected-state-clause-8-2",
+   "title": "LTE RRM UE Measurements Procedures in RRC_CONNECTED State — Capabilities for Support of Event Triggering and Reporting Criteria (8.2)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures in RRC_CONNECTED State material in the listed clauses between 8.2.2 and 8.6.3.",
+   "clauses": [
+    "8.2.2",
+    "8.5.2",
+    "8.6.2",
+    "8.6.3"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures-in-rrc-connected-state"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-in-rrc-connected-state-clause-8-11",
+   "title": "LTE RRM UE Measurements Procedures in RRC_CONNECTED State — Discovery Signal Measurements under Operation with Frame Structure 3 (8.11)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures in RRC_CONNECTED State material in the listed clauses between 8.11.2 and 8.18.2.",
+   "clauses": [
+    "8.11.2",
+    "8.11.3",
+    "8.11.4",
+    "8.11.5",
+    "8.18.2"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures-in-rrc-connected-state"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurements-performance-requirements-for-ue",
+   "title": "LTE RRM Measurements performance requirements for UE",
+   "summary": "This topic covers the material in clause 9 on measurements performance requirements for UE.",
+   "clauses": [
+    "9"
+   ],
+   "related": [
+    "lte-rrm-measurements-performance-requirements-for-ue-clause-9-1-2",
+    "lte-rrm-measurements-performance-requirements-for-ue-clause-9-1-19",
+    "lte-rrm-measurements-performance-requirements-for-ue-clause-9-1-22a",
+    "lte-rrm-measurements-performance-requirements-for-ue-clause-9-2"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurements-performance-requirements-for-ue-clause-9-1-2",
+   "title": "LTE RRM Measurements performance requirements for UE — Intra-frequency RSRP Accuracy Requirements (9.1.2)",
+   "summary": "This topic covers lTE RRM Measurements performance requirements for UE material in the listed clauses between 9.1.2 and 9.1.18.",
+   "clauses": [
+    "9.1.2",
+    "9.1.2A",
+    "9.1.2B",
+    "9.1.3",
+    "9.1.3A",
+    "9.1.3B",
+    "9.1.4",
+    "9.1.5",
+    "9.1.5A",
+    "9.1.5B",
+    "9.1.6",
+    "9.1.6A",
+    "9.1.6B",
+    "9.1.7",
+    "9.1.8",
+    "9.1.8A",
+    "9.1.9",
+    "9.1.10",
+    "9.1.11",
+    "9.1.12",
+    "9.1.13",
+    "9.1.14",
+    "9.1.15",
+    "9.1.16",
+    "9.1.17",
+    "9.1.18"
+   ],
+   "related": [
+    "lte-rrm-measurements-performance-requirements-for-ue"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurements-performance-requirements-for-ue-clause-9-1-19",
+   "title": "LTE RRM Measurements performance requirements for UE (9.1.19)",
+   "summary": "This topic covers lTE RRM Measurements performance requirements for UE material in the listed clauses between 9.1.19 and 9.1.22.",
+   "clauses": [
+    "9.1.19",
+    "9.1.20",
+    "9.1.21",
+    "9.1.21.1",
+    "9.1.21.2",
+    "9.1.21.3",
+    "9.1.21.4",
+    "9.1.21.5",
+    "9.1.21.6",
+    "9.1.21.7",
+    "9.1.21.8",
+    "9.1.21.9",
+    "9.1.21.10",
+    "9.1.21.11",
+    "9.1.21.12",
+    "9.1.21.13",
+    "9.1.21.14",
+    "9.1.21.15",
+    "9.1.21.16",
+    "9.1.21.17",
+    "9.1.21.18",
+    "9.1.21.19",
+    "9.1.21.20",
+    "9.1.21.21",
+    "9.1.21.22",
+    "9.1.21.23",
+    "9.1.21.24",
+    "9.1.21A",
+    "9.1.21A.1",
+    "9.1.21A.2",
+    "9.1.21A.3",
+    "9.1.21A.4",
+    "9.1.21A.5",
+    "9.1.21A.6",
+    "9.1.21A.7",
+    "9.1.21A.8",
+    "9.1.21A.9",
+    "9.1.21A.10",
+    "9.1.21A.11",
+    "9.1.21A.12",
+    "9.1.21A.13",
+    "9.1.21A.14",
+    "9.1.21A.15",
+    "9.1.21A.16",
+    "9.1.21A.17",
+    "9.1.21A.18",
+    "9.1.21A.19",
+    "9.1.22"
+   ],
+   "related": [
+    "lte-rrm-measurements-performance-requirements-for-ue"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurements-performance-requirements-for-ue-clause-9-1-22a",
+   "title": "LTE RRM Measurements performance requirements for UE — Measurement accuracy for UE Category NB1 for satellite access (9.1.22A)",
+   "summary": "This topic covers lTE RRM Measurements performance requirements for UE material in the listed clauses between 9.1.22A and 9.1.28.",
+   "clauses": [
+    "9.1.22A",
+    "9.1.23",
+    "9.1.23A",
+    "9.1.25",
+    "9.1.26",
+    "9.1.27",
+    "9.1.28"
+   ],
+   "related": [
+    "lte-rrm-measurements-performance-requirements-for-ue"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurements-performance-requirements-for-ue-clause-9-2",
+   "title": "LTE RRM Measurements performance requirements for UE — UTRAN FDD Measurements (9.2)",
+   "summary": "This topic covers lTE RRM Measurements performance requirements for UE material in the listed clauses between 9.2 and 9.11.8.",
+   "clauses": [
+    "9.2",
+    "9.2.1",
+    "9.2.3",
+    "9.3",
+    "9.3.1",
+    "9.4",
+    "9.4.1",
+    "9.5",
+    "9.5.1",
+    "9.6",
+    "9.6.1",
+    "9.6.2",
+    "9.6.3",
+    "9.7",
+    "9.7.1",
+    "9.7.2",
+    "9.11",
+    "9.11.1",
+    "9.11.1A",
+    "9.11.2",
+    "9.11.2A",
+    "9.11.3",
+    "9.11.4",
+    "9.11.5",
+    "9.11.6",
+    "9.11.7",
+    "9.11.8"
+   ],
+   "related": [
+    "lte-rrm-measurements-performance-requirements-for-ue"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurements-performance-requirements-for-e-utran",
+   "title": "LTE RRM Measurements Performance Requirements for E-UTRAN",
+   "summary": "This topic covers the material in clause 10 on measurements Performance Requirements for E-UTRAN.",
+   "clauses": [
+    "10.1",
+    "10.1.1",
+    "10.1.2",
+    "10.1.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-rrm-rrc-connection-control",
+   "title": "LTE RRM RRC Connection Control",
+   "summary": "This topic covers the material in clause A.6 on rRC Connection Control.",
+   "clauses": [
+    "A.6.1.1",
+    "A.6.1.2",
+    "A.6.1.3",
+    "A.6.1.4",
+    "A.6.1.5",
+    "A.6.1.6",
+    "A.6.1.7",
+    "A.6.1.8",
+    "A.6.1.9",
+    "A.6.1.10",
+    "A.6.1.11",
+    "A.6.1.12",
+    "A.6.1.13",
+    "A.6.1.14",
+    "A.6.1.15",
+    "A.6.1.16",
+    "A.6.1.17",
+    "A.6.1.18",
+    "A.6.1.19",
+    "A.6.1.20",
+    "A.6.1.21",
+    "A.6.1.22",
+    "A.6.1.23",
+    "A.6.1.24"
+   ],
+   "related": [
+    "lte-rrm-rrc-connection-control-clause-a-6-2-1",
+    "lte-rrm-rrc-connection-control-clause-a-6-2-20",
+    "lte-rrm-rrc-connection-control-clause-a-6-3"
+   ]
+  },
+  {
+   "id": "lte-rrm-rrc-connection-control-clause-a-6-2-1",
+   "title": "LTE RRM RRC Connection Control — E-UTRAN FDD – Contention Based Random Access Test (A.6.2.1)",
+   "summary": "This topic covers lTE RRM RRC Connection Control material in the listed clauses between A.6.2.1 and A.6.2.19.",
+   "clauses": [
+    "A.6.2.1",
+    "A.6.2.2",
+    "A.6.2.3",
+    "A.6.2.4",
+    "A.6.2.5",
+    "A.6.2.6",
+    "A.6.2.7",
+    "A.6.2.8",
+    "A.6.2.9",
+    "A.6.2.10",
+    "A.6.2.11",
+    "A.6.2.12",
+    "A.6.2.13",
+    "A.6.2.14",
+    "A.6.2.15",
+    "A.6.2.16",
+    "A.6.2.17",
+    "A.6.2.18",
+    "A.6.2.19"
+   ],
+   "related": [
+    "lte-rrm-rrc-connection-control"
+   ]
+  },
+  {
+   "id": "lte-rrm-rrc-connection-control-clause-a-6-2-20",
+   "title": "LTE RRM RRC Connection Control (A.6.2.20)",
+   "summary": "This topic covers lTE RRM RRC Connection Control material in the listed clauses between A.6.2.20 and A.6.2.21.",
+   "clauses": [
+    "A.6.2.20",
+    "A.6.2.21"
+   ],
+   "related": [
+    "lte-rrm-rrc-connection-control"
+   ]
+  },
+  {
+   "id": "lte-rrm-rrc-connection-control-clause-a-6-3",
+   "title": "LTE RRM RRC Connection Control — RRC Connection Release with Redirection (A.6.3)",
+   "summary": "This topic covers lTE RRM RRC Connection Control material in the listed clauses between A.6.3.1 and A.6.3.13.",
+   "clauses": [
+    "A.6.3.1",
+    "A.6.3.2",
+    "A.6.3.3",
+    "A.6.3.4",
+    "A.6.3.5",
+    "A.6.3.6",
+    "a-6-3-6-2-test-requirements",
+    "A.6.3.7",
+    "A.6.3.8",
+    "A.6.3.9",
+    "A.6.3.10",
+    "A.6.3.11",
+    "A.6.3.12",
+    "A.6.3.13"
+   ],
+   "related": [
+    "lte-rrm-rrc-connection-control"
+   ]
+  },
+  {
+   "id": "lte-rrm-timing-and-signalling-characteristics-a-7",
+   "title": "LTE RRM Timing and Signalling Characteristics",
+   "summary": "This topic covers the material in clause A.7 on timing and Signalling Characteristics.",
+   "clauses": [
+    "A.7.1.1",
+    "A.7.1.2",
+    "A.7.1.3",
+    "A.7.1.4",
+    "A.7.1.4A",
+    "A.7.1.5",
+    "A.7.1.6",
+    "A.7.1.7",
+    "A.7.1.7A",
+    "A.7.1.7B",
+    "A.7.1.10",
+    "A.7.1.11",
+    "A.7.1.12",
+    "A.7.1.13",
+    "A.7.1.14",
+    "A.7.1.15",
+    "A.7.1.16",
+    "A.7.1.17",
+    "A.7.1.18",
+    "A.7.1.19",
+    "A.7.1.20",
+    "A.7.1.21",
+    "A.7.1.22",
+    "A.7.1.23",
+    "A.7.1.24",
+    "A.7.1.25",
+    "A.7.1.26",
+    "A.7.1.27"
+   ],
+   "related": [
+    "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-1-28",
+    "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-2",
+    "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-3",
+    "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-3-20",
+    "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-3-44",
+    "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-3-66",
+    "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-3-92",
+    "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-4"
+   ]
+  },
+  {
+   "id": "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-1-28",
+   "title": "LTE RRM Timing and Signalling Characteristics (A.7.1.28)",
+   "summary": "This topic covers e-UTRAN TDD – UE Transmit Timing Accuracy Tests for Category NB1 UE In-band mode under enhanced coverage in clause A.7.1.28.",
+   "clauses": [
+    "A.7.1.28"
+   ],
+   "related": [
+    "lte-rrm-timing-and-signalling-characteristics-a-7"
+   ]
+  },
+  {
+   "id": "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-2",
+   "title": "LTE RRM Timing and Signalling Characteristics — UE Timing Advance (A.7.2)",
+   "summary": "This topic covers lTE RRM Timing and Signalling Characteristics material in the listed clauses between A.7.2.1 and A.7.2.15.",
+   "clauses": [
+    "A.7.2.1",
+    "A.7.2.2",
+    "A.7.2.3",
+    "A.7.2.4",
+    "A.7.2.5",
+    "A.7.2.5A",
+    "A.7.2.5B",
+    "A.7.2.6",
+    "A.7.2.7",
+    "A.7.2.8",
+    "A.7.2.9",
+    "A.7.2.10",
+    "A.7.2.11",
+    "A.7.2.12",
+    "A.7.2.13",
+    "A.7.2.14",
+    "A.7.2.15"
+   ],
+   "related": [
+    "lte-rrm-timing-and-signalling-characteristics-a-7"
+   ]
+  },
+  {
+   "id": "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-3",
+   "title": "LTE RRM Timing and Signalling Characteristics — Radio Link Monitoring (A.7.3)",
+   "summary": "This topic covers lTE RRM Timing and Signalling Characteristics material in the listed clauses between A.7.3 and A.7.3.19.",
+   "clauses": [
+    "A.7.3",
+    "A.7.3.1",
+    "A.7.3.2",
+    "A.7.3.3",
+    "A.7.3.4",
+    "A.7.3.5",
+    "A.7.3.6",
+    "A.7.3.7",
+    "A.7.3.8",
+    "A.7.3.9",
+    "A.7.3.10",
+    "A.7.3.11",
+    "A.7.3.12",
+    "A.7.3.13",
+    "A.7.3.14",
+    "A.7.3.15",
+    "A.7.3.16",
+    "A.7.3.17",
+    "A.7.3.18",
+    "A.7.3.19"
+   ],
+   "related": [
+    "lte-rrm-timing-and-signalling-characteristics-a-7"
+   ]
+  },
+  {
+   "id": "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-3-20",
+   "title": "LTE RRM Timing and Signalling Characteristics (A.7.3.20)",
+   "summary": "This topic covers lTE RRM Timing and Signalling Characteristics material in the listed clauses between A.7.3.20 and A.7.3.43.",
+   "clauses": [
+    "A.7.3.20",
+    "A.7.3.21",
+    "A.7.3.22",
+    "A.7.3.23",
+    "A.7.3.24",
+    "A.7.3.25",
+    "A.7.3.26",
+    "A.7.3.27",
+    "A.7.3.28",
+    "A.7.3.29",
+    "A.7.3.30",
+    "A.7.3.31",
+    "A.7.3.32",
+    "A.7.3.33",
+    "A.7.3.34",
+    "A.7.3.35",
+    "A.7.3.36",
+    "A.7.3.37",
+    "A.7.3.38",
+    "A.7.3.39",
+    "A.7.3.40",
+    "A.7.3.41",
+    "A.7.3.42",
+    "A.7.3.43"
+   ],
+   "related": [
+    "lte-rrm-timing-and-signalling-characteristics-a-7"
+   ]
+  },
+  {
+   "id": "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-3-44",
+   "title": "LTE RRM Timing and Signalling Characteristics (A.7.3.44)",
+   "summary": "This topic covers lTE RRM Timing and Signalling Characteristics material in the listed clauses between A.7.3.44 and A.7.3.65.",
+   "clauses": [
+    "A.7.3.44",
+    "A.7.3.45",
+    "A.7.3.46",
+    "A.7.3.47",
+    "A.7.3.48",
+    "A.7.3.49",
+    "A.7.3.50",
+    "A.7.3.51",
+    "A.7.3.52",
+    "A.7.3.53",
+    "A.7.3.54",
+    "A.7.3.55",
+    "A.7.3.56",
+    "A.7.3.57",
+    "A.7.3.58",
+    "A.7.3.59",
+    "A.7.3.60",
+    "A.7.3.61",
+    "A.7.3.62",
+    "A.7.3.63",
+    "A.7.3.64",
+    "A.7.3.65"
+   ],
+   "related": [
+    "lte-rrm-timing-and-signalling-characteristics-a-7"
+   ]
+  },
+  {
+   "id": "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-3-66",
+   "title": "LTE RRM Timing and Signalling Characteristics (A.7.3.66)",
+   "summary": "This topic covers lTE RRM Timing and Signalling Characteristics material in the listed clauses between A.7.3.66 and A.7.3.91.",
+   "clauses": [
+    "A.7.3.66",
+    "A.7.3.67",
+    "A.7.3.68",
+    "A.7.3.69",
+    "A.7.3.70",
+    "A.7.3.71",
+    "A.7.3.72",
+    "A.7.3.73",
+    "A.7.3.74",
+    "A.7.3.75",
+    "A.7.3.76",
+    "A.7.3.77",
+    "A.7.3.78",
+    "A.7.3.79",
+    "A.7.3.80",
+    "A.7.3.81",
+    "A.7.3.82",
+    "A.7.3.83",
+    "A.7.3.84",
+    "A.7.3.85",
+    "A.7.3.86",
+    "A.7.3.87",
+    "A.7.3.88",
+    "A.7.3.89",
+    "A.7.3.90",
+    "A.7.3.91"
+   ],
+   "related": [
+    "lte-rrm-timing-and-signalling-characteristics-a-7"
+   ]
+  },
+  {
+   "id": "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-3-92",
+   "title": "LTE RRM Timing and Signalling Characteristics (A.7.3.92)",
+   "summary": "This topic covers lTE RRM Timing and Signalling Characteristics material in the listed clauses between A.7.3.92 and A.7.3.101.",
+   "clauses": [
+    "A.7.3.92",
+    "A.7.3.93",
+    "A.7.3.94",
+    "A.7.3.95",
+    "A.7.3.96",
+    "A.7.3.97",
+    "A.7.3.98",
+    "A.7.3.99",
+    "A.7.3.100",
+    "A.7.3.101"
+   ],
+   "related": [
+    "lte-rrm-timing-and-signalling-characteristics-a-7"
+   ]
+  },
+  {
+   "id": "lte-rrm-timing-and-signalling-characteristics-a-7-clause-a-7-4",
+   "title": "LTE RRM Timing and Signalling Characteristics — Interruption for Dual Connectivity (A.7.4)",
+   "summary": "This topic covers lTE RRM Timing and Signalling Characteristics material in the listed clauses between A.7.4 and A.7.6.",
+   "clauses": [
+    "A.7.4",
+    "A.7.5.1",
+    "A.7.5.2",
+    "A.7.5.3",
+    "A.7.5.4",
+    "A.7.5.5",
+    "A.7.5.6",
+    "A.7.5.7",
+    "A.7.5.8",
+    "A.7.5.9",
+    "A.7.5.10",
+    "A.7.5.11",
+    "A.7.5.12",
+    "A.7.6"
+   ],
+   "related": [
+    "lte-rrm-timing-and-signalling-characteristics-a-7"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures",
+   "title": "LTE RRM UE Measurements Procedures",
+   "summary": "This topic covers the material in clause A.8 on uE Measurements Procedures.",
+   "clauses": [
+    "A.8"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures-clause-a-8-1-1",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-1-34",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-150",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-3",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-4",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-7",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-12-1",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-12-14",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-13-1",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-13-13",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-14",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-16-1",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-16-26",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-16-42",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-16-58",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-16-70",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-16-82",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-16-93",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-16-101",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-17",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-22",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-23-1",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-23-20",
+    "lte-rrm-ue-measurements-procedures-clause-a-8-24"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-1-1",
+   "title": "LTE RRM UE Measurements Procedures (A.8.1.1)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.1.1 and A.8.1.33.",
+   "clauses": [
+    "A.8.1.1",
+    "A.8.1.2",
+    "A.8.1.3",
+    "A.8.1.5",
+    "A.8.1.6",
+    "A.8.1.7",
+    "A.8.1.8",
+    "A.8.1.9",
+    "A.8.1.10",
+    "A.8.1.11",
+    "A.8.1.12",
+    "A.8.1.13",
+    "A.8.1.14",
+    "A.8.1.15",
+    "A.8.1.16",
+    "A.8.1.19",
+    "A.8.1.20",
+    "A.8.1.21",
+    "A.8.1.22",
+    "A.8.1.23",
+    "A.8.1.24",
+    "A.8.1.25",
+    "A.8.1.26",
+    "A.8.1.27",
+    "A.8.1.28",
+    "A.8.1.29",
+    "A.8.1.30",
+    "A.8.1.31",
+    "A.8.1.32",
+    "A.8.1.33"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-1-34",
+   "title": "LTE RRM UE Measurements Procedures (A.8.1.34)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.1.34 and A.8.1.49.",
+   "clauses": [
+    "A.8.1.34",
+    "A.8.1.35",
+    "A.8.1.36",
+    "A.8.1.37",
+    "A.8.1.38",
+    "A.8.1.39",
+    "A.8.1.40",
+    "A.8.1.41",
+    "A.8.1.42",
+    "A.8.1.43",
+    "A.8.1.44",
+    "A.8.1.45",
+    "A.8.1.46",
+    "A.8.1.47",
+    "A.8.1.48",
+    "A.8.1.49"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-150",
+   "title": "LTE RRM UE Measurements Procedures (A.8.150)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.150 and A.8.2.15.",
+   "clauses": [
+    "A.8.150",
+    "A.8.2.1",
+    "A.8.2.2",
+    "A.8.2.3",
+    "A.8.2.4",
+    "A.8.2.5",
+    "A.8.2.6",
+    "A.8.2.7",
+    "A.8.2.8",
+    "A.8.2.9",
+    "A.8.2.10",
+    "A.8.2.11",
+    "A.8.2.12",
+    "A.8.2.13",
+    "A.8.2.14",
+    "A.8.2.15"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-3",
+   "title": "LTE RRM UE Measurements Procedures — E-UTRAN FDD - FDD Inter-frequency Measurements (A.8.3)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.3.1 and A.8.3.19.",
+   "clauses": [
+    "A.8.3.1",
+    "A.8.3.2",
+    "A.8.3.3",
+    "A.8.3.4",
+    "A.8.3.5",
+    "A.8.3.6",
+    "A.8.3.7",
+    "A.8.3.8",
+    "A.8.3.9",
+    "A.8.3.10",
+    "A.8.3.11",
+    "A.8.3.12",
+    "A.8.3.13",
+    "A.8.3.14",
+    "A.8.3.15",
+    "A.8.3.16",
+    "A.8.3.17",
+    "A.8.3.18",
+    "A.8.3.19"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-4",
+   "title": "LTE RRM UE Measurements Procedures — E-UTRAN TDD - TDD Inter-frequency Measurements (A.8.4)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.4.1 and A.8.6.",
+   "clauses": [
+    "A.8.4.1",
+    "A.8.4.2",
+    "A.8.4.3",
+    "A.8.4.4",
+    "A.8.4.5",
+    "A.8.4.6",
+    "A.8.4.7",
+    "A.8.4.8",
+    "A.8.4.9",
+    "A.8.4.10",
+    "A.8.4.11",
+    "A.8.4.12",
+    "A.8.4.13",
+    "A.8.4.14",
+    "A.8.4.15",
+    "A.8.5",
+    "A.8.6"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-7",
+   "title": "LTE RRM UE Measurements Procedures — E-UTRAN TDD – UTRAN TDD Measurements (A.8.7)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.7 and A.8.11.",
+   "clauses": [
+    "A.8.7",
+    "A.8.7A",
+    "A.8.8",
+    "A.8.9",
+    "A.8.10",
+    "A.8.11"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-12-1",
+   "title": "LTE RRM UE Measurements Procedures — E-UTRAN FDD intra-frequency RSTD measurement reporting delay test case (A.8.12.1)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.12.1 and A.8.12.13.",
+   "clauses": [
+    "A.8.12.1",
+    "A.8.12.2",
+    "A.8.12.3",
+    "A.8.12.4",
+    "A.8.12.5",
+    "A.8.12.6",
+    "A.8.12.7",
+    "A.8.12.8",
+    "A.8.12.9",
+    "A.8.12.10",
+    "A.8.12.11",
+    "A.8.12.12",
+    "A.8.12.13"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-12-14",
+   "title": "LTE RRM UE Measurements Procedures (A.8.12.14)",
+   "summary": "This topic covers e-UTRAN TDD intra-frequency RSTD measurement period test case in CE Mode B with longer PRS occasions in clause A.8.12.14.",
+   "clauses": [
+    "A.8.12.14"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-13-1",
+   "title": "LTE RRM UE Measurements Procedures (A.8.13.1)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.13.1 and A.8.13.12.",
+   "clauses": [
+    "A.8.13.1",
+    "A.8.13.2",
+    "A.8.13.3",
+    "A.8.13.4",
+    "A.8.13.5",
+    "A.8.13.6",
+    "A.8.13.7",
+    "A.8.13.8",
+    "A.8.13.9",
+    "A.8.13.10",
+    "A.8.13.11",
+    "A.8.13.12"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-13-13",
+   "title": "LTE RRM UE Measurements Procedures (A.8.13.13)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.13.13 and A.8.13.14.",
+   "clauses": [
+    "A.8.13.13",
+    "A.8.13.14"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-14",
+   "title": "LTE RRM UE Measurements Procedures — E-UTRAN TDD - FDD Inter-frequency Measurements (A.8.14)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.14 and A.8.15.",
+   "clauses": [
+    "A.8.14",
+    "A.8.15"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-16-1",
+   "title": "LTE RRM UE Measurements Procedures — E-UTRAN FDD event triggered reporting under deactivated SCell in non-DRX (A.8.16.1)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.16.1 and A.8.16.25.",
+   "clauses": [
+    "A.8.16.1",
+    "A.8.16.2",
+    "A.8.16.3",
+    "A.8.16.3A",
+    "A.8.16.4",
+    "A.8.16.4A",
+    "A.8.16.5",
+    "A.8.16.6",
+    "A.8.16.7",
+    "A.8.16.8",
+    "A.8.16.9",
+    "A.8.16.10",
+    "A.8.16.11",
+    "A.8.16.12",
+    "A.8.16.13",
+    "A.8.16.14",
+    "A.8.16.15",
+    "A.8.16.16",
+    "A.8.16.17",
+    "A.8.16.17A",
+    "A.8.16.17B",
+    "A.8.16.17C",
+    "A.8.16.18",
+    "A.8.16.18A",
+    "A.8.16.18B",
+    "A.8.16.18C",
+    "A.8.16.18D",
+    "A.8.16.19",
+    "A.8.16.19A",
+    "A.8.16.19B",
+    "A.8.16.19C",
+    "A.8.16.20",
+    "A.8.16.20A",
+    "A.8.16.20B",
+    "A.8.16.20C",
+    "A.8.16.20D",
+    "A.8.16.21",
+    "A.8.16.22",
+    "A.8.16.23",
+    "A.8.16.24",
+    "A.8.16.25"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-16-26",
+   "title": "LTE RRM UE Measurements Procedures (A.8.16.26)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.16.26 and A.8.16.41.",
+   "clauses": [
+    "A.8.16.26",
+    "A.8.16.27",
+    "A.8.16.28",
+    "A.8.16.29",
+    "A.8.16.30",
+    "A.8.16.31",
+    "A.8.16.32",
+    "A.8.16.33",
+    "A.8.16.34",
+    "A.8.16.35",
+    "A.8.16.36",
+    "A.8.16.37",
+    "A.8.16.38",
+    "A.8.16.39",
+    "A.8.16.40",
+    "A.8.16.41"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-16-42",
+   "title": "LTE RRM UE Measurements Procedures — 3 DL TDD CA activation and deactivation of unknown SCell in non-DRX (A.8.16.42)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.16.42 and A.8.16.57.",
+   "clauses": [
+    "A.8.16.42",
+    "A.8.16.43",
+    "A.8.16.44",
+    "A.8.16.45",
+    "A.8.16.46",
+    "A.8.16.47",
+    "A.8.16.48",
+    "A.8.16.49",
+    "A.8.16.50",
+    "A.8.16.51",
+    "A.8.16.52",
+    "A.8.16.53",
+    "A.8.16.54",
+    "A.8.16.55",
+    "A.8.16.56",
+    "A.8.16.57"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-16-58",
+   "title": "LTE RRM UE Measurements Procedures — E-UTRAN TDD 4DL CA activation and deactivation of know SCell in non-DRX (A.8.16.58)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.16.58 and A.8.16.69.",
+   "clauses": [
+    "A.8.16.58",
+    "A.8.16.59",
+    "A.8.16.60",
+    "A.8.16.61",
+    "A.8.16.62",
+    "A.8.16.63",
+    "A.8.16.64",
+    "A.8.16.65",
+    "A.8.16.66",
+    "A.8.16.67",
+    "A.8.16.68",
+    "A.8.16.69"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-16-70",
+   "title": "LTE RRM UE Measurements Procedures — 5 DL TDD CA activation and deactivation of unknown SCell in non-DRX (A.8.16.70)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.16.70 and A.8.16.81.",
+   "clauses": [
+    "A.8.16.70",
+    "A.8.16.71",
+    "A.8.16.72",
+    "A.8.16.73",
+    "A.8.16.74",
+    "A.8.16.75",
+    "A.8.16.76",
+    "A.8.16.77",
+    "A.8.16.78",
+    "A.8.16.79",
+    "A.8.16.80",
+    "A.8.16.81"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-16-82",
+   "title": "LTE RRM UE Measurements Procedures (A.8.16.82)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.16.82 and A.8.16.92.",
+   "clauses": [
+    "A.8.16.82",
+    "A.8.16.83",
+    "A.8.16.84",
+    "A.8.16.85",
+    "A.8.16.86",
+    "A.8.16.87",
+    "A.8.16.88",
+    "A.8.16.89",
+    "A.8.16.90",
+    "A.8.16.91",
+    "A.8.16.92"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-16-93",
+   "title": "LTE RRM UE Measurements Procedures — 5 DL CA Activation and Deactivation of Known SCell in Non-DRX with generic duplex modes (A.8.16.93)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.16.93 and A.8.16.100.",
+   "clauses": [
+    "A.8.16.93",
+    "A.8.16.94",
+    "A.8.16.95",
+    "A.8.16.96",
+    "A.8.16.97",
+    "A.8.16.98",
+    "A.8.16.99",
+    "A.8.16.100"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-16-101",
+   "title": "LTE RRM UE Measurements Procedures — 7 DL CA Activation and Deactivation of Known SCell in Non-DRX with generic duplex modes (A.8.16.101)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.16.101 and A.8.16.108.",
+   "clauses": [
+    "A.8.16.101",
+    "A.8.16.102",
+    "A.8.16.103",
+    "A.8.16.104",
+    "A.8.16.105",
+    "A.8.16.106",
+    "A.8.16.107",
+    "A.8.16.108"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-17",
+   "title": "LTE RRM UE Measurements Procedures — RSTD Measurements for E-UTRAN Carrier Aggregation (A.8.17)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.17.1 and A.8.21.",
+   "clauses": [
+    "A.8.17.1",
+    "A.8.17.2",
+    "A.8.17.3",
+    "A.8.17.4",
+    "A.8.17.5",
+    "A.8.17.6",
+    "A.8.17.7",
+    "A.8.17.8",
+    "A.8.17.9",
+    "A.8.17.10",
+    "A.8.17.11",
+    "A.8.18",
+    "A.8.19",
+    "A.8.20",
+    "A.8.21"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-22",
+   "title": "LTE RRM UE Measurements Procedures — E-UTRAN Discovery Signal Measurements (A.8.22)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.22.1 and A.8.22.12.",
+   "clauses": [
+    "A.8.22.1",
+    "A.8.22.2",
+    "A.8.22.3",
+    "A.8.22.4",
+    "A.8.22.5",
+    "A.8.22.6",
+    "A.8.22.7",
+    "A.8.22.8",
+    "A.8.22.9",
+    "A.8.22.10",
+    "A.8.22.11",
+    "A.8.22.12"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-23-1",
+   "title": "LTE RRM UE Measurements Procedures — E-UTRAN FDD-FDD DC intra-frequency event triggered reporting with DRX in synchronous DC (A.8.23.1)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.23.1 and A.8.23.19.",
+   "clauses": [
+    "A.8.23.1",
+    "A.8.23.2",
+    "A.8.23.3",
+    "A.8.23.4",
+    "A.8.23.5",
+    "A.8.23.6",
+    "A.8.23.7",
+    "A.8.23.8",
+    "A.8.23.9",
+    "A.8.23.10",
+    "A.8.23.11",
+    "A.8.23.12",
+    "A.8.23.13",
+    "A.8.23.14",
+    "A.8.23.15",
+    "A.8.23.16",
+    "A.8.23.17",
+    "A.8.23.18",
+    "A.8.23.19"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-23-20",
+   "title": "LTE RRM UE Measurements Procedures (A.8.23.20)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.23.20 and A.8.23.29.",
+   "clauses": [
+    "A.8.23.20",
+    "A.8.23.21",
+    "A.8.23.22",
+    "A.8.23.23",
+    "A.8.23.24",
+    "A.8.23.25",
+    "A.8.23.26",
+    "A.8.23.27",
+    "A.8.23.28",
+    "A.8.23.29"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-ue-measurements-procedures-clause-a-8-24",
+   "title": "LTE RRM UE Measurements Procedures — Proximity-based Services (A.8.24)",
+   "summary": "This topic covers lTE RRM UE Measurements Procedures material in the listed clauses between A.8.24 and A.8.26.10.",
+   "clauses": [
+    "A.8.24",
+    "A.8.25",
+    "A.8.26.1",
+    "A.8.26.2",
+    "A.8.26.3",
+    "A.8.26.3A",
+    "A.8.26.4",
+    "A.8.26.4A",
+    "A.8.26.5",
+    "A.8.26.5A",
+    "A.8.26.6",
+    "A.8.26.6A",
+    "A.8.26.7",
+    "A.8.26.8",
+    "A.8.26.9",
+    "A.8.26.10"
+   ],
+   "related": [
+    "lte-rrm-ue-measurements-procedures"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurement-performance-requirements",
+   "title": "LTE RRM Measurement Performance Requirements",
+   "summary": "This topic covers the material in clause A.9 on measurement Performance Requirements.",
+   "clauses": [
+    "A.9"
+   ],
+   "related": [
+    "lte-rrm-measurement-performance-requirements-clause-a-9-1-1",
+    "lte-rrm-measurement-performance-requirements-clause-a-9-1-29",
+    "lte-rrm-measurement-performance-requirements-clause-a-9-1-48",
+    "lte-rrm-measurement-performance-requirements-clause-a-9-1-65",
+    "lte-rrm-measurement-performance-requirements-clause-a-9-1-81",
+    "lte-rrm-measurement-performance-requirements-clause-a-9-2-1",
+    "lte-rrm-measurement-performance-requirements-clause-a-9-2-28",
+    "lte-rrm-measurement-performance-requirements-clause-a-9-2-50",
+    "lte-rrm-measurement-performance-requirements-clause-a-9-3",
+    "lte-rrm-measurement-performance-requirements-clause-a-9-8-1",
+    "lte-rrm-measurement-performance-requirements-clause-a-9-8-27",
+    "lte-rrm-measurement-performance-requirements-clause-a-9-9"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurement-performance-requirements-clause-a-9-1-1",
+   "title": "LTE RRM Measurement Performance Requirements — FDD Intra frequency case (A.9.1.1)",
+   "summary": "This topic covers lTE RRM Measurement Performance Requirements material in the listed clauses between A.9.1.1 and A.9.1.28.",
+   "clauses": [
+    "A.9.1.1",
+    "A.9.1.2",
+    "A.9.1.3",
+    "A.9.1.4",
+    "A.9.1.5",
+    "A.9.1.6",
+    "A.9.1.7",
+    "A.9.1.8",
+    "A.9.1.9",
+    "A.9.1.10",
+    "A.9.1.11",
+    "A.9.1.12",
+    "A.9.1.13",
+    "A.9.1.14",
+    "A.9.1.15",
+    "A.9.1.16",
+    "A.9.1.17",
+    "A.9.1.18",
+    "A.9.1.19",
+    "A.9.1.20",
+    "A.9.1.21",
+    "A.9.1.22",
+    "A.9.1.23",
+    "A.9.1.24",
+    "A.9.1.25",
+    "A.9.1.26",
+    "A.9.1.27",
+    "A.9.1.28"
+   ],
+   "related": [
+    "lte-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurement-performance-requirements-clause-a-9-1-29",
+   "title": "LTE RRM Measurement Performance Requirements (A.9.1.29)",
+   "summary": "This topic covers lTE RRM Measurement Performance Requirements material in the listed clauses between A.9.1.29 and A.9.1.47.",
+   "clauses": [
+    "A.9.1.29",
+    "A.9.1.30",
+    "A.9.1.31",
+    "A.9.1.32",
+    "A.9.1.33",
+    "A.9.1.34",
+    "A.9.1.35",
+    "A.9.1.36",
+    "A.9.1.37",
+    "A.9.1.38",
+    "A.9.1.39",
+    "A.9.1.40",
+    "A.9.1.41",
+    "A.9.1.42",
+    "A.9.1.43",
+    "A.9.1.44",
+    "A.9.1.45",
+    "A.9.1.46",
+    "A.9.1.47"
+   ],
+   "related": [
+    "lte-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurement-performance-requirements-clause-a-9-1-48",
+   "title": "LTE RRM Measurement Performance Requirements — 5 DL FDD-TDD with PCell in FDD RSRP for E-UTRAN in Carrier Aggregation (A.9.1.48)",
+   "summary": "This topic covers lTE RRM Measurement Performance Requirements material in the listed clauses between A.9.1.48 and A.9.1.64.",
+   "clauses": [
+    "A.9.1.48",
+    "A.9.1.49",
+    "A.9.1.50",
+    "A.9.1.51",
+    "A.9.1.52",
+    "A.9.1.52A",
+    "A.9.1.53",
+    "A.9.1.53A",
+    "A.9.1.54",
+    "A.9.1.55",
+    "A.9.1.56",
+    "A.9.1.57",
+    "A.9.1.57A",
+    "A.9.1.58",
+    "A.9.1.58A",
+    "A.9.1.59",
+    "A.9.1.60",
+    "A.9.1.61",
+    "A.9.1.62",
+    "A.9.1.63",
+    "A.9.1.64"
+   ],
+   "related": [
+    "lte-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurement-performance-requirements-clause-a-9-1-65",
+   "title": "LTE RRM Measurement Performance Requirements — FD-FDD RSRP Inter frequency case for Cat-M1 UE in CEModeB (A.9.1.65)",
+   "summary": "This topic covers lTE RRM Measurement Performance Requirements material in the listed clauses between A.9.1.65 and A.9.1.80.",
+   "clauses": [
+    "A.9.1.65",
+    "A.9.1.66",
+    "A.9.1.67",
+    "A.9.1.68",
+    "A.9.1.69",
+    "A.9.1.70",
+    "A.9.1.71",
+    "A.9.1.72",
+    "A.9.1.73",
+    "A.9.1.74",
+    "A.9.1.75",
+    "A.9.1.76",
+    "A.9.1.77",
+    "A.9.1.78",
+    "A.9.1.79",
+    "A.9.1.80"
+   ],
+   "related": [
+    "lte-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurement-performance-requirements-clause-a-9-1-81",
+   "title": "LTE RRM Measurement Performance Requirements — TDD RSS based RSRP Intra frequency case for Cat-M1 UE in CEModeB (A.9.1.81)",
+   "summary": "This topic covers tDD RSS based RSRP Intra frequency case for Cat-M1 UE in CEModeB in clause A.9.1.81.",
+   "clauses": [
+    "A.9.1.81"
+   ],
+   "related": [
+    "lte-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurement-performance-requirements-clause-a-9-2-1",
+   "title": "LTE RRM Measurement Performance Requirements — FDD Intra frequency case (A.9.2.1)",
+   "summary": "This topic covers lTE RRM Measurement Performance Requirements material in the listed clauses between A.9.2.1 and A.9.2.27.",
+   "clauses": [
+    "A.9.2.1",
+    "A.9.2.2",
+    "A.9.2.3",
+    "A.9.2.4",
+    "A.9.2.4A",
+    "A.9.2.5",
+    "A.9.2.6",
+    "A.9.2.7",
+    "A.9.2.8",
+    "A.9.2.9",
+    "A.9.2.10",
+    "A.9.2.11",
+    "A.9.2.12",
+    "A.9.2.15",
+    "A.9.2.16",
+    "A.9.2.17",
+    "A.9.2.18",
+    "A.9.2.19",
+    "A.9.2.20",
+    "A.9.2.21",
+    "A.9.2.22",
+    "A.9.2.23",
+    "A.9.2.24",
+    "A.9.2.25",
+    "A.9.2.26",
+    "A.9.2.27"
+   ],
+   "related": [
+    "lte-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurement-performance-requirements-clause-a-9-2-28",
+   "title": "LTE RRM Measurement Performance Requirements — FDD intra-frequency absolute RSRQ accuracy with CRS based discovery signal (A.9.2.28)",
+   "summary": "This topic covers lTE RRM Measurement Performance Requirements material in the listed clauses between A.9.2.28 and A.9.2.49.",
+   "clauses": [
+    "A.9.2.28",
+    "A.9.2.29",
+    "A.9.2.30",
+    "A.9.2.31",
+    "A.9.2.32",
+    "A.9.2.33",
+    "A.9.2.34",
+    "A.9.2.35",
+    "A.9.2.36",
+    "A.9.2.37",
+    "A.9.2.38",
+    "A.9.2.39",
+    "A.9.2.40",
+    "A.9.2.41",
+    "A.9.2.42",
+    "A.9.2.43",
+    "A.9.2.44",
+    "A.9.2.45",
+    "A.9.2.46",
+    "A.9.2.47",
+    "A.9.2.48",
+    "A.9.2.49"
+   ],
+   "related": [
+    "lte-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurement-performance-requirements-clause-a-9-2-50",
+   "title": "LTE RRM Measurement Performance Requirements — 5 DL TDD RSRQ for E-UTRAN in Carrier Aggregation (A.9.2.50)",
+   "summary": "This topic covers lTE RRM Measurement Performance Requirements material in the listed clauses between A.9.2.50 and A.9.2.62.",
+   "clauses": [
+    "A.9.2.50",
+    "A.9.2.51",
+    "A.9.2.52",
+    "A.9.2.53",
+    "A.9.2.54",
+    "A.9.2.55",
+    "A.9.2.56",
+    "A.9.2.57",
+    "A.9.2.58",
+    "A.9.2.59",
+    "A.9.2.60",
+    "A.9.2.61",
+    "A.9.2.62"
+   ],
+   "related": [
+    "lte-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurement-performance-requirements-clause-a-9-3",
+   "title": "LTE RRM Measurement Performance Requirements — UTRAN FDD CPICH RSCP (A.9.3)",
+   "summary": "This topic covers lTE RRM Measurement Performance Requirements material in the listed clauses between A.9.3 and A.9.7.9.",
+   "clauses": [
+    "A.9.3",
+    "A.9.4",
+    "A.9.5",
+    "A.9.6",
+    "A.9.7.1",
+    "A.9.7.2",
+    "A.9.7.3",
+    "A.9.7.4",
+    "A.9.7.5",
+    "A.9.7.6",
+    "A.9.7.7",
+    "A.9.7.8",
+    "A.9.7.9"
+   ],
+   "related": [
+    "lte-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurement-performance-requirements-clause-a-9-8-1",
+   "title": "LTE RRM Measurement Performance Requirements — E-UTRAN FDD RSTD intra frequency case (A.9.8.1)",
+   "summary": "This topic covers lTE RRM Measurement Performance Requirements material in the listed clauses between A.9.8.1 and A.9.8.26.",
+   "clauses": [
+    "A.9.8.1",
+    "A.9.8.2",
+    "A.9.8.3",
+    "A.9.8.4",
+    "A.9.8.5",
+    "A.9.8.6",
+    "A.9.8.7",
+    "A.9.8.8",
+    "A.9.8.9",
+    "A.9.8.10",
+    "A.9.8.11",
+    "A.9.8.12",
+    "A.9.8.13",
+    "A.9.8.14",
+    "A.9.8.15",
+    "A.9.8.16",
+    "A.9.8.17",
+    "A.9.8.18",
+    "A.9.8.19",
+    "A.9.8.20",
+    "A.9.8.21",
+    "A.9.8.22",
+    "A.9.8.23",
+    "A.9.8.24",
+    "A.9.8.25",
+    "A.9.8.26"
+   ],
+   "related": [
+    "lte-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurement-performance-requirements-clause-a-9-8-27",
+   "title": "LTE RRM Measurement Performance Requirements — E-UTRAN HD-FDD RSTD inter-frequency measurement accuracy in CE Mode A (A.9.8.27)",
+   "summary": "This topic covers lTE RRM Measurement Performance Requirements material in the listed clauses between A.9.8.27 and A.9.8.35.",
+   "clauses": [
+    "A.9.8.27",
+    "A.9.8.28",
+    "A.9.8.29",
+    "A.9.8.30",
+    "A.9.8.31",
+    "A.9.8.32",
+    "A.9.8.33",
+    "A.9.8.34",
+    "A.9.8.35"
+   ],
+   "related": [
+    "lte-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "lte-rrm-measurement-performance-requirements-clause-a-9-9",
+   "title": "LTE RRM Measurement Performance Requirements — RSRP and RSRQ on the serving cell (A.9.9)",
+   "summary": "This topic covers lTE RRM Measurement Performance Requirements material in the listed clauses between A.9.9 and A.9.14.18.",
+   "clauses": [
+    "A.9.9",
+    "A.9.10",
+    "A.9.11",
+    "A.9.12",
+    "A.9.13.1",
+    "A.9.13.2",
+    "A.9.13.3",
+    "A.9.13.4",
+    "A.9.13.5",
+    "A.9.13.6",
+    "A.9.14.1",
+    "A.9.14.2",
+    "A.9.14.3",
+    "A.9.14.4",
+    "A.9.14.5",
+    "A.9.14.6",
+    "A.9.14.7",
+    "A.9.14.8",
+    "A.9.14.9",
+    "A.9.14.10",
+    "A.9.14.11",
+    "A.9.14.12",
+    "A.9.14.13",
+    "A.9.14.14",
+    "A.9.14.15",
+    "A.9.14.16",
+    "A.9.14.17",
+    "A.9.14.18"
+   ],
+   "related": [
+    "lte-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "lte-rrm-e-utran-hd-fdd-intra-frequency-handover-for-cat-m1-ues-in-cemodea",
+   "title": "LTE RRM E-UTRAN HD-FDD Intra frequency handover for Cat-M1 UEs in CEModeA",
+   "summary": "This topic covers the material in clause 14.2.1.6 on e-UTRAN HD-FDD Intra frequency handover for Cat-M1 UEs in CEModeA.",
+   "clauses": [
+    "14.2.1.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-rrm-e-utran-hd-fdd-intra-frequency-location-based-condition-handover-for-cat-m1-ues-in-cemodea",
+   "title": "LTE RRM E-UTRAN HD-FDD Intra frequency location based condition handover for Cat-M1 UEs in CEModeA",
+   "summary": "This topic covers the material in clause 14.2.1.14 on e-UTRAN HD-FDD Intra frequency location based condition handover for Cat-M1 UEs in CEModeA.",
+   "clauses": [
+    "14.2.1.14"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-rrm-conditions-for-rrm-requirements-applicability-for-operating-bands",
+   "title": "LTE RRM Conditions for RRM requirements applicability for operating bands",
+   "summary": "This topic covers the material in clause B on conditions for RRM requirements applicability for operating bands.",
+   "clauses": [
+    "B.1.1",
+    "B.1.2",
+    "B.1.3",
+    "B.1.4",
+    "B.1.5",
+    "B.1.6",
+    "B.1.7",
+    "B.1.8",
+    "B.1.9",
+    "B.1.10",
+    "B.1.11",
+    "B.1.12",
+    "B.2.1",
+    "B.2.2",
+    "B.2.3",
+    "B.2.4",
+    "B.2.5",
+    "B.2.6",
+    "B.2.7",
+    "B.2.8",
+    "B.2.9",
+    "B.2.10",
+    "B.2.11",
+    "B.2.12",
+    "B.2.13",
+    "B.2.14",
+    "B.2.15",
+    "B.2.16",
+    "B.2.17",
+    "B.2.18",
+    "B.2.19",
+    "B.2.20",
+    "B.2.21",
+    "B.2.22",
+    "B.2.23",
+    "B.2.24",
+    "B.2.25",
+    "B.2.26",
+    "B.2.27",
+    "B.2.28",
+    "B.2.29",
+    "B.2.30",
+    "B.3.1",
+    "B.3.3",
+    "B.3.4",
+    "B.3.5",
+    "B.3.6",
+    "B.3.7",
+    "B.3.8",
+    "B.3.9",
+    "B.3.10",
+    "B.3.11",
+    "B.3.12",
+    "B.3.13",
+    "B.3.14",
+    "B.3.15",
+    "B.3.16",
+    "B.3.17",
+    "B.3.18",
+    "B.3.19",
+    "B.3.20",
+    "B.3.21",
+    "B.3.22",
+    "B.3.23",
+    "B.3.24",
+    "B.3.25",
+    "B.3.25A",
+    "B.3.26",
+    "B.3.27",
+    "B.3.28",
+    "B.3.29",
+    "B.3.30",
+    "B.3.31",
+    "B.3.32",
+    "B.3.33",
+    "B.3.34",
+    "B.4.2",
+    "B.4.3",
+    "B.5.1",
+    "B.5.2",
+    "B.5.3",
+    "B.5.4",
+    "B.5.5",
+    "B.7.1",
+    "B.8"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "3.3",
+  "4.2.1",
+  "4.3.1",
+  "4.4.1",
+  "4.5.1",
+  "4.9.1",
+  "4A.1.1",
+  "4A.2.1",
+  "5.1.1",
+  "5.5.1",
+  "5.5A.1",
+  "5.7.1",
+  "5.8.1",
+  "5.9.1",
+  "6.1.1",
+  "6.2.1",
+  "6.3.1",
+  "6.4.1",
+  "6.5.1",
+  "6.5A.1",
+  "6.5B.1",
+  "6.6.1",
+  "6.6A.1",
+  "6.6B.1",
+  "6.7.1",
+  "6.7A.1",
+  "6.8.1",
+  "6.8A.1",
+  "6.9.1",
+  "6.9A.1",
+  "6.9B.1",
+  "7.1.1",
+  "7.2.1",
+  "7.3.1",
+  "7.5.1",
+  "7.6.1",
+  "7.7.1",
+  "7.8.1",
+  "7.9.1",
+  "7.10.1",
+  "7.11.1",
+  "7.12.1",
+  "7.14.1",
+  "7.15.1",
+  "7.16.1",
+  "7.17.1",
+  "7.18.1",
+  "7.19.1",
+  "7.19A.1",
+  "7.20.1",
+  "7.20A.1",
+  "7.20B.1",
+  "7.21.1",
+  "7.21A.1",
+  "7.21B.1",
+  "7.22.1",
+  "7.22A.1",
+  "7.22B.1",
+  "7.23.1",
+  "7.23A.1",
+  "7.23B.1",
+  "7.24.1",
+  "7.24A.1",
+  "7.26.1",
+  "7.27.1",
+  "7.27A.1",
+  "7.28.1",
+  "7.28A.1",
+  "7.29.1",
+  "7.30.1",
+  "7.31.1",
+  "7.31A.1",
+  "7.32.1",
+  "7.33.1",
+  "7.35.1",
+  "7.36.1",
+  "7.37.1",
+  "7.38.1",
+  "8.1.1",
+  "8.2.1",
+  "8.3.1",
+  "8.4.1",
+  "8.5.1",
+  "8.6.1",
+  "8.7.1",
+  "8.8.1",
+  "8.9.1",
+  "8.10.1",
+  "8.11.1",
+  "8.12.1",
+  "8.13.1",
+  "8.13A.1",
+  "8.14.1",
+  "8.14A.1",
+  "8.14B.1",
+  "8.16.1",
+  "8.17.1",
+  "8.18.1",
+  "8.19.1",
+  "8.20.1",
+  "9.1.1",
+  "9.8.1",
+  "9.9.1",
+  "9.10.1",
+  "11.1",
+  "11.2.1",
+  "11.3.1",
+  "11.4.1",
+  "11.5.1",
+  "11.7.1",
+  "12.1",
+  "13.1",
+  "13.2.1",
+  "13.3.1",
+  "13.5.1",
+  "A.7.1.8",
+  "A.7.1.9",
+  "A.9.2.13",
+  "A.9.2.14"
+ ]
+}

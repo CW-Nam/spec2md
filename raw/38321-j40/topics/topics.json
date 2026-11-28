@@ -1,0 +1,539 @@
+{
+ "spec": "TS 38.321",
+ "version": "19.4.0",
+ "topics": [
+  {
+   "id": "mac-architecture-and-services",
+   "title": "MAC Architecture, Services and Channels",
+   "summary": "MAC entities, services, functions and channel structure.",
+   "clauses": [
+    "4.1",
+    "4.2.1",
+    "4.2.2",
+    "4.3.1",
+    "4.3.2",
+    "4.4",
+    "4.5.1",
+    "4.5.2",
+    "4.5.3",
+    "4.5.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "definitions-and-abbreviations",
+   "title": "Definitions and Abbreviations",
+   "summary": "Terms and abbreviations used in the specification.",
+   "clauses": [
+    "3.1",
+    "3.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "random-access-procedure",
+   "title": "Random Access Procedure",
+   "summary": "Random Access procedure including 2-step and 4-step RA types, resource selection, preamble, response and contention resolution.",
+   "clauses": [
+    "5.1.1",
+    "5.1.1a",
+    "5.1.1b",
+    "5.1.1c",
+    "5.1.1d",
+    "5.1.1e",
+    "5.1.2",
+    "5.1.2a",
+    "5.1.3",
+    "5.1.3a",
+    "5.1.4",
+    "5.1.4a",
+    "5.1.5",
+    "5.1.6",
+    "6.1.5",
+    "6.1.5a",
+    "6.2.2",
+    "6.2.2a",
+    "6.2.3",
+    "6.2.3a",
+    "6.1.3.2",
+    "6.1.3.3",
+    "7.2",
+    "7.3",
+    "7.4"
+   ],
+   "related": [
+    "beam-failure-detection-and-recovery",
+    "initial-access-and-random-access",
+    "small-data-transmission"
+   ]
+  },
+  {
+   "id": "uplink-time-alignment",
+   "title": "Uplink Time Alignment and Synchronization Maintenance",
+   "summary": "Maintenance of UL time alignment and UL synchronization, including timing advance MAC CEs and reporting.",
+   "clauses": [
+    "5.2",
+    "5.2a",
+    "5.2b",
+    "5.4.8",
+    "6.1.3.4",
+    "6.1.3.4a",
+    "6.1.3.4b",
+    "6.1.3.56",
+    "5.33"
+   ],
+   "related": [
+    "initial-access-and-random-access",
+    "small-data-transmission"
+   ]
+  },
+  {
+   "id": "dl-sch-data-transfer",
+   "title": "DL-SCH Data Transfer",
+   "summary": "DL assignment reception, DL HARQ operation and disassembly and demultiplexing.",
+   "clauses": [
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.5",
+    "5.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "ul-sch-data-transfer",
+   "title": "UL-SCH Data Transfer",
+   "summary": "UL grant reception, UL HARQ operation and multiplexing and assembly.",
+   "clauses": [
+    "5.4.1",
+    "5.4.2",
+    "5.4.3",
+    "6.1.2",
+    "6.2.1",
+    "6.1.1",
+    "6.1.4"
+   ],
+   "related": [
+    "uplink-grant-scheduling",
+    "xr-delay-status-reporting-and-pdu-set-discard"
+   ]
+  },
+  {
+   "id": "scheduling-request",
+   "title": "Scheduling Request",
+   "summary": "Scheduling Request procedure.",
+   "clauses": [
+    "5.4.4"
+   ],
+   "related": [
+    "beam-failure-detection-and-recovery",
+    "uplink-grant-scheduling"
+   ]
+  },
+  {
+   "id": "buffer-status-reporting",
+   "title": "Buffer Status Reporting",
+   "summary": "Buffer status reporting, pre-emptive BSR, delay status reporting and related MAC CEs.",
+   "clauses": [
+    "5.4.5",
+    "5.4.7",
+    "5.4.9",
+    "6.1.3.1",
+    "6.1.3.72"
+   ],
+   "related": [
+    "uplink-grant-scheduling",
+    "xr-delay-status-reporting-and-pdu-set-discard"
+   ]
+  },
+  {
+   "id": "power-headroom-reporting",
+   "title": "Power Headroom Reporting",
+   "summary": "Power headroom reporting and PHR MAC CEs.",
+   "clauses": [
+    "5.4.6",
+    "6.1.3.8",
+    "6.1.3.9",
+    "6.1.3.48",
+    "6.1.3.49",
+    "6.1.3.50",
+    "6.1.3.51",
+    "6.1.3.78",
+    "6.1.3.79",
+    "6.1.3.81",
+    "6.1.3.82"
+   ],
+   "related": [
+    "uplink-grant-scheduling"
+   ]
+  },
+  {
+   "id": "drx",
+   "title": "Discontinuous Reception (DRX)",
+   "summary": "DRX operation including MBS broadcast and multicast DRX and DRX command MAC CEs.",
+   "clauses": [
+    "5.7",
+    "5.7a",
+    "5.7b",
+    "6.1.3.5",
+    "6.1.3.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "configured-grant-and-semi-persistent-scheduling",
+   "title": "Transmission and Reception without Dynamic Scheduling",
+   "summary": "DL SPS, UL configured grant and sidelink configured grant operation with related MAC CEs.",
+   "clauses": [
+    "5.8.1",
+    "5.8.1a",
+    "5.8.2",
+    "5.8.3",
+    "6.1.3.7",
+    "6.1.3.31",
+    "6.1.3.34"
+   ],
+   "related": [
+    "uplink-grant-scheduling"
+   ]
+  },
+  {
+   "id": "scell-and-scg-activation",
+   "title": "SCell and SCG Activation/Deactivation",
+   "summary": "Activation and deactivation of SCells and SCG.",
+   "clauses": [
+    "5.9",
+    "5.29",
+    "6.1.3.10",
+    "6.1.3.55"
+   ],
+   "related": [
+    "on-demand-ssb-and-scell-activation"
+   ]
+  },
+  {
+   "id": "pdcp-duplication-activation",
+   "title": "PDCP Duplication Activation/Deactivation",
+   "summary": "Activation and deactivation of PDCP duplication and RLC duplication.",
+   "clauses": [
+    "5.10",
+    "6.1.3.11",
+    "6.1.3.32"
+   ],
+   "related": []
+  },
+  {
+   "id": "mac-reconfiguration-and-reset",
+   "title": "MAC Reconfiguration, Reset and Error Handling",
+   "summary": "MAC reconfiguration, MAC reset and handling of erroneous protocol data.",
+   "clauses": [
+    "5.11",
+    "5.12",
+    "5.13"
+   ],
+   "related": []
+  },
+  {
+   "id": "measurement-gap-and-ul-gap-handling",
+   "title": "Measurement Gap, PRS Window and FR2 UL Gap Handling",
+   "summary": "Handling of measurement gaps, PRS processing window and FR2 UL gap.",
+   "clauses": [
+    "5.14",
+    "5.24",
+    "5.30"
+   ],
+   "related": []
+  },
+  {
+   "id": "bwp-and-sul-operation",
+   "title": "BWP and SUL Operation",
+   "summary": "Bandwidth part operation and supplementary uplink operation.",
+   "clauses": [
+    "5.15.1",
+    "5.15.2",
+    "5.16"
+   ],
+   "related": []
+  },
+  {
+   "id": "beam-failure-detection-and-recovery",
+   "title": "Beam Failure Detection and Recovery Procedure",
+   "summary": "BFD, BFI counter, candidate beam selection, BFR and SR for BFR with BFR MAC CEs.",
+   "clauses": [
+    "5.17",
+    "5.4.4",
+    "5.18.25",
+    "6.1.3.23",
+    "6.1.3.43",
+    "6.1.3.58"
+   ],
+   "related": [
+    "scheduling-request",
+    "random-access-procedure",
+    "radio-link-failure-and-beam-failure"
+   ]
+  },
+  {
+   "id": "mac-ce-handling-beam-and-csi",
+   "title": "MAC CE Handling: TCI, Spatial Relation, CSI and SRS",
+   "summary": "Handling of MAC CEs for TCI states, spatial relation, CSI and SRS activation and update, and pathloss reference.",
+   "clauses": [
+    "5.18.1",
+    "5.18.2",
+    "5.18.3",
+    "5.18.4",
+    "5.18.5",
+    "5.18.6",
+    "5.18.7",
+    "5.18.8",
+    "5.18.9",
+    "5.18.14",
+    "5.18.15",
+    "5.18.16",
+    "5.18.22",
+    "5.18.23",
+    "5.18.24",
+    "5.18.33",
+    "5.18.36",
+    "5.18.38",
+    "5.18.39",
+    "5.18.41",
+    "5.18.42",
+    "6.1.3.12",
+    "6.1.3.12a",
+    "6.1.3.13",
+    "6.1.3.14",
+    "6.1.3.15",
+    "6.1.3.16",
+    "6.1.3.17",
+    "6.1.3.18",
+    "6.1.3.19",
+    "6.1.3.24",
+    "6.1.3.25",
+    "6.1.3.26",
+    "6.1.3.27",
+    "6.1.3.28",
+    "6.1.3.29",
+    "6.1.3.44",
+    "6.1.3.45",
+    "6.1.3.46",
+    "6.1.3.47",
+    "6.1.3.57",
+    "6.1.3.59",
+    "6.1.3.60",
+    "6.1.3.70",
+    "6.1.3.71",
+    "6.1.3.76",
+    "6.1.3.77",
+    "6.1.3.80",
+    "6.1.3.85",
+    "6.1.3.87",
+    "6.1.3.88"
+   ],
+   "related": []
+  },
+  {
+   "id": "recommended-bit-rate-and-ul-rate-control",
+   "title": "Recommended Bit Rate and UL Rate Control",
+   "summary": "Recommended bit rate, UL rate control and PSI-based SDU discard MAC CEs.",
+   "clauses": [
+    "5.18.10",
+    "5.18.40",
+    "5.18.34",
+    "6.1.3.20",
+    "6.1.3.86",
+    "6.1.3.73"
+   ],
+   "related": []
+  },
+  {
+   "id": "iab-and-ncr-mac-ces",
+   "title": "IAB and NCR MAC CEs",
+   "summary": "MAC CEs for IAB timing, guard symbols, power and beam indication and for NCR beam indication.",
+   "clauses": [
+    "5.18.18",
+    "5.18.19",
+    "5.18.26",
+    "5.18.27",
+    "5.18.28",
+    "5.18.29",
+    "5.18.30",
+    "5.18.31",
+    "5.18.32",
+    "6.1.3.21",
+    "6.1.3.22",
+    "6.1.3.37",
+    "6.1.3.38",
+    "6.1.3.39",
+    "6.1.3.61",
+    "6.1.3.62",
+    "6.1.3.63",
+    "6.1.3.64",
+    "6.1.3.65",
+    "6.1.3.66",
+    "6.1.3.67",
+    "6.1.3.68"
+   ],
+   "related": []
+  },
+  {
+   "id": "positioning-mac",
+   "title": "Positioning-Related MAC Procedures and CEs",
+   "summary": "Positioning SRS, measurement gap and PPW activation, and SRS transmission in RRC_INACTIVE.",
+   "clauses": [
+    "5.18.17",
+    "5.18.20",
+    "5.18.21",
+    "5.18.37",
+    "5.25",
+    "5.26.1",
+    "5.26.2",
+    "6.1.3.36",
+    "6.1.3.40",
+    "6.1.3.41",
+    "6.1.3.42",
+    "6.1.3.83"
+   ],
+   "related": []
+  },
+  {
+   "id": "ltm-and-conditional-ltm",
+   "title": "LTM and Conditional LTM",
+   "summary": "LTM cell switch command, candidate cell handling and conditional LTM.",
+   "clauses": [
+    "5.18.35",
+    "5.36.1",
+    "5.36.2",
+    "5.36.3",
+    "6.1.3.75",
+    "6.1.3.75a"
+   ],
+   "related": [
+    "conditional-l1-l2-triggered-mobility"
+   ]
+  },
+  {
+   "id": "data-inactivity-monitoring",
+   "title": "Data Inactivity Monitoring",
+   "summary": "Data inactivity monitoring.",
+   "clauses": [
+    "5.19"
+   ],
+   "related": []
+  },
+  {
+   "id": "lbt-operation",
+   "title": "LBT Operation and Failure Recovery",
+   "summary": "LBT failure detection and recovery and LBT failure MAC CEs including sidelink LBT.",
+   "clauses": [
+    "5.21.1",
+    "5.21.2",
+    "5.31.1",
+    "5.31.2",
+    "6.1.3.30",
+    "6.1.3.69"
+   ],
+   "related": []
+  },
+  {
+   "id": "sidelink-data-transfer",
+   "title": "Sidelink Data Transfer",
+   "summary": "SL-SCH data and SL-PRS transmission and reception, SL-BCH, and sidelink MAC CEs, PDUs and subheaders.",
+   "clauses": [
+    "5.22.1.1",
+    "5.22.1.2",
+    "5.22.1.2a",
+    "5.22.1.2b",
+    "5.22.1.2c",
+    "5.22.1.3",
+    "5.22.1.4",
+    "5.22.1.5",
+    "5.22.1.6",
+    "5.22.1.7",
+    "5.22.1.9",
+    "5.22.1.10",
+    "5.22.1.11",
+    "5.22.1.12",
+    "5.22.2",
+    "5.23.1",
+    "5.23.2",
+    "6.1.6",
+    "6.2.4",
+    "6.1.3.33",
+    "6.1.3.35",
+    "6.1.3.53",
+    "6.1.3.54",
+    "6.1.3.74"
+   ],
+   "related": []
+  },
+  {
+   "id": "sidelink-drx",
+   "title": "Sidelink DRX",
+   "summary": "Sidelink discontinuous reception behaviour.",
+   "clauses": [
+    "5.28.1",
+    "5.28.2",
+    "5.28.3",
+    "6.1.3.52"
+   ],
+   "related": []
+  },
+  {
+   "id": "small-data-transmission",
+   "title": "Small Data Transmission",
+   "summary": "Small data transmission including TA validation for CG-SDT.",
+   "clauses": [
+    "5.27.1",
+    "5.27.2"
+   ],
+   "related": [
+    "random-access-procedure",
+    "uplink-time-alignment"
+   ]
+  },
+  {
+   "id": "l1-measurement-event-triggered-report",
+   "title": "L1 Measurement and Event Triggered Report",
+   "summary": "L1 measurement, report triggering and event triggered L1 measurement report MAC CE.",
+   "clauses": [
+    "5.35.1",
+    "5.35.2",
+    "5.35.3",
+    "5.35.4",
+    "6.1.3.84"
+   ],
+   "related": [
+    "conditional-l1-l2-triggered-mobility"
+   ]
+  },
+  {
+   "id": "rnti-values",
+   "title": "RNTI Values",
+   "summary": "RNTI values.",
+   "clauses": [
+    "7.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "network-energy-saving",
+   "title": "Network Energy Saving",
+   "summary": "NR MAC procedures for cell energy saving.",
+   "clauses": [
+    "5.34.1",
+    "5.34.2",
+    "5.34.3"
+   ],
+   "related": [
+    "cell-energy-saving",
+    "on-demand-ssb-and-scell-activation"
+   ]
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2"
+ ]
+}

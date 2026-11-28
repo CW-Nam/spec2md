@@ -1,0 +1,139 @@
+{
+ "spec": "TS 23.122",
+ "version": "19.7.0",
+ "topics": [
+  {
+   "id": "registration-management",
+   "title": "Registration Management",
+   "summary": "Regional service, registration areas, location registration and mobility management restart.",
+   "clauses": [
+    "3.2",
+    "3.3",
+    "4.5.1",
+    "4.5.2",
+    "4.5.3",
+    "4.5.4",
+    "4.5.5",
+    "4.8"
+   ],
+   "related": []
+  },
+  {
+   "id": "non-public-networks",
+   "title": "Non-Public Networks",
+   "summary": "CSG, CAG and SNPN selection and access restrictions.",
+   "clauses": [
+    "3.1A",
+    "3.8",
+    "3.9",
+    "3.9A",
+    "4.9.1",
+    "4.9.2",
+    "4.9.3.0",
+    "4.9.3.1",
+    "4.9.3.2",
+    "4.9.3.3",
+    "4.9.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "plmn-selection-and-roaming",
+   "title": "PLMN Selection and Roaming",
+   "summary": "PLMN selection, automatic and manual network selection, and steering of roaming.",
+   "clauses": [
+    "3.1",
+    "3.11",
+    "4.4.2",
+    "4.4.3.0",
+    "4.4.3.1",
+    "4.4.3.2",
+    "4.4.3.3",
+    "4.4.3.4",
+    "4.4.3.5",
+    "4.4.4",
+    "4.4.5",
+    "4.4.6",
+    "A",
+    "B"
+   ],
+   "related": [
+    "plmn-selection-and-roaming-clause-c"
+   ]
+  },
+  {
+   "id": "plmn-selection-and-roaming-clause-c",
+   "title": "PLMN Selection and Roaming — Control plane solution for steering of roaming in 5GS (C)",
+   "summary": "This topic covers pLMN Selection and Roaming material in the listed clauses between C.0 and C.8.",
+   "clauses": [
+    "C.0",
+    "C.1.1",
+    "C.1.2",
+    "C.2",
+    "C.3",
+    "C.4.1",
+    "C.4.2",
+    "C.4.3",
+    "C.5",
+    "C.6",
+    "C.7",
+    "C.8"
+   ],
+   "related": [
+    "plmn-selection-and-roaming"
+   ]
+  },
+  {
+   "id": "sidelink-network-selection",
+   "title": "Sidelink Network Selection",
+   "summary": "PLMN selection triggered by ProSe, V2X and A2X communications over PC5.",
+   "clauses": [
+    "3.1B",
+    "3.1C",
+    "3.1D"
+   ],
+   "related": []
+  },
+  {
+   "id": "minimization-of-service-interruption",
+   "title": "Minimization of Service Interruption",
+   "summary": "Network selection to minimize service interruption.",
+   "clauses": [
+    "3.10.1",
+    "3.10.2",
+    "3.10.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "idle-mode-service-and-access",
+   "title": "Idle Mode Service and Access",
+   "summary": "Idle mode processes, access control, limited service and paging availability.",
+   "clauses": [
+    "2",
+    "3.0",
+    "3.4.1",
+    "3.4.2",
+    "3.5",
+    "3.6",
+    "3.7",
+    "4.1",
+    "4.2",
+    "4.3.1",
+    "4.3.3",
+    "4.6",
+    "4.7",
+    "5",
+    "6.1"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "1.1",
+  "1.2",
+  "4.4.1"
+ ]
+}

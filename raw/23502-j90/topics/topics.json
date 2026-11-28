@@ -1,0 +1,742 @@
+{
+ "spec": "TS 23.502",
+ "version": "19.9.0",
+ "topics": [
+  {
+   "id": "registration-management",
+   "title": "Registration Management",
+   "summary": "5GS registration, deregistration and UE configuration update procedures.",
+   "clauses": [
+    "4.2.1",
+    "4.2.2.1",
+    "4.2.2.2.1",
+    "4.2.2.2.2",
+    "4.2.2.2.3",
+    "4.2.2.2.4",
+    "4.2.2.3",
+    "4.2.4"
+   ],
+   "related": [
+    "network-slicing",
+    "pdu-session-management",
+    "5gs-service-request-and-reachability"
+   ]
+  },
+  {
+   "id": "pdu-session-management",
+   "title": "PDU Session Management",
+   "summary": "PDU Session lifecycle, continuity and SMF–UPF procedures.",
+   "clauses": [
+    "4.3.1",
+    "4.3.2.1",
+    "4.3.2.2.1",
+    "4.3.2.2.2",
+    "4.3.2.2.3",
+    "4.3.2.2.4",
+    "4.3.2.3",
+    "4.3.2.4",
+    "4.3.3"
+   ],
+   "related": [
+    "pdu-session-management-clause-4-3-4",
+    "pdu-session-management-clause-4-4",
+    "pdu-session-management-clause-c",
+    "registration-management",
+    "network-slicing",
+    "5gs-service-request-and-reachability",
+    "non-3gpp-access",
+    "access-traffic-steering-switching-and-splitting"
+   ]
+  },
+  {
+   "id": "pdu-session-management-clause-4-3-4",
+   "title": "PDU Session Management — PDU Session Release (4.3.4)",
+   "summary": "This topic covers pDU Session Management material in the listed clauses between 4.3.4 and 4.3.8.",
+   "clauses": [
+    "4.3.4",
+    "4.3.5",
+    "4.3.6",
+    "4.3.7",
+    "4.3.8"
+   ],
+   "related": [
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "pdu-session-management-clause-4-4",
+   "title": "PDU Session Management — SMF and UPF interactions (4.4)",
+   "summary": "This topic covers pDU Session Management material in the listed clauses between 4.4.1 and 4.4.4.",
+   "clauses": [
+    "4.4.1",
+    "4.4.2",
+    "4.4.3",
+    "4.4.4"
+   ],
+   "related": [
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "pdu-session-management-clause-c",
+   "title": "PDU Session Management — Generating EPS PDN Connection parameters from 5G PDU Session parameters (C)",
+   "summary": "This topic covers generating EPS PDN Connection parameters from 5G PDU Session parameters in clause C.",
+   "clauses": [
+    "C"
+   ],
+   "related": [
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "network-slicing",
+   "title": "Network Slicing",
+   "summary": "Slice-specific authentication, slice admission control and PDU Session slice instance change.",
+   "clauses": [
+    "4.2.9",
+    "4.2.11",
+    "4.3.8"
+   ],
+   "related": [
+    "registration-management",
+    "pdu-session-management",
+    "5gs-service-request-and-reachability",
+    "network-exposure",
+    "policy-and-charging-control"
+   ]
+  },
+  {
+   "id": "ims-voice",
+   "title": "IMS Voice",
+   "summary": "IMS voice procedures, including fallback during voice session establishment.",
+   "clauses": [
+    "4.13.6"
+   ],
+   "related": [
+    "eps-interworking",
+    "emergency-services"
+   ]
+  },
+  {
+   "id": "eps-interworking",
+   "title": "EPS Interworking",
+   "summary": "5GS and EPC interworking procedures and GERAN or UTRAN access via SMF+PGW-C.",
+   "clauses": [
+    "4.11.0",
+    "4.11.0a",
+    "4.11.1.1",
+    "4.11.1.2",
+    "4.11.1.3",
+    "4.11.1.4",
+    "4.11.1.5",
+    "4.11.1.6"
+   ],
+   "related": [
+    "eps-interworking-clause-4-11-2",
+    "eps-interworking-clause-g",
+    "ims-voice",
+    "emergency-services"
+   ]
+  },
+  {
+   "id": "eps-interworking-clause-4-11-2",
+   "title": "EPS Interworking — Interworking procedures without N26 interface (4.11.2)",
+   "summary": "This topic covers ePS Interworking material in the listed clauses between 4.11.2 and 4.11.6.",
+   "clauses": [
+    "4.11.2",
+    "4.11.3",
+    "4.11.3a",
+    "4.11.4",
+    "4.11.5",
+    "4.11.6"
+   ],
+   "related": [
+    "eps-interworking"
+   ]
+  },
+  {
+   "id": "eps-interworking-clause-g",
+   "title": "EPS Interworking — Support of GERAN/UTRAN access by SMF+PGW-C (G)",
+   "summary": "This topic covers support of GERAN/UTRAN access by SMF+PGW-C in clause G.",
+   "clauses": [
+    "G"
+   ],
+   "related": [
+    "eps-interworking"
+   ]
+  },
+  {
+   "id": "cellular-iot",
+   "title": "Cellular Iot",
+   "summary": "CIoT data transport, NIDD and enhanced coverage restrictions.",
+   "clauses": [
+    "4.2.10",
+    "4.24.1",
+    "4.24.2",
+    "4.25.1",
+    "4.25.2",
+    "4.25.3",
+    "4.25.4",
+    "4.25.5",
+    "4.25.6",
+    "4.25.7",
+    "4.25.8",
+    "4.25.9",
+    "4.27.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "positioning",
+   "title": "Positioning",
+   "summary": "5GS location reporting and location service procedures.",
+   "clauses": [
+    "4.10",
+    "4.13.5"
+   ],
+   "related": [
+    "time-sensitive-communications"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover",
+   "title": "Mobility in RRC_CONNECTED",
+   "summary": "5GS handover procedures.",
+   "clauses": [
+    "4.9.1.1",
+    "4.9.1.2",
+    "4.9.1.3",
+    "4.9.1.4",
+    "4.9.2",
+    "4.9.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "network-data-analytics",
+   "title": "Network Data Analytics",
+   "summary": "Core network data analytics procedures.",
+   "clauses": [
+    "4.19"
+   ],
+   "related": []
+  },
+  {
+   "id": "network-energy-saving",
+   "title": "Network Energy Saving",
+   "summary": "5GS network energy consumption information collection and exposure.",
+   "clauses": [
+    "4.29.0",
+    "4.29.1",
+    "4.29.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "extended-reality-services",
+   "title": "eXtended Reality Services",
+   "summary": "Media-related information transmission procedures for end-to-end encrypted traffic.",
+   "clauses": [
+    "K.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "5gs-service-request-and-reachability",
+   "title": "5GS Service Request and Reachability",
+   "summary": "Service requests, UE reachability and access network release.",
+   "clauses": [
+    "4.2.3.1",
+    "4.2.3.2",
+    "4.2.3.3",
+    "4.2.5",
+    "4.2.6"
+   ],
+   "related": [
+    "registration-management",
+    "network-slicing",
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "5gs-ran-core-procedures",
+   "title": "5GS RAN–Core Procedures",
+   "summary": "NG-RAN and core interactions, N2 procedures and dual connectivity reports.",
+   "clauses": [
+    "4.2.7",
+    "4.8.1",
+    "4.8.2",
+    "4.8.3",
+    "4.14.1",
+    "4.21"
+   ],
+   "related": []
+  },
+  {
+   "id": "security",
+   "title": "Security",
+   "summary": "5GS security procedures, equipment identity checks and secondary authentication over EPC.",
+   "clauses": [
+    "4.6",
+    "4.7",
+    "4.20.1",
+    "4.20.2",
+    "H.2.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "non-3gpp-access",
+   "title": "Non-3GPP Access",
+   "summary": "Trusted, untrusted and WLAN access procedures involving the 5GC.",
+   "clauses": [
+    "4.12.1",
+    "4.12.2",
+    "4.12.3",
+    "4.12.4",
+    "4.12.5",
+    "4.12.6",
+    "4.12.7",
+    "4.12.8",
+    "4.12a.1",
+    "4.12a.2",
+    "4.12a.3",
+    "4.12a.4",
+    "4.12a.5",
+    "4.12a.6",
+    "4.12a.7",
+    "4.12a.8",
+    "4.12a.9",
+    "4.12b.1",
+    "4.12b.2",
+    "4.12b.3",
+    "4.12b.4"
+   ],
+   "related": [
+    "access-traffic-steering-switching-and-splitting",
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "access-traffic-steering-switching-and-splitting",
+   "title": "Access Traffic Steering, Switching and Splitting (ATSSS)",
+   "summary": "ATSSS procedures across 3GPP and non-3GPP access.",
+   "clauses": [
+    "4.22.1",
+    "4.22.2",
+    "4.22.3",
+    "4.22.4",
+    "4.22.5",
+    "4.22.5A",
+    "4.22.6",
+    "4.22.7",
+    "4.22.8",
+    "4.22.9",
+    "4.22.10"
+   ],
+   "related": [
+    "non-3gpp-access",
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "network-exposure",
+   "title": "Network Exposure",
+   "summary": "Network capability exposure, event reporting and packet flow description management.",
+   "clauses": [
+    "4.15.1",
+    "4.15.2",
+    "4.15.2a",
+    "4.15.3.1",
+    "4.15.3.2.1",
+    "4.15.3.2.2",
+    "4.15.3.2.3",
+    "4.15.3.2.3b",
+    "4.15.3.2.3c",
+    "4.15.3.2.4",
+    "4.15.3.2.5",
+    "4.15.3.2.6",
+    "4.15.3.2.7",
+    "4.15.3.2.8",
+    "4.15.3.2.9",
+    "4.15.3.2.10",
+    "4.15.3.2.11",
+    "4.15.3.2.13",
+    "4.15.4"
+   ],
+   "related": [
+    "network-exposure-clause-4-15-6",
+    "network-exposure-clause-4-18",
+    "network-exposure-clause-d",
+    "network-slicing",
+    "policy-and-charging-control"
+   ]
+  },
+  {
+   "id": "network-exposure-clause-4-15-6",
+   "title": "Network Exposure — External Parameter Provisioning (4.15.6)",
+   "summary": "This topic covers network Exposure material in the listed clauses between 4.15.6.1 and 4.15.13.",
+   "clauses": [
+    "4.15.6.1",
+    "4.15.6.2",
+    "4.15.6.3",
+    "4.15.6.3a",
+    "4.15.6.3b",
+    "4.15.6.3c",
+    "4.15.6.3d",
+    "4.15.6.3e",
+    "4.15.6.3f",
+    "4.15.6.3g",
+    "4.15.6.3h",
+    "4.15.6.3i",
+    "4.15.6.4",
+    "4.15.6.5",
+    "4.15.6.6",
+    "4.15.6.6a",
+    "4.15.6.7",
+    "4.15.6.7a",
+    "4.15.6.8",
+    "4.15.6.9",
+    "4.15.6.10",
+    "4.15.6.12",
+    "4.15.6.13",
+    "4.15.6.14",
+    "4.15.6.15",
+    "4.15.7",
+    "4.15.8",
+    "4.15.10",
+    "4.15.10A",
+    "4.15.10B",
+    "4.15.12",
+    "4.15.13"
+   ],
+   "related": [
+    "network-exposure"
+   ]
+  },
+  {
+   "id": "network-exposure-clause-4-18",
+   "title": "Network Exposure — Procedures for Management of PFDs (4.18)",
+   "summary": "This topic covers network Exposure material in the listed clauses between 4.18.1 and 4.18.3.",
+   "clauses": [
+    "4.18.1",
+    "4.18.2",
+    "4.18.3"
+   ],
+   "related": [
+    "network-exposure"
+   ]
+  },
+  {
+   "id": "network-exposure-clause-d",
+   "title": "Network Exposure — UE Presence in Area of Interest (D)",
+   "summary": "This topic covers network Exposure material in the listed clauses between D.1 and I.",
+   "clauses": [
+    "D.1",
+    "D.2",
+    "I"
+   ],
+   "related": [
+    "network-exposure"
+   ]
+  },
+  {
+   "id": "time-sensitive-communications",
+   "title": "Time Sensitive Communications and TSN Transport",
+   "summary": "Time synchronization exposure and TSN or DetNet procedures.",
+   "clauses": [
+    "4.15.9.1",
+    "4.15.9.2",
+    "4.15.9.3",
+    "4.15.9.4",
+    "4.15.9.5",
+    "4.28.1",
+    "4.28.2",
+    "4.28.3",
+    "F",
+    "F.1",
+    "F.2",
+    "F.3",
+    "F.4",
+    "F.5",
+    "F.6"
+   ],
+   "related": [
+    "positioning"
+   ]
+  },
+  {
+   "id": "policy-and-charging-control",
+   "title": "Policy and Charging Control",
+   "summary": "5GS policy framework procedures and flows.",
+   "clauses": [
+    "4.16.1",
+    "4.16.2",
+    "4.16.3",
+    "4.16.4",
+    "4.16.5",
+    "4.16.6",
+    "4.16.7",
+    "4.16.8",
+    "4.16.9",
+    "4.16.11",
+    "4.16.12",
+    "4.16.13",
+    "4.16.14",
+    "4.16.15",
+    "4.16.16"
+   ],
+   "related": [
+    "network-slicing",
+    "network-exposure"
+   ]
+  },
+  {
+   "id": "emergency-services",
+   "title": "Emergency Services",
+   "summary": "5GS emergency service procedures.",
+   "clauses": [
+    "4.13.4"
+   ],
+   "related": [
+    "ims-voice",
+    "eps-interworking"
+   ]
+  },
+  {
+   "id": "sms-over-nas",
+   "title": "SMS Over NAS",
+   "summary": "SMS over NAS and mobile-originated SMS without MSISDN.",
+   "clauses": [
+    "4.13.3",
+    "4.13.7"
+   ],
+   "related": []
+  },
+  {
+   "id": "5g-lan-services",
+   "title": "5G Lan Services",
+   "summary": "5G LAN-type service procedures.",
+   "clauses": [
+    "4.13.8"
+   ],
+   "related": []
+  },
+  {
+   "id": "personal-iot-networks",
+   "title": "Personal Iot Networks",
+   "summary": "5GS procedures supporting personal IoT networks.",
+   "clauses": [
+    "J.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "ue-capabilities",
+   "title": "UE Capabilities",
+   "summary": "UE capability match request procedure.",
+   "clauses": [
+    "4.2.8a"
+   ],
+   "related": []
+  },
+  {
+   "id": "5g-core-service-framework",
+   "title": "5G Core Service Framework",
+   "summary": "Network function service framework, context transfer and procedure conventions.",
+   "clauses": [
+    "4.17.1",
+    "4.17.2",
+    "4.17.3",
+    "4.17.4",
+    "4.17.4a",
+    "4.17.5",
+    "4.17.5a",
+    "4.17.6",
+    "4.17.7",
+    "4.17.8",
+    "4.17.9",
+    "4.17.10",
+    "4.17.10a",
+    "4.17.11",
+    "4.17.12",
+    "4.17.13",
+    "4.26.1",
+    "4.26.2",
+    "4.26.3",
+    "4.26.4",
+    "4.26.5",
+    "5.1.1",
+    "A.1",
+    "A.2.1",
+    "A.2.2",
+    "A.3",
+    "A.4",
+    "A.5",
+    "A.6",
+    "A.6.1",
+    "A.6.2",
+    "A.6.3",
+    "B"
+   ],
+   "related": []
+  },
+  {
+   "id": "5g-core-network-function-services",
+   "title": "5G Core Network Function Services",
+   "summary": "Network function services and their operations.",
+   "clauses": [
+    "5.2.1",
+    "5.2.2.1",
+    "5.2.2.2",
+    "5.2.2.3",
+    "5.2.2.4",
+    "5.2.2.5",
+    "5.2.3.1",
+    "5.2.3.2",
+    "5.2.3.3",
+    "5.2.3.4",
+    "5.2.3.5",
+    "5.2.3.6",
+    "5.2.3.7",
+    "5.2.3.8",
+    "5.2.3.9",
+    "5.2.4",
+    "5.2.5"
+   ],
+   "related": [
+    "5g-core-network-function-services-clause-5-2-6",
+    "5g-core-network-function-services-clause-5-2-8"
+   ]
+  },
+  {
+   "id": "5g-core-network-function-services-clause-5-2-6",
+   "title": "5G Core Network Function Services — NEF Services (5.2.6)",
+   "summary": "This topic covers 5G Core Network Function Services material in the listed clauses between 5.2.6.1 and 5.2.7.",
+   "clauses": [
+    "5.2.6.1",
+    "5.2.6.2",
+    "5.2.6.3",
+    "5.2.6.4",
+    "5.2.6.5",
+    "5.2.6.6",
+    "5.2.6.7",
+    "5.2.6.8",
+    "5.2.6.9",
+    "5.2.6.10",
+    "5.2.6.11",
+    "5.2.6.12",
+    "5.2.6.13",
+    "5.2.6.14",
+    "5.2.6.15",
+    "5.2.6.16",
+    "5.2.6.17",
+    "5.2.6.18",
+    "5.2.6.19",
+    "5.2.6.21",
+    "5.2.6.22",
+    "5.2.6.23",
+    "5.2.6.25",
+    "5.2.6.26",
+    "5.2.6.27",
+    "5.2.6.28",
+    "5.2.6.29",
+    "5.2.6.30",
+    "5.2.6.32",
+    "5.2.6.33",
+    "5.2.6.34",
+    "5.2.6.35",
+    "5.2.6.36",
+    "5.2.6.37",
+    "5.2.6.39",
+    "5.2.6.40",
+    "5.2.6.41",
+    "5.2.7"
+   ],
+   "related": [
+    "5g-core-network-function-services"
+   ]
+  },
+  {
+   "id": "5g-core-network-function-services-clause-5-2-8",
+   "title": "5G Core Network Function Services — SMF Services (5.2.8)",
+   "summary": "This topic covers 5G Core Network Function Services material in the listed clauses between 5.2.8.1 and 5.2.29.",
+   "clauses": [
+    "5.2.8.1",
+    "5.2.8.2",
+    "5.2.8.3",
+    "5.2.8.4",
+    "5.2.8.5",
+    "5.2.9",
+    "5.2.10",
+    "5.2.11",
+    "5.2.12",
+    "5.2.13",
+    "5.2.14",
+    "5.2.15",
+    "5.2.16",
+    "5.2.17",
+    "5.2.18",
+    "5.2.19",
+    "5.2.20",
+    "5.2.21",
+    "5.2.22",
+    "5.2.23",
+    "5.2.24",
+    "5.2.25",
+    "5.2.26",
+    "5.2.27",
+    "5.2.28",
+    "5.2.29"
+   ],
+   "related": [
+    "5g-core-network-function-services"
+   ]
+  },
+  {
+   "id": "5g-core-supporting-procedures",
+   "title": "5G Core Supporting Procedures",
+   "summary": "User-profile management, application triggering and SMF service-area procedures.",
+   "clauses": [
+    "4.1",
+    "4.5.1",
+    "4.5.2",
+    "4.5.3",
+    "4.13.1",
+    "4.13.2",
+    "4.23.1",
+    "4.23.2",
+    "4.23.3",
+    "4.23.3a",
+    "4.23.4",
+    "4.23.5",
+    "4.23.6",
+    "4.23.7",
+    "4.23.8",
+    "4.23.9",
+    "4.23.10",
+    "4.23.11",
+    "4.23.12",
+    "4.23.13",
+    "4.23.14",
+    "4.23.15",
+    "4.23.16",
+    "4.23.16a",
+    "4.23.17",
+    "E.0",
+    "E.1",
+    "E.2",
+    "E.3"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "H.1"
+ ]
+}

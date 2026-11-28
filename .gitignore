@@ -1,7 +1,15 @@
 # 원본 규격(대용량 docx)과 생성 출력
 /3gpp-specs/
-/raw/
 /linked/
+# raw/는 생성물이지만 사람이 고르는 주제·시나리오 매니페스트만 추적한다.
+# (재변환은 clauses/·media/·manifest.json만 지우므로 topics/는 제자리에 남는다)
+/raw/*
+!/raw/scenarios.json
+!/raw/*/
+/raw/*/*
+!/raw/*/topics/
+/raw/*/topics/*
+!/raw/*/topics/topics.json
 _workspace/*
 !_workspace/01_analyst_*.md
 

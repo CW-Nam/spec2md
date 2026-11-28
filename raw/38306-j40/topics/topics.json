@@ -1,0 +1,327 @@
+{
+ "spec": "TS 38.306",
+ "version": "19.4.0",
+ "topics": [
+  {
+   "id": "data-rate-and-buffer-size",
+   "title": "Supported Max Data Rate and Layer 2 Buffer Size",
+   "summary": "Computation of supported maximum data rate and total layer 2 buffer size for DL/UL and sidelink.",
+   "clauses": [
+    "4.1.1",
+    "4.1.2",
+    "4.1.4",
+    "4.1.5",
+    "4.1.6"
+   ],
+   "related": [
+    "capability-parameters-introduction"
+   ]
+  },
+  {
+   "id": "capability-parameters-introduction",
+   "title": "UE Capability Parameters Introduction and General Parameters",
+   "summary": "Introduction to UE capability parameters and general parameters, plus inter-RAT, IMS, RRC buffer size and related small parameter sets.",
+   "clauses": [
+    "4.2.1",
+    "4.2.2",
+    "4.2.10",
+    "4.2.13",
+    "4.2.14"
+   ],
+   "related": [
+    "l2-capability-parameters"
+   ]
+  },
+  {
+   "id": "l2-capability-parameters",
+   "title": "SDAP, PDCP, RLC and MAC Capability Parameters",
+   "summary": "UE capability parameters for the SDAP, PDCP, RLC and MAC layers.",
+   "clauses": [
+    "4.2.3",
+    "4.2.4",
+    "4.2.5",
+    "4.2.6"
+   ],
+   "related": [
+    "capability-parameters-introduction"
+   ]
+  },
+  {
+   "id": "band-combination-capabilities",
+   "title": "Band Combination and Carrier Aggregation Parameters",
+   "summary": "Physical layer capability parameters for band combinations, CA-ParametersEUTRA, CA-ParametersNR, and carrier aggregation variants.",
+   "clauses": [
+    "4.2.7.1",
+    "4.2.7.3",
+    "4.2.7.4",
+    "4.2.7.13"
+   ],
+   "related": [
+    "band-nr-capabilities",
+    "feature-set-capabilities"
+   ]
+  },
+  {
+   "id": "band-nr-capabilities",
+   "title": "BandNR Parameters",
+   "summary": "Physical layer capability parameters signalled per NR band, including shared spectrum and FR2-2 access parameters.",
+   "clauses": [
+    "4.2.7.2",
+    "4.2.7.2a",
+    "4.2.7.2b",
+    "4.2.7.14"
+   ],
+   "related": [
+    "band-combination-capabilities"
+   ]
+  },
+  {
+   "id": "feature-set-capabilities",
+   "title": "Feature Set Parameters",
+   "summary": "Capability parameters of FeatureSetDownlink, FeatureSetDownlinkPerCC, FeatureSetUplink and FeatureSetUplinkPerCC.",
+   "clauses": [
+    "4.2.7.5",
+    "4.2.7.6",
+    "4.2.7.7",
+    "4.2.7.8"
+   ],
+   "related": [
+    "band-combination-capabilities"
+   ]
+  },
+  {
+   "id": "mrdc-nrdc-and-phy-parameters",
+   "title": "MRDC, NRDC and Other PHY Parameters",
+   "summary": "Capability parameters for MRDC, NRDC, Phy-Parameters and other PHY parameters.",
+   "clauses": [
+    "4.2.7.9",
+    "4.2.7.10",
+    "4.2.7.11",
+    "4.2.7.12"
+   ],
+   "related": [
+    "feature-set-capabilities"
+   ]
+  },
+  {
+   "id": "measurement-and-mobility-capabilities",
+   "title": "Measurement and Mobility Parameters",
+   "summary": "MeasAndMobParameters and MeasAndMobParametersMRDC capability parameters.",
+   "clauses": [
+    "4.2.9",
+    "4.2.9a"
+   ],
+   "related": [
+    "measurement-feature-support"
+   ]
+  },
+  {
+   "id": "iab-capabilities",
+   "title": "IAB Parameters",
+   "summary": "UE capability parameters for integrated access and backhaul.",
+   "clauses": [
+    "4.2.15"
+   ],
+   "related": []
+  },
+  {
+   "id": "sidelink-capabilities",
+   "title": "Sidelink Capability Parameters",
+   "summary": "UE capability parameters for NR sidelink and E-UTRA sidelink.",
+   "clauses": [
+    "4.2.16.1.1",
+    "4.2.16.1.2",
+    "4.2.16.1.3",
+    "4.2.16.1.4",
+    "4.2.16.1.5",
+    "4.2.16.1.6",
+    "4.2.16.1.6a",
+    "4.2.16.1.7",
+    "4.2.16.2"
+   ],
+   "related": [
+    "sidelink-features",
+    "sidelink-capability-differentiation"
+   ]
+  },
+  {
+   "id": "son-mdt-and-performance-capabilities",
+   "title": "SON, Performance Measurement and Application Layer Measurement Parameters",
+   "summary": "Capability parameters for SON, UE-based performance measurement, high speed and application layer measurement.",
+   "clauses": [
+    "4.2.17",
+    "4.2.18",
+    "4.2.19",
+    "4.2.20"
+   ],
+   "related": [
+    "mdt-and-son-features"
+   ]
+  },
+  {
+   "id": "device-type-capabilities",
+   "title": "RedCap, eRedCap, NCR, Aerial UE and AI/ML Parameters",
+   "summary": "Capability parameters for reduced capability UEs, NCR, aerial UEs and AI/ML.",
+   "clauses": [
+    "4.2.21",
+    "4.2.22",
+    "4.2.23",
+    "4.2.24",
+    "4.2.25"
+   ],
+   "related": [
+    "ncr-features"
+   ]
+  },
+  {
+   "id": "pws-and-receiver-features",
+   "title": "PWS and UE Receiver Features",
+   "summary": "Optional PWS and UE receiver features without capability parameters.",
+   "clauses": [
+    "5.1",
+    "5.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "rrc-and-other-features",
+   "title": "RRC Connection and Other Features",
+   "summary": "Optional RRC connection features and other features without capability parameters.",
+   "clauses": [
+    "5.3",
+    "5.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "sidelink-features",
+   "title": "Sidelink and Sidelink Relay Features",
+   "summary": "Optional sidelink and sidelink relay features without capability parameters.",
+   "clauses": [
+    "5.5",
+    "5.9"
+   ],
+   "related": [
+    "sidelink-capabilities"
+   ]
+  },
+  {
+   "id": "measurement-feature-support",
+   "title": "RRM Measurement and Voice Fallback Measurement Features",
+   "summary": "Optional RRM measurement and idle/inactive measurement for voice fallback features.",
+   "clauses": [
+    "5.6",
+    "5.11"
+   ],
+   "related": [
+    "measurement-and-mobility-capabilities"
+   ]
+  },
+  {
+   "id": "mdt-and-son-features",
+   "title": "MDT and SON Features",
+   "summary": "Optional MDT and SON features without capability parameters.",
+   "clauses": [
+    "5.7"
+   ],
+   "related": [
+    "son-mdt-and-performance-capabilities"
+   ]
+  },
+  {
+   "id": "drx-and-mbs-features",
+   "title": "Extended DRX and MBS Features",
+   "summary": "Optional extended DRX and MBS features without capability parameters.",
+   "clauses": [
+    "5.8",
+    "5.10"
+   ],
+   "related": []
+  },
+  {
+   "id": "ncr-features",
+   "title": "NCR Features",
+   "summary": "Optional NCR features without capability parameters.",
+   "clauses": [
+    "5.12"
+   ],
+   "related": [
+    "device-type-capabilities"
+   ]
+  },
+  {
+   "id": "conditionally-mandatory-features",
+   "title": "Conditionally Mandatory Features",
+   "summary": "Conditionally mandatory features without UE radio access capability parameters.",
+   "clauses": [
+    "6"
+   ],
+   "related": []
+  },
+  {
+   "id": "ue-capability-constraints",
+   "title": "UE Capability Constraints",
+   "summary": "Constraints on UE capabilities.",
+   "clauses": [
+    "8"
+   ],
+   "related": []
+  },
+  {
+   "id": "sidelink-capability-differentiation",
+   "title": "Capability Differentiation for Sidelink",
+   "summary": "TDD/FDD differentiation for sidelink and sidelink capabilities applicable to Uu and PC5.",
+   "clauses": [
+    "A.3",
+    "A.4"
+   ],
+   "related": [
+    "sidelink-capabilities"
+   ]
+  },
+  {
+   "id": "capability-differentiation",
+   "title": "Differentiation of Capabilities",
+   "summary": "TDD/FDD, FR1/FR2 and cross-carrier differentiation of capabilities and the related indication.",
+   "clauses": [
+    "A.1",
+    "A.2",
+    "A.5",
+    "B"
+   ],
+   "related": []
+  },
+  {
+   "id": "reduced-capability-devices",
+   "title": "RedCap, eRedCap and 2Rx XR Devices",
+   "summary": "UE radio access capability parameters for RedCap and eRedCap.",
+   "clauses": [
+    "4.2.21",
+    "4.2.22"
+   ],
+   "related": [
+    "device-type-capabilities",
+    "capability-differentiation"
+   ]
+  },
+  {
+   "id": "ai-ml-for-nr-air-interface",
+   "title": "AI/ML for NR Air Interface",
+   "summary": "UE radio access capability parameters for AI/ML on the NR air interface.",
+   "clauses": [
+    "4.2.25"
+   ],
+   "related": [
+    "device-type-capabilities"
+   ]
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "3.3"
+ ]
+}

@@ -1,0 +1,4719 @@
+{
+ "spec": "TS 38.133",
+ "version": "19.6.0",
+ "topics": [
+  {
+   "id": "non-terrestrial-networks",
+   "title": "Non-Terrestrial Networks",
+   "summary": "NR satellite access mobility, timing, signaling, measurements and RRM tests.",
+   "clauses": [
+    "3.5.2A",
+    "3.6.12",
+    "3.6.20",
+    "4.2.2.12",
+    "4.2C.2",
+    "4.2E.2.1",
+    "4.2E.2.5",
+    "4.2E.2.8",
+    "4.2E.2.9",
+    "4.2E.2.10",
+    "4.2E.2.11",
+    "4.3C.2",
+    "4.3C.3",
+    "4.3C.4",
+    "4.3C.5",
+    "4.3D.2",
+    "4.3D.3",
+    "4.3D.4",
+    "4.3D.5",
+    "5.1C.2",
+    "5.1E.2",
+    "5.3C.2",
+    "5.3C.3",
+    "5.3C.4",
+    "5.3C.5",
+    "5.3C.6",
+    "5.3D.2",
+    "5.3D.3",
+    "5.3D.4",
+    "5.3D.5",
+    "5.3D.6",
+    "5.5E.2",
+    "5.5E.3",
+    "5.5E.4",
+    "5.5E.5",
+    "5.7E.2",
+    "5.7E.3"
+   ],
+   "related": [
+    "non-terrestrial-networks-clause-6",
+    "non-terrestrial-networks-clause-9",
+    "non-terrestrial-networks-clause-10",
+    "non-terrestrial-networks-clause-a-3",
+    "non-terrestrial-networks-clause-a-14-1",
+    "non-terrestrial-networks-clause-a-14-2-1",
+    "non-terrestrial-networks-clause-a-14-2-2",
+    "non-terrestrial-networks-clause-a-14-3",
+    "non-terrestrial-networks-clause-a-14-4",
+    "non-terrestrial-networks-clause-a-14-5",
+    "non-terrestrial-networks-clause-a-14-6",
+    "non-terrestrial-networks-clause-a-20-1",
+    "non-terrestrial-networks-clause-a-20-2",
+    "non-terrestrial-networks-clause-a-20-4",
+    "non-terrestrial-networks-clause-a-20-6",
+    "non-terrestrial-networks-clause-b",
+    "reduced-capability-devices",
+    "ue-power-saving",
+    "small-data-transmission"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-6",
+   "title": "Non-Terrestrial Networks — RRC_CONNECTED state mobility (6)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between 6.1C.1 and 8.14E.3.",
+   "clauses": [
+    "6.1C.1",
+    "6.1C.2",
+    "6.1C.3",
+    "6.1F.1",
+    "6.1F.2",
+    "6.1F.3",
+    "6.2C.1",
+    "6.2C.2",
+    "6.2C.3",
+    "6.2E.1",
+    "6.2E.2",
+    "6.2E.3",
+    "7.1C.2",
+    "7.1E.2",
+    "7.2C.2",
+    "7.2E.2",
+    "7.3C.2",
+    "7.3E.2",
+    "8.1C.2",
+    "8.1C.3",
+    "8.1C.4",
+    "8.1C.5",
+    "8.1C.6",
+    "8.1C.7",
+    "8.1E.2",
+    "8.1E.3",
+    "8.1E.4",
+    "8.1E.5",
+    "8.1E.6",
+    "8.1E.7",
+    "8.5C.2",
+    "8.5C.3",
+    "8.5C.4",
+    "8.5C.5",
+    "8.5C.6",
+    "8.5C.7",
+    "8.5C.8",
+    "8.5C.9",
+    "8.5E.2",
+    "8.5E.3",
+    "8.5E.4",
+    "8.5E.5",
+    "8.5E.6",
+    "8.5E.7",
+    "8.5E.8",
+    "8.5E.9",
+    "8.6C.2",
+    "8.6C.3",
+    "8.6E.2",
+    "8.6E.3",
+    "8.10C.2",
+    "8.10C.4",
+    "8.10C.5",
+    "8.10C.6",
+    "8.10F.2",
+    "8.10F.4",
+    "8.10F.5",
+    "8.10F.6",
+    "8.12C",
+    "8.13C.2",
+    "8.13E.2",
+    "8.14C.2",
+    "8.14C.3",
+    "8.14E.2",
+    "8.14E.3"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-9",
+   "title": "Non-Terrestrial Networks — Measurement Procedure (9)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between 9.1.3C and 9.9D.4.",
+   "clauses": [
+    "9.1.3C",
+    "9.1C.2",
+    "9.1C.8",
+    "9.1C.9",
+    "9.1E.2",
+    "9.1E.8",
+    "9.1E.9",
+    "9.2C.2",
+    "9.2C.3",
+    "9.2C.4",
+    "9.2C.5",
+    "9.2C.6",
+    "9.2C.7",
+    "9.2C.8",
+    "9.2E.2",
+    "9.2E.3",
+    "9.2E.4",
+    "9.2E.5",
+    "9.2E.6",
+    "9.3C.2",
+    "9.3C.3",
+    "9.3C.4",
+    "9.3C.5",
+    "9.3C.6",
+    "9.3C.7",
+    "9.3C.8",
+    "9.3C.9",
+    "9.3C.10",
+    "9.3E.2",
+    "9.3E.3",
+    "9.3E.4",
+    "9.3E.5",
+    "9.3E.6",
+    "9.3E.7",
+    "9.5C.2",
+    "9.5C.3",
+    "9.5C.4",
+    "9.5C.5",
+    "9.5C.6",
+    "9.5C.7",
+    "9.5C.8",
+    "9.5C.9",
+    "9.5E.2",
+    "9.5E.3",
+    "9.5E.4",
+    "9.5E.5",
+    "9.5E.6",
+    "9.9C.4",
+    "9.9D.4"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-10",
+   "title": "Non-Terrestrial Networks — Measurement Performance requirements (10)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between 10.1.2D and 10.1.25D.",
+   "clauses": [
+    "10.1.2D",
+    "10.1.4D",
+    "10.1.7D",
+    "10.1.9D",
+    "10.1.12D",
+    "10.1.14D",
+    "10.1.19F",
+    "10.1.25D"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-a-3",
+   "title": "Non-Terrestrial Networks — RRM test configurations (A.3)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between A.3.36 and A.3.39.",
+   "clauses": [
+    "A.3.36",
+    "A.3.39"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-a-14-1",
+   "title": "Non-Terrestrial Networks — RRC_IDLE state mobility (A.14.1)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between A.14.1.1 and A.14.1.13.",
+   "clauses": [
+    "A.14.1.1",
+    "A.14.1.2",
+    "A.14.1.3",
+    "A.14.1.4",
+    "A.14.1.5",
+    "A.14.1.6",
+    "A.14.1.7",
+    "A.14.1.8",
+    "A.14.1.9",
+    "A.14.1.10",
+    "A.14.1.11",
+    "A.14.1.12",
+    "A.14.1.13"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-a-14-2-1",
+   "title": "Non-Terrestrial Networks — Handover (A.14.2.1)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between A.14.2.1.1 and A.14.2.11.3.",
+   "clauses": [
+    "A.14.2.1.1",
+    "A.14.2.1.2",
+    "A.14.2.1.3",
+    "A.14.2.1.4",
+    "A.14.2.1.5",
+    "A.14.2.1.6",
+    "A.14.2.1.7",
+    "A.14.2.1.8",
+    "A.14.2.1.9",
+    "A.14.2.1.10",
+    "A.14.2.11.1",
+    "A.14.2.11.2",
+    "A.14.2.11.3"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-a-14-2-2",
+   "title": "Non-Terrestrial Networks — RRC Connection Mobility Control (A.14.2.2)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between A.14.2.2.1 and A.14.2.4.",
+   "clauses": [
+    "A.14.2.2.1",
+    "A.14.2.2.2",
+    "A.14.2.2.3",
+    "A.14.2.2.4",
+    "A.14.2.2.5",
+    "A.14.2.2.6",
+    "A.14.2.2.7",
+    "A.14.2.2.8",
+    "A.14.2.3",
+    "A.14.2.4"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-a-14-3",
+   "title": "Non-Terrestrial Networks — Timing for Satellite Access (A.14.3)",
+   "summary": "This topic covers timing for Satellite Access in clause A.14.3.",
+   "clauses": [
+    "A.14.3"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-a-14-4",
+   "title": "Non-Terrestrial Networks — Signalling characteristics (A.14.4)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between A.14.4.1.1 and A.14.4.5.",
+   "clauses": [
+    "A.14.4.1.1",
+    "A.14.4.1.2",
+    "A.14.4.1.3",
+    "A.14.4.1.4",
+    "A.14.4.1.5",
+    "A.14.4.1.6",
+    "A.14.4.1.7",
+    "A.14.4.1.8",
+    "A.14.4.1.9",
+    "A.14.4.1.10",
+    "A.14.4.1.11",
+    "A.14.4.1.12",
+    "A.14.4.2",
+    "A.14.4.3",
+    "A.14.4.4",
+    "A.14.4.5"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-a-14-5",
+   "title": "Non-Terrestrial Networks — Measurement procedure (A.14.5)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between A.14.5.1.1 and A.14.5.3.",
+   "clauses": [
+    "A.14.5.1.1",
+    "A.14.5.1.2",
+    "A.14.5.1.3",
+    "A.14.5.1.4",
+    "A.14.5.1.5",
+    "A.14.5.1.6",
+    "A.14.5.1.7",
+    "A.14.5.1.8",
+    "A.14.5.1.9",
+    "A.14.5.2.1",
+    "A.14.5.2.2",
+    "A.14.5.2.3",
+    "A.14.5.2.4",
+    "A.14.5.2.6",
+    "A.14.5.2.7",
+    "A.14.5.2.8",
+    "A.14.5.2.9",
+    "A.14.5.3"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-a-14-6",
+   "title": "Non-Terrestrial Networks — Measurement Performance requirements (A.14.6)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between A.14.6.1 and A.14.6.4.",
+   "clauses": [
+    "A.14.6.1",
+    "A.14.6.2",
+    "A.14.6.3",
+    "A.14.6.4"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks-clause-b",
+   "title": "Non-Terrestrial Networks — Conditions for RRM requirements applicability for operating bands (B)",
+   "summary": "This topic covers non-Terrestrial Networks material in the listed clauses between B.1.6 and B.5.",
+   "clauses": [
+    "B.1.6",
+    "B.1.7",
+    "B.2.17",
+    "B.2.18",
+    "B.2.19",
+    "B.2.20",
+    "B.5"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices",
+   "title": "RedCap, eRedCap and 2Rx XR Devices",
+   "summary": "RRM mobility, signaling, measurements and tests specific to RedCap UEs.",
+   "clauses": [
+    "5.1B.2",
+    "5.1E.2",
+    "5.2B.2",
+    "5.2B.3",
+    "5.2B.4",
+    "5.2B.5",
+    "5.3D.2",
+    "5.3D.3",
+    "5.3D.4",
+    "5.3D.5",
+    "5.3D.6",
+    "5.5E.2",
+    "5.5E.3",
+    "5.5E.4",
+    "5.5E.5",
+    "5.6A.2",
+    "5.6A.3",
+    "5.6A.4",
+    "5.6A.5",
+    "5.6A.6",
+    "5.6A.7",
+    "5.7B.2",
+    "5.7B.3",
+    "5.7B.4",
+    "5.7E.2",
+    "5.7E.3",
+    "6.1D.1",
+    "6.1D.2",
+    "6.1F.1",
+    "6.1F.2",
+    "6.1F.3",
+    "6.2.1B",
+    "6.2.2B",
+    "6.2.3A",
+    "6.2E.1",
+    "6.2E.2",
+    "6.2E.3",
+    "7.1A.2",
+    "7.1E.2",
+    "7.2A.2",
+    "7.2E.2",
+    "7.3A.2",
+    "7.3E.2",
+    "7.7A.1"
+   ],
+   "related": [
+    "reduced-capability-devices-clause-3",
+    "reduced-capability-devices-clause-4-2b",
+    "reduced-capability-devices-clause-4-2e",
+    "reduced-capability-devices-clause-8",
+    "reduced-capability-devices-clause-9-1a",
+    "reduced-capability-devices-clause-9-9a",
+    "reduced-capability-devices-clause-10",
+    "reduced-capability-devices-clause-a-3",
+    "reduced-capability-devices-clause-a-16-1",
+    "reduced-capability-devices-clause-a-16-2",
+    "reduced-capability-devices-clause-a-16-3-1",
+    "reduced-capability-devices-clause-a-16-3-2-1",
+    "reduced-capability-devices-clause-a-16-3-2-3",
+    "reduced-capability-devices-clause-a-16-4",
+    "reduced-capability-devices-clause-a-16-5-1",
+    "reduced-capability-devices-clause-a-16-5-2",
+    "reduced-capability-devices-clause-a-16-6-1",
+    "reduced-capability-devices-clause-a-16-6-2",
+    "reduced-capability-devices-clause-a-16-6-3",
+    "reduced-capability-devices-clause-a-16-6-6",
+    "reduced-capability-devices-clause-a-16-7-1",
+    "reduced-capability-devices-clause-a-16-7-3",
+    "reduced-capability-devices-clause-a-16-7-9",
+    "reduced-capability-devices-clause-a-16-8",
+    "reduced-capability-devices-clause-a-16-10",
+    "reduced-capability-devices-clause-a-17-1",
+    "reduced-capability-devices-clause-a-17-5-1",
+    "reduced-capability-devices-clause-a-17-5-6",
+    "reduced-capability-devices-clause-a-17-6-1",
+    "reduced-capability-devices-clause-a-17-6-8",
+    "reduced-capability-devices-clause-a-17-7",
+    "reduced-capability-devices-clause-a-17-8",
+    "reduced-capability-devices-clause-a-17-11",
+    "reduced-capability-devices-clause-a-18",
+    "reduced-capability-devices-clause-a-20-1",
+    "reduced-capability-devices-clause-a-20-2",
+    "reduced-capability-devices-clause-a-20-4",
+    "reduced-capability-devices-clause-a-20-6",
+    "reduced-capability-devices-clause-b",
+    "non-terrestrial-networks",
+    "ue-power-saving",
+    "small-data-transmission"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-3",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Definitions, symbols and abbreviations (3)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between 3.6.11 and 3.6.20.",
+   "clauses": [
+    "3.6.11",
+    "3.6.20"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-4-2b",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Cell Re-selection for RedCap (4.2B)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between 4.2B.2.1 and 4.2B.2.11.",
+   "clauses": [
+    "4.2B.2.1",
+    "4.2B.2.2",
+    "4.2B.2.3",
+    "4.2B.2.4",
+    "4.2B.2.5",
+    "4.2B.2.6",
+    "4.2B.2.7",
+    "4.2B.2.8",
+    "4.2B.2.9",
+    "4.2B.2.10",
+    "4.2B.2.11"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-4-2e",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Cell Re-selection for NR RedCap UE with Satellite Access (4.2E)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between 4.2E.2.1 and 4.6.4.",
+   "clauses": [
+    "4.2E.2.1",
+    "4.2E.2.2",
+    "4.2E.2.3",
+    "4.2E.2.4",
+    "4.2E.2.5",
+    "4.2E.2.6",
+    "4.2E.2.7",
+    "4.2E.2.8",
+    "4.2E.2.9",
+    "4.2E.2.10",
+    "4.2E.2.11",
+    "4.3D.2",
+    "4.3D.3",
+    "4.3D.4",
+    "4.3D.5",
+    "4.6.2",
+    "4.6.3",
+    "4.6.4"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-8",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Signalling characteristics (8)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between 8.1B.2 and 8.14E.3.",
+   "clauses": [
+    "8.1B.2",
+    "8.1B.3",
+    "8.1B.4",
+    "8.1B.5",
+    "8.1B.6",
+    "8.1B.7",
+    "8.1E.2",
+    "8.1E.3",
+    "8.1E.4",
+    "8.1E.5",
+    "8.1E.6",
+    "8.1E.7",
+    "8.5B.2",
+    "8.5B.3",
+    "8.5B.4",
+    "8.5B.5",
+    "8.5B.6",
+    "8.5B.7",
+    "8.5B.8",
+    "8.5B.9",
+    "8.5E.2",
+    "8.5E.3",
+    "8.5E.4",
+    "8.5E.5",
+    "8.5E.6",
+    "8.5E.7",
+    "8.5E.8",
+    "8.5E.9",
+    "8.6A.2",
+    "8.6A.3",
+    "8.6E.2",
+    "8.6E.3",
+    "8.10B.2",
+    "8.10B.3",
+    "8.10B.4",
+    "8.10B.5",
+    "8.10B.6",
+    "8.10F.2",
+    "8.10F.4",
+    "8.10F.5",
+    "8.10F.6",
+    "8.12A.2",
+    "8.12A.3",
+    "8.12A.4",
+    "8.12A.5",
+    "8.13A.2",
+    "8.13E.2",
+    "8.14E.2",
+    "8.14E.3"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-9-1a",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — General measurement requirement for RedCap (9.1A)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between 9.1A.2 and 9.5E.6.",
+   "clauses": [
+    "9.1A.2",
+    "9.1A.3",
+    "9.1A.4",
+    "9.1A.5",
+    "9.1A.6",
+    "9.1E.2",
+    "9.1E.8",
+    "9.1E.9",
+    "9.2B.2",
+    "9.2B.3",
+    "9.2B.4",
+    "9.2B.5",
+    "9.2B.6",
+    "9.2E.2",
+    "9.2E.3",
+    "9.2E.4",
+    "9.2E.5",
+    "9.2E.6",
+    "9.3B.2",
+    "9.3B.3",
+    "9.3B.4",
+    "9.3B.5",
+    "9.3B.6",
+    "9.3B.7",
+    "9.3E.2",
+    "9.3E.3",
+    "9.3E.4",
+    "9.3E.5",
+    "9.3E.6",
+    "9.3E.7",
+    "9.4A.2",
+    "9.4A.3",
+    "9.4A.4",
+    "9.5B.2",
+    "9.5B.3",
+    "9.5B.4",
+    "9.5B.5",
+    "9.5B.6",
+    "9.5E.2",
+    "9.5E.3",
+    "9.5E.4",
+    "9.5E.5",
+    "9.5E.6"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-9-9a",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — NR measurements for positioning for RedCap (9.9A)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between 9.9A.2 and 9.11A.4.",
+   "clauses": [
+    "9.9A.2",
+    "9.9A.3",
+    "9.9A.4",
+    "9.9A.5",
+    "9.9D.4",
+    "9.11A.2",
+    "9.11A.3",
+    "9.11A.4"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-10",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Measurement Performance requirements (10)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between 10.1.2D and 10.2A.4.",
+   "clauses": [
+    "10.1.2D",
+    "10.1.4D",
+    "10.1.7D",
+    "10.1.9D",
+    "10.1.12D",
+    "10.1.14D",
+    "10.1.19F",
+    "10.1.25D",
+    "10.1A.2",
+    "10.1A.3",
+    "10.1A.4",
+    "10.1A.5",
+    "10.1A.6",
+    "10.1A.7",
+    "10.1A.8",
+    "10.1A.9",
+    "10.1A.10",
+    "10.1A.11",
+    "10.1A.12",
+    "10.1A.13",
+    "10.1A.14",
+    "10.1A.15",
+    "10.1A.16",
+    "10.1A.17",
+    "10.1A.18",
+    "10.1A.19",
+    "10.2A.2",
+    "10.2A.3",
+    "10.2A.4"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-3",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — RRM test configurations (A.3)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.3.9A and A.3.39.",
+   "clauses": [
+    "A.3.9A",
+    "A.3.10B",
+    "A.3.11A",
+    "A.3.35",
+    "A.3.39"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-1",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — SA: RRC_IDLE state mobility for RedCap (A.16.1)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.16.1.1.1 and A.16.1.2.6.",
+   "clauses": [
+    "A.16.1.1.1",
+    "A.16.1.1.2",
+    "A.16.1.1.3",
+    "A.16.1.1.4",
+    "A.16.1.1.5",
+    "A.16.1.1.6",
+    "A.16.1.1.7",
+    "A.16.1.1.8",
+    "A.16.1.2.1",
+    "A.16.1.2.2",
+    "A.16.1.2.3",
+    "a-16-1-2-3-2-test-parameters",
+    "A.16.1.2.4",
+    "A.16.1.2.5",
+    "A.16.1.2.6"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-2",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — SA: RRC_INACTIVE state mobility for RedCap (A.16.2)",
+   "summary": "This topic covers sA: RRC_INACTIVE state mobility for RedCap in clause A.16.2.",
+   "clauses": [
+    "A.16.2"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-3-1",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Handover (A.16.3.1)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.16.3.1.1 and A.16.3.1.10.",
+   "clauses": [
+    "A.16.3.1.1",
+    "A.16.3.1.2",
+    "A.16.3.1.3",
+    "A.16.3.1.4",
+    "A.16.3.1.5",
+    "A.16.3.1.6",
+    "A.16.3.1.7",
+    "A.16.3.1.8",
+    "A.16.3.1.9",
+    "A.16.3.1.10"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-3-2-1",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — SA: RRC Re-establishment (A.16.3.2.1)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.16.3.2.1.1 and A.16.3.2.2.8.",
+   "clauses": [
+    "A.16.3.2.1.1",
+    "A.16.3.2.1.2",
+    "A.16.3.2.1.3",
+    "A.16.3.2.1.4",
+    "A.16.3.2.1.5",
+    "A.16.3.2.1.6",
+    "A.16.3.2.2.1",
+    "A.16.3.2.2.2",
+    "A.16.3.2.2.3",
+    "A.16.3.2.2.4",
+    "A.16.3.2.2.5",
+    "A.16.3.2.2.6",
+    "A.16.3.2.2.7",
+    "A.16.3.2.2.8"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-3-2-3",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — SA: RRC Connection Release with Redirection (A.16.3.2.3)",
+   "summary": "This topic covers sA: RRC Connection Release with Redirection in clause A.16.3.2.3.",
+   "clauses": [
+    "A.16.3.2.3"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-4",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Timing for RedCap (A.16.4)",
+   "summary": "This topic covers timing for RedCap in clause A.16.4.",
+   "clauses": [
+    "A.16.4"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-5-1",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Radio link Monitoring (A.16.5.1)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.16.5.1.1 and A.16.5.1.16.",
+   "clauses": [
+    "A.16.5.1.1",
+    "A.16.5.1.2",
+    "A.16.5.1.3",
+    "A.16.5.1.4",
+    "A.16.5.1.5",
+    "A.16.5.1.6",
+    "A.16.5.1.7",
+    "A.16.5.1.8",
+    "A.16.5.1.9",
+    "A.16.5.1.10",
+    "A.16.5.1.11",
+    "A.16.5.1.12",
+    "A.16.5.1.13",
+    "A.16.5.1.14",
+    "A.16.5.1.15",
+    "A.16.5.1.16"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-5-2",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Beam Failure Detection and Link recovery procedures (A.16.5.2)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.16.5.2.1 and A.16.5.4.",
+   "clauses": [
+    "A.16.5.2.1",
+    "A.16.5.2.2",
+    "A.16.5.2.3",
+    "A.16.5.2.4",
+    "A.16.5.2.5",
+    "A.16.5.2.6",
+    "A.16.5.2.7",
+    "A.16.5.2.8",
+    "A.16.5.3",
+    "A.16.5.4"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-6-1",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Intra-frequency Measurements (A.16.6.1)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.16.6.1.1 and A.16.6.1.12.",
+   "clauses": [
+    "A.16.6.1.1",
+    "A.16.6.1.2",
+    "A.16.6.1.3",
+    "A.16.6.1.4",
+    "A.16.6.1.5",
+    "A.16.6.1.6",
+    "A.16.6.1.7",
+    "A.16.6.1.8",
+    "A.16.6.1.9",
+    "A.16.6.1.10",
+    "A.16.6.1.11",
+    "A.16.6.1.12"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-6-2",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Inter-frequency Measurements (A.16.6.2)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.16.6.2.1 and A.16.6.2.12.",
+   "clauses": [
+    "A.16.6.2.1",
+    "A.16.6.2.2",
+    "A.16.6.2.3",
+    "A.16.6.2.4",
+    "A.16.6.2.5",
+    "A.16.6.2.6",
+    "A.16.6.2.7",
+    "A.16.6.2.8",
+    "A.16.6.2.9",
+    "A.16.6.2.10",
+    "A.16.6.2.11",
+    "A.16.6.2.12"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-6-3",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Inter-RAT Measurements (A.16.6.3)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.16.6.3.1 and A.16.6.5.",
+   "clauses": [
+    "A.16.6.3.1",
+    "A.16.6.3.2",
+    "A.16.6.3.3",
+    "A.16.6.3.4",
+    "A.16.6.4.1",
+    "A.16.6.4.2",
+    "A.16.6.4.3",
+    "A.16.6.4.4",
+    "A.16.6.4.5",
+    "A.16.6.4.6",
+    "A.16.6.4.7",
+    "A.16.6.4.8",
+    "A.16.6.5"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-6-6",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — RSTD Measurements (A.16.6.6)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.16.6.6 and A.16.6.9.",
+   "clauses": [
+    "A.16.6.6",
+    "A.16.6.7",
+    "A.16.6.8",
+    "A.16.6.9"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-7-1",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — SS-RSRP (A.16.7.1)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.16.7.1.1 and A.16.7.2.4.",
+   "clauses": [
+    "A.16.7.1.1",
+    "A.16.7.1.2",
+    "A.16.7.1.3",
+    "A.16.7.1.4",
+    "A.16.7.2.1",
+    "A.16.7.2.2",
+    "A.16.7.2.3",
+    "A.16.7.2.4"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-7-3",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — SS-SINR (A.16.7.3)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.16.7.3.1 and A.16.7.8.",
+   "clauses": [
+    "A.16.7.3.1",
+    "A.16.7.3.2",
+    "A.16.7.3.3",
+    "A.16.7.3.4",
+    "A.16.7.4",
+    "A.16.7.5",
+    "A.16.7.6",
+    "A.16.7.7",
+    "A.16.7.8"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-7-9",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — PRS-RSRP Measurements (A.16.7.9)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.16.7.9 and A.16.7.10.",
+   "clauses": [
+    "A.16.7.9",
+    "A.16.7.10"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-8",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Measurement Procedure for RedCap in RRC_INACTIVE (A.16.8)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.16.8.1 and A.16.9.4.",
+   "clauses": [
+    "A.16.8.1",
+    "A.16.8.2",
+    "A.16.8.3",
+    "A.16.8.4",
+    "A.16.9.1",
+    "A.16.9.2",
+    "A.16.9.3",
+    "A.16.9.4"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-16-10",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Measurement procedure for RedCap in RRC_IDLE (A.16.10)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.16.10 and A.16.11.",
+   "clauses": [
+    "A.16.10",
+    "A.16.11"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-17-1",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — SA: RRC_IDLE state mobility for RedCap (A.17.1)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.17.1 and A.17.4.",
+   "clauses": [
+    "A.17.1",
+    "A.17.2",
+    "A.17.3.1",
+    "A.17.3.2.1",
+    "A.17.3.2.2",
+    "A.17.3.2.3",
+    "A.17.4"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-17-5-1",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Radio link Monitoring for RedCap (A.17.5.1)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.17.5.1.1 and A.17.5.5.",
+   "clauses": [
+    "A.17.5.1.1",
+    "A.17.5.1.2",
+    "A.17.5.1.3",
+    "A.17.5.1.4",
+    "A.17.5.1.5",
+    "A.17.5.1.6",
+    "A.17.5.1.7",
+    "A.17.5.1.8",
+    "A.17.5.1.9",
+    "A.17.5.2.1",
+    "A.17.5.2.2",
+    "A.17.5.2.3",
+    "A.17.5.2.4",
+    "A.17.5.2.5",
+    "A.17.5.3",
+    "A.17.5.4",
+    "A.17.5.5"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-17-5-6",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — UE specific CBW change (A.17.5.6)",
+   "summary": "This topic covers uE specific CBW change in clause A.17.5.6.",
+   "clauses": [
+    "A.17.5.6"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-17-6-1",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Intra-frequency Measurements (A.17.6.1)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.17.6.1 and A.17.6.7.",
+   "clauses": [
+    "A.17.6.1",
+    "A.17.6.2",
+    "A.17.6.3",
+    "A.17.6.4",
+    "A.17.6.5",
+    "A.17.6.6",
+    "A.17.6.7"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-17-6-8",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — PRS-RSRPP Measurements (A.17.6.8)",
+   "summary": "This topic covers pRS-RSRPP Measurements in clause A.17.6.8.",
+   "clauses": [
+    "A.17.6.8"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-17-7",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Measurement Performance requirements (A.17.7)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.17.7.1 and A.17.7.8.",
+   "clauses": [
+    "A.17.7.1",
+    "A.17.7.2",
+    "A.17.7.3",
+    "A.17.7.4",
+    "A.17.7.5",
+    "A.17.7.6",
+    "A.17.7.7",
+    "A.17.7.8"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-17-8",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Measurement Procedure for RedCap in RRC_INACTIVE (A.17.8)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.17.8.1 and A.17.10.",
+   "clauses": [
+    "A.17.8.1",
+    "A.17.8.2",
+    "A.17.8.3",
+    "A.17.8.4",
+    "A.17.9",
+    "A.17.10"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-17-11",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Measurement Performance Requirements for RedCap in RRC_IDLE (A.17.11)",
+   "summary": "This topic covers measurement Performance Requirements for RedCap in RRC_IDLE in clause A.17.11.",
+   "clauses": [
+    "A.17.11"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-18",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — E-UTRA standalone tests for NR RRM for RedCap (A.18)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.18.1 and A.18.3.1.8.",
+   "clauses": [
+    "A.18.1",
+    "A.18.2",
+    "A.18.3.1.1",
+    "A.18.3.1.2",
+    "A.18.3.1.3",
+    "A.18.3.1.4",
+    "A.18.3.1.5",
+    "A.18.3.1.6",
+    "A.18.3.1.7",
+    "A.18.3.1.8"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-20-1",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — RRC_IDLE state mobility (A.20.1)",
+   "summary": "This topic covers rRC_IDLE state mobility in clause A.20.1.",
+   "clauses": [
+    "A.20.1"
+   ],
+   "related": [
+    "reduced-capability-devices",
+    "non-terrestrial-networks-clause-a-20-1",
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-20-2",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — RRC_CONNECTED state mobility (A.20.2)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.20.2.1 and A.20.3.",
+   "clauses": [
+    "A.20.2.1",
+    "A.20.2.2.1",
+    "A.20.2.2.2",
+    "A.20.2.2.3",
+    "A.20.2.3",
+    "A.20.3"
+   ],
+   "related": [
+    "reduced-capability-devices",
+    "non-terrestrial-networks-clause-a-20-2",
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-20-4",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Signalling characteristics for RedCap UE with Satellite Access (A.20.4)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.20.4 and A.20.5.3.",
+   "clauses": [
+    "A.20.4",
+    "A.20.5.1",
+    "A.20.5.2",
+    "A.20.5.3"
+   ],
+   "related": [
+    "reduced-capability-devices",
+    "non-terrestrial-networks-clause-a-20-4",
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-a-20-6",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Measurement Performance requirements (A.20.6)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between A.20.6.1 and A.20.6.4.",
+   "clauses": [
+    "A.20.6.1",
+    "A.20.6.2",
+    "A.20.6.3",
+    "A.20.6.4"
+   ],
+   "related": [
+    "reduced-capability-devices",
+    "non-terrestrial-networks-clause-a-20-6",
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices-clause-b",
+   "title": "RedCap, eRedCap and 2Rx XR Devices — Conditions for RRM requirements applicability for operating bands (B)",
+   "summary": "This topic covers redCap, eRedCap and 2Rx XR Devices material in the listed clauses between B.1.4 and B.2.16.",
+   "clauses": [
+    "B.1.4",
+    "B.1.5",
+    "B.2.15",
+    "B.2.16"
+   ],
+   "related": [
+    "reduced-capability-devices"
+   ]
+  },
+  {
+   "id": "positioning",
+   "title": "Positioning",
+   "summary": "Positioning measurements and performance requirements at the NR UE, sidelink and gNB.",
+   "clauses": [
+    "4.5.2",
+    "4.5.3",
+    "4.5.4",
+    "4.5.5",
+    "5.6.1A",
+    "5.6.2",
+    "5.6.3",
+    "5.6.4",
+    "5.6.5",
+    "5.6.6",
+    "5.6.7",
+    "5.6.8"
+   ],
+   "related": [
+    "positioning-clause-9",
+    "positioning-clause-12a",
+    "ai-ml-for-nr-air-interface",
+    "mimo-and-beam-management"
+   ]
+  },
+  {
+   "id": "positioning-clause-9",
+   "title": "Positioning — Measurement Procedure (9)",
+   "summary": "This topic covers positioning material in the listed clauses between 9.9.2 and 10.4A.7.",
+   "clauses": [
+    "9.9.2",
+    "9.9.3",
+    "9.9.4",
+    "9.9.5",
+    "9.9.6",
+    "9.9.7",
+    "9.9.8",
+    "10.4A.2",
+    "10.4A.3",
+    "10.4A.4",
+    "10.4A.5",
+    "10.4A.6",
+    "10.4A.7"
+   ],
+   "related": [
+    "positioning"
+   ]
+  },
+  {
+   "id": "positioning-clause-12a",
+   "title": "Positioning — NR Sidelink Measurements for Positioning (12A)",
+   "summary": "This topic covers positioning material in the listed clauses between 12A.2.2 and A.9A.1.2.",
+   "clauses": [
+    "12A.2.2",
+    "12A.2.3",
+    "12A.2.4",
+    "12A.2.5",
+    "12A.3.2",
+    "12A.3.3",
+    "12A.3.4",
+    "12A.3.5",
+    "12A.4.2",
+    "12A.4.3",
+    "12A.4.4",
+    "12A.4.5",
+    "12A.5.2",
+    "12A.5.3",
+    "12A.5.4",
+    "12A.5.5",
+    "12A.6.2",
+    "12A.6.3",
+    "12A.6.4",
+    "12A.6.5",
+    "12A.7.2",
+    "12A.7.3",
+    "12A.7.4",
+    "12A.7.5",
+    "13.1.1",
+    "13.1.1A",
+    "13.2.1",
+    "13.2.1A",
+    "13.2.2",
+    "13.3.1",
+    "13.3.2",
+    "13.4.1",
+    "13.5.1",
+    "13.6.1",
+    "13.7.1",
+    "13.7.2",
+    "13.8.1",
+    "13.9.1",
+    "13.10.1",
+    "A.9A.1.1.1",
+    "A.9A.1.1.2",
+    "A.9A.1.1.3",
+    "A.9A.1.1.4",
+    "A.9A.1.1.5",
+    "A.9A.1.1.6",
+    "A.9A.1.2"
+   ],
+   "related": [
+    "positioning"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover",
+   "title": "Mobility in RRC_CONNECTED",
+   "summary": "Connected-state handover and L1/L2-triggered mobility requirements and tests.",
+   "clauses": [
+    "6.1.1",
+    "6.1.2",
+    "6.1.3",
+    "6.1.4",
+    "6.1.5",
+    "6.1.6",
+    "6.1.7",
+    "6.2.1",
+    "6.2.1A",
+    "6.2.2",
+    "6.2.2A",
+    "6.2.2C",
+    "6.2.3"
+   ],
+   "related": [
+    "connected-mobility-handover-clause-6-3",
+    "connected-mobility-handover-clause-8",
+    "connected-mobility-handover-clause-a-3",
+    "connected-mobility-handover-clause-a-6-3",
+    "connected-mobility-handover-clause-a-6-7",
+    "connected-mobility-handover-clause-a-7-3",
+    "connected-mobility-handover-clause-a-7-7",
+    "radio-link-failure-and-beam-failure",
+    "mobility-overview-and-idle-inactive",
+    "conditional-l1-l2-triggered-mobility"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover-clause-6-3",
+   "title": "Mobility in RRC_CONNECTED — L1/L2-Triggered Mobility (6.3)",
+   "summary": "This topic covers mobility in RRC_CONNECTED material in the listed clauses between 6.3.1 and 6.3.2.",
+   "clauses": [
+    "6.3.1",
+    "6.3.2"
+   ],
+   "related": [
+    "connected-mobility-handover",
+    "conditional-l1-l2-triggered-mobility"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover-clause-8",
+   "title": "Mobility in RRC_CONNECTED — Signalling characteristics (8)",
+   "summary": "This topic covers mobility in RRC_CONNECTED material in the listed clauses between 8.2.2.2.20 and 10.1.20B.",
+   "clauses": [
+    "8.2.2.2.20",
+    "8.20.2",
+    "8.25.2",
+    "8.25.3",
+    "10.1.19D",
+    "10.1.19E",
+    "10.1.20A",
+    "10.1.20B"
+   ],
+   "related": [
+    "connected-mobility-handover",
+    "conditional-l1-l2-triggered-mobility"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover-clause-a-3",
+   "title": "Mobility in RRC_CONNECTED — RRM test configurations (A.3)",
+   "summary": "This topic covers rRM test configurations in clause A.3.",
+   "clauses": [
+    "A.3.16B"
+   ],
+   "related": [
+    "connected-mobility-handover"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover-clause-a-6-3",
+   "title": "Mobility in RRC_CONNECTED — RRC_CONNECTED state mobility (A.6.3)",
+   "summary": "This topic covers mobility in RRC_CONNECTED material in the listed clauses between A.6.3.2.4 and A.6.6.33.",
+   "clauses": [
+    "A.6.3.2.4",
+    "A.6.3.4",
+    "A.6.3.5",
+    "A.6.6.26",
+    "A.6.6.27",
+    "A.6.6.28",
+    "A.6.6.33"
+   ],
+   "related": [
+    "connected-mobility-handover"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover-clause-a-6-7",
+   "title": "Mobility in RRC_CONNECTED — Measurement Performance requirements (A.6.7)",
+   "summary": "This topic covers measurement Performance requirements in clause A.6.7.",
+   "clauses": [
+    "A.6.7.17"
+   ],
+   "related": [
+    "connected-mobility-handover"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover-clause-a-7-3",
+   "title": "Mobility in RRC_CONNECTED — RRC_CONNECTED state mobility (A.7.3)",
+   "summary": "This topic covers mobility in RRC_CONNECTED material in the listed clauses between A.7.3.2.4 and A.7.6.29.",
+   "clauses": [
+    "A.7.3.2.4",
+    "A.7.3.4.1",
+    "A.7.3.4.2",
+    "A.7.3.4.3",
+    "A.7.3.4.4",
+    "A.7.3.4.5",
+    "A.7.3.5",
+    "A.7.6.20",
+    "A.7.6.21",
+    "A.7.6.22",
+    "A.7.6.28",
+    "A.7.6.29"
+   ],
+   "related": [
+    "connected-mobility-handover"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover-clause-a-7-7",
+   "title": "Mobility in RRC_CONNECTED — Measurement Performance requirements (A.7.7)",
+   "summary": "This topic covers measurement Performance requirements in clause A.7.7.",
+   "clauses": [
+    "A.7.7.15"
+   ],
+   "related": [
+    "connected-mobility-handover"
+   ]
+  },
+  {
+   "id": "mimo-and-beam-management",
+   "title": "MIMO and Beam Management",
+   "summary": "Beam measurements, TCI switching, spatial relations and coherent joint transmission calibration.",
+   "clauses": [
+    "8.10.2",
+    "8.10.3A",
+    "8.10.4",
+    "8.10.5",
+    "8.10.6",
+    "8.10E.2",
+    "8.10E.3",
+    "8.10E.4",
+    "8.10E.5",
+    "8.10E.6",
+    "8.12.2",
+    "8.12.3",
+    "8.12.4",
+    "8.12.5",
+    "8.14.2",
+    "8.14.3",
+    "8.15.4",
+    "8.15.5",
+    "8.16.3",
+    "8.16.4",
+    "8.16.5",
+    "8.21.2",
+    "8.21.3",
+    "8.21.4",
+    "8.21.5",
+    "8.22.2",
+    "8.22.3",
+    "8.22.4",
+    "8.22.5",
+    "8.23.2",
+    "8.23.3",
+    "8.23.4",
+    "8.23.5",
+    "8.24.2",
+    "8.24.3",
+    "8.24.4",
+    "8.24.5"
+   ],
+   "related": [
+    "mimo-and-beam-management-clause-9-5",
+    "mimo-and-beam-management-clause-9-14a",
+    "carrier-aggregation-and-bandwidth-adaptation",
+    "multi-radio-dual-connectivity",
+    "positioning",
+    "ai-ml-for-nr-air-interface"
+   ]
+  },
+  {
+   "id": "mimo-and-beam-management-clause-9-5",
+   "title": "MIMO and Beam Management — L1-RSRP measurements for Reporting (9.5)",
+   "summary": "This topic covers mIMO and Beam Management material in the listed clauses between 9.5.2 and 9.14.7.",
+   "clauses": [
+    "9.5.2",
+    "9.5.3",
+    "9.5.4",
+    "9.5.5",
+    "9.5.6",
+    "9.5.7",
+    "9.8.2",
+    "9.8.3",
+    "9.8.4",
+    "9.8.5",
+    "9.8.6",
+    "9.8.7",
+    "9.13.2",
+    "9.13.3",
+    "9.13.4",
+    "9.13.5",
+    "9.13.6",
+    "9.14.2",
+    "9.14.3",
+    "9.14.4",
+    "9.14.5",
+    "9.14.6",
+    "9.14.7"
+   ],
+   "related": [
+    "mimo-and-beam-management"
+   ]
+  },
+  {
+   "id": "mimo-and-beam-management-clause-9-14a",
+   "title": "MIMO and Beam Management — CSI-RS based Intra-frequency L1-RSRP measurements for neighbour cell (9.14a)",
+   "summary": "This topic covers mIMO and Beam Management material in the listed clauses between 9.14a.2 and 9.16.6.",
+   "clauses": [
+    "9.14a.2",
+    "9.14a.3",
+    "9.14a.4",
+    "9.14a.5",
+    "9.14a.6",
+    "9.14a.7",
+    "9.15.2",
+    "9.15.3",
+    "9.15.4",
+    "9.15.5",
+    "9.15.6",
+    "9.16.2",
+    "9.16.3",
+    "after-the-ue-receives-csi-request-in-dci-with-reportquantity-set-to-cjtc-dd-cjtc-f-the-ue-shall-transmit-the-aperiodic-cjtc-reporting-on-pusch-over-the-air-interface-at-the-time-specified-according-to-relevant-clause-in-26-9-16-4-measurement-requirements",
+    "9.16.5",
+    "9.16.6"
+   ],
+   "related": [
+    "mimo-and-beam-management"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation",
+   "summary": "NR carrier setup, SCell activation, BWP switching and bandwidth change requirements.",
+   "clauses": [
+    "4.4.2",
+    "4.7.3",
+    "5.4.2",
+    "5.8.3"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation-clause-8-3",
+    "carrier-aggregation-and-bandwidth-adaptation-clause-8-3a",
+    "carrier-aggregation-and-bandwidth-adaptation-clause-9",
+    "multi-radio-dual-connectivity",
+    "mimo-and-beam-management",
+    "on-demand-ssb-and-scell-activation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-8-3",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — SCell Activation and Deactivation Delay (8.3)",
+   "summary": "This topic covers carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation material in the listed clauses between 8.3.2 and 8.3.26.",
+   "clauses": [
+    "8.3.2",
+    "8.3.2A",
+    "8.3.3",
+    "8.3.4",
+    "8.3.5",
+    "8.3.7",
+    "8.3.8",
+    "8.3.9",
+    "8.3.10",
+    "8.3.12",
+    "8.3.13",
+    "8.3.14",
+    "8.3.15",
+    "8.3.16",
+    "8.3.17",
+    "8.3.18",
+    "8.3.19",
+    "8.3.20",
+    "8.3.21",
+    "8.3.22",
+    "8.3.23",
+    "8.3.24",
+    "8.3.25",
+    "8.3.26"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-8-3a",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — SCell Activation and Deactivation Delay in Carriers with CCA (8.3A)",
+   "summary": "This topic covers carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation material in the listed clauses between 8.3A.2 and 8.13.2.",
+   "clauses": [
+    "8.3A.2",
+    "8.3A.3",
+    "8.6.2",
+    "8.6.2A",
+    "8.6.2B",
+    "8.6.3",
+    "8.6.3A",
+    "8.6.4",
+    "8.13.2"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-9",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — Measurement Procedure (9)",
+   "summary": "This topic covers carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation material in the listed clauses between 9.17.2 and 9.17.5.",
+   "clauses": [
+    "9.17.2",
+    "9.17.3",
+    "9.17.4",
+    "9.17.5"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation",
+    "on-demand-ssb-and-scell-activation"
+   ]
+  },
+  {
+   "id": "ai-ml-for-nr-air-interface",
+   "title": "AI/ML for NR Air Interface",
+   "summary": "RRM requirements and tests for AI/ML positioning and beam prediction.",
+   "clauses": [
+    "4.5A.2",
+    "4.5A.3",
+    "5.6B.2",
+    "5.6B.3",
+    "8.10.2A",
+    "9.5F.2",
+    "9.5F.3",
+    "9.5F.4",
+    "9.9E.2",
+    "9.9E.3",
+    "9.9E.4",
+    "9.9E.5",
+    "9.9E.6",
+    "9.9E.7",
+    "A.6.6.34",
+    "A.7.6.30"
+   ],
+   "related": [
+    "positioning",
+    "mimo-and-beam-management"
+   ]
+  },
+  {
+   "id": "ue-power-saving",
+   "title": "UE Power Saving",
+   "summary": "Low-power wake-up signal measurements and receiver tests for NR UEs.",
+   "clauses": [
+    "3.6.22",
+    "4.8.2",
+    "5.9.2",
+    "A.21.1",
+    "B.1.8"
+   ],
+   "related": [
+    "reduced-capability-devices",
+    "non-terrestrial-networks",
+    "small-data-transmission",
+    "paging-early-indication-and-low-power-wake-up"
+   ]
+  },
+  {
+   "id": "nr-sidelink-communication",
+   "title": "NR Sidelink Communication",
+   "summary": "NR V2X and sidelink timing, synchronization, measurements and tests.",
+   "clauses": [
+    "10.4.2",
+    "10.4.2A",
+    "10.4.3",
+    "10.4.3A",
+    "10.4.4",
+    "10.4.4A",
+    "10.4.5",
+    "12.2.2",
+    "12.2.3",
+    "12.2.4",
+    "12.2.5",
+    "12.4",
+    "12.4A",
+    "12.5.2",
+    "12.6",
+    "12.7.1",
+    "12.7.2",
+    "12.7.3",
+    "12.7.4",
+    "12.7.5",
+    "12.7.6",
+    "12.7.7",
+    "12.7.8",
+    "12.7.9",
+    "12.8",
+    "12.9.1",
+    "12.9.2",
+    "12.10.2",
+    "12.11",
+    "12.12"
+   ],
+   "related": [
+    "nr-sidelink-communication-clause-a"
+   ]
+  },
+  {
+   "id": "nr-sidelink-communication-clause-a",
+   "title": "NR Sidelink Communication — Test Cases (A)",
+   "summary": "This topic covers nR Sidelink Communication material in the listed clauses between A.9.1.1 and A.9.1.7.",
+   "clauses": [
+    "A.9.1.1",
+    "A.9.1.2",
+    "A.9.1.3",
+    "A.9.1.4",
+    "A.9.1.5",
+    "A.9.1.6",
+    "A.9.1.7"
+   ],
+   "related": [
+    "nr-sidelink-communication"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity",
+   "title": "Multi-Radio Dual Connectivity",
+   "summary": "RRM requirements and tests for EN-DC, NE-DC and NR-DC operation.",
+   "clauses": [
+    "8.8.2",
+    "8.8.3",
+    "8.9.2",
+    "8.9.3",
+    "8.9A.2",
+    "8.9B.2",
+    "8.9B.3",
+    "8.9C.2",
+    "8.11",
+    "8.11A",
+    "8.11B.2",
+    "8.11D.2",
+    "8.11E.2",
+    "8.17.2",
+    "8.17.3",
+    "9.6.2"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity-clause-a-4-3",
+    "multi-radio-dual-connectivity-clause-a-4-5-1",
+    "multi-radio-dual-connectivity-clause-a-4-5-2",
+    "multi-radio-dual-connectivity-clause-a-4-5-3",
+    "multi-radio-dual-connectivity-clause-a-4-5-5",
+    "multi-radio-dual-connectivity-clause-a-4-5-6",
+    "multi-radio-dual-connectivity-clause-a-4-5-11",
+    "multi-radio-dual-connectivity-clause-a-4-6-1",
+    "multi-radio-dual-connectivity-clause-a-4-6-4",
+    "multi-radio-dual-connectivity-clause-a-4-7",
+    "multi-radio-dual-connectivity-clause-a-4-7-7",
+    "multi-radio-dual-connectivity-clause-a-4a",
+    "multi-radio-dual-connectivity-clause-a-5-3",
+    "multi-radio-dual-connectivity-clause-a-5-5-1",
+    "multi-radio-dual-connectivity-clause-a-5-5-2",
+    "multi-radio-dual-connectivity-clause-a-5-5-3",
+    "multi-radio-dual-connectivity-clause-a-5-5-5",
+    "multi-radio-dual-connectivity-clause-a-5-5-6",
+    "multi-radio-dual-connectivity-clause-a-5-5-13",
+    "multi-radio-dual-connectivity-clause-a-5-6-1",
+    "multi-radio-dual-connectivity-clause-a-5-6-3",
+    "multi-radio-dual-connectivity-clause-a-5-7",
+    "multi-radio-dual-connectivity-clause-a-10",
+    "multi-radio-dual-connectivity-clause-a-10-3",
+    "multi-radio-dual-connectivity-clause-a-10-4-1",
+    "multi-radio-dual-connectivity-clause-a-10-4-4",
+    "multi-radio-dual-connectivity-clause-a-10-5",
+    "carrier-aggregation-and-bandwidth-adaptation",
+    "mimo-and-beam-management"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-4-3",
+   "title": "Multi-Radio Dual Connectivity — RRC_CONNECTED state mobility (A.4.3)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.4.3.2 and A.4.4.3.",
+   "clauses": [
+    "A.4.3.2",
+    "A.4.3.3",
+    "A.4.4.1",
+    "A.4.4.3"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-4-5-1",
+   "title": "Multi-Radio Dual Connectivity — Radio link Monitoring (A.4.5.1)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.4.5.1 and A.4.5.1.12.",
+   "clauses": [
+    "A.4.5.1",
+    "A.4.5.1.1",
+    "A.4.5.1.2",
+    "A.4.5.1.3",
+    "A.4.5.1.4",
+    "A.4.5.1.5",
+    "A.4.5.1.6",
+    "A.4.5.1.7",
+    "A.4.5.1.8",
+    "A.4.5.1.9",
+    "A.4.5.1.10",
+    "A.4.5.1.11",
+    "A.4.5.1.12"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-4-5-2",
+   "title": "Multi-Radio Dual Connectivity — Interruption (A.4.5.2)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.4.5.2.1 and A.4.5.2.12.",
+   "clauses": [
+    "A.4.5.2.1",
+    "A.4.5.2.2",
+    "A.4.5.2.3",
+    "A.4.5.2.4",
+    "A.4.5.2.5",
+    "A.4.5.2.6",
+    "A.4.5.2.8",
+    "A.4.5.2.9",
+    "A.4.5.2.10",
+    "A.4.5.2.11",
+    "A.4.5.2.12"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-4-5-3",
+   "title": "Multi-Radio Dual Connectivity — SCell Activation and Deactivation Delay (A.4.5.3)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.4.5.3.1 and A.4.5.4.",
+   "clauses": [
+    "A.4.5.3.1",
+    "A.4.5.3.2",
+    "A.4.5.3.3",
+    "A.4.5.3.4",
+    "A.4.5.3.5",
+    "A.4.5.3.6",
+    "A.4.5.3.7",
+    "A.4.5.3.8",
+    "A.4.5.3.9",
+    "A.4.5.3.10",
+    "A.4.5.3.11",
+    "A.4.5.3.12",
+    "A.4.5.4"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-4-5-5",
+   "title": "Multi-Radio Dual Connectivity — Beam Failure Detection and Link recovery procedures (A.4.5.5)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.4.5.5.1 and A.4.5.5.8.",
+   "clauses": [
+    "A.4.5.5.1",
+    "A.4.5.5.2",
+    "A.4.5.5.3",
+    "A.4.5.5.4",
+    "A.4.5.5.5",
+    "A.4.5.5.6",
+    "A.4.5.5.7",
+    "A.4.5.5.8"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-4-5-6",
+   "title": "Multi-Radio Dual Connectivity — Active BWP switch (A.4.5.6)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.4.5.6.1 and A.4.5.10.",
+   "clauses": [
+    "A.4.5.6.1",
+    "A.4.5.6.2",
+    "A.4.5.6.3",
+    "A.4.5.6.4",
+    "A.4.5.6.5",
+    "A.4.5.7",
+    "A.4.5.8",
+    "A.4.5.9",
+    "A.4.5.10"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-4-5-11",
+   "title": "Multi-Radio Dual Connectivity — Conditional PSCell addition and release delay (FR1 EN-DC) (A.4.5.11)",
+   "summary": "This topic covers conditional PSCell addition and release delay (FR1 EN-DC) in clause A.4.5.11.",
+   "clauses": [
+    "A.4.5.11"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-4-6-1",
+   "title": "Multi-Radio Dual Connectivity — Intra-frequency Measurements (A.4.6.1)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.4.6.1.1 and A.4.6.2.10.",
+   "clauses": [
+    "A.4.6.1.1",
+    "A.4.6.1.2",
+    "A.4.6.1.3",
+    "A.4.6.1.4",
+    "A.4.6.1.5",
+    "A.4.6.1.6",
+    "A.4.6.1.7",
+    "A.4.6.1.8",
+    "A.4.6.1.9",
+    "A.4.6.110.1",
+    "A.4.6.2.1",
+    "A.4.6.2.2",
+    "A.4.6.2.5",
+    "A.4.6.2.6",
+    "A.4.6.2.9",
+    "A.4.6.2.10"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-4-6-4",
+   "title": "Multi-Radio Dual Connectivity — L1-RSRP measurement for beam reporting (A.4.6.4)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.4.6.4 and A.4.6.9.",
+   "clauses": [
+    "A.4.6.4",
+    "A.4.6.5",
+    "A.4.6.6",
+    "A.4.6.7",
+    "A.4.6.8",
+    "A.4.6.9"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-4-7",
+   "title": "Multi-Radio Dual Connectivity — Measurement Performance requirements (A.4.7)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.4.7 and A.4.7.6.",
+   "clauses": [
+    "A.4.7",
+    "A.4.7.1",
+    "A.4.7.2",
+    "A.4.7.3",
+    "A.4.7.4",
+    "A.4.7.5",
+    "A.4.7.6"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-4-7-7",
+   "title": "Multi-Radio Dual Connectivity — L1-SINR measurement for beam reporting (A.4.7.7)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.4.7.7 and A.4.7.11.",
+   "clauses": [
+    "A.4.7.7",
+    "A.4.7.8",
+    "A.4.7.9",
+    "A.4.7.10",
+    "A.4.7.11"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-4a",
+   "title": "Multi-Radio Dual Connectivity — NE-DC test with all NR cells in FR1 (A.4A)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.4A.1.1 and A.4A.2.",
+   "clauses": [
+    "A.4A.1.1",
+    "A.4A.1.2",
+    "A.4A.1.3",
+    "A.4A.1.4",
+    "A.4A.2"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-5-3",
+   "title": "Multi-Radio Dual Connectivity — RRC_CONNECTED state mobility (A.5.3)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.5.3.2 and A.5.4.",
+   "clauses": [
+    "A.5.3.2",
+    "A.5.3.3",
+    "A.5.4"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-5-5-1",
+   "title": "Multi-Radio Dual Connectivity — Radio link Monitoring (A.5.5.1)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.5.5.1 and A.5.5.1.14.",
+   "clauses": [
+    "A.5.5.1",
+    "A.5.5.1.1",
+    "A.5.5.1.2",
+    "A.5.5.1.3",
+    "A.5.5.1.4",
+    "A.5.5.1.5",
+    "A.5.5.1.6",
+    "A.5.5.1.7",
+    "A.5.5.1.8",
+    "A.5.5.1.9",
+    "A.5.5.1.10",
+    "A.5.5.1.11",
+    "A.5.5.1.12",
+    "A.5.5.1.13",
+    "A.5.5.1.14"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-5-5-2",
+   "title": "Multi-Radio Dual Connectivity — Interruption (A.5.5.2)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.5.5.2.1 and A.5.5.2.9.",
+   "clauses": [
+    "A.5.5.2.1",
+    "A.5.5.2.2",
+    "A.5.5.2.3",
+    "A.5.5.2.4",
+    "A.5.5.2.5",
+    "A.5.5.2.6",
+    "A.5.5.2.7",
+    "A.5.5.2.8",
+    "A.5.5.2.9"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-5-5-3",
+   "title": "Multi-Radio Dual Connectivity — SCell Activation and Deactivation Delay (A.5.5.3)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.5.5.3.1 and A.5.5.3.15.",
+   "clauses": [
+    "A.5.5.3.1",
+    "A.5.5.3.2",
+    "A.5.5.3.5",
+    "A.5.5.3.6",
+    "A.5.5.3.7",
+    "A.5.5.3.8",
+    "A.5.5.3.9",
+    "A.5.5.3.10",
+    "A.5.5.3.11",
+    "A.5.5.3.12",
+    "A.5.5.3.13",
+    "A.5.5.3.14",
+    "A.5.5.3.15"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-5-5-5",
+   "title": "Multi-Radio Dual Connectivity — Beam Failure Detection and Link recovery procedures (A.5.5.5)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.5.5.5.1 and A.5.5.5.9.",
+   "clauses": [
+    "A.5.5.5.1",
+    "A.5.5.5.2",
+    "A.5.5.5.3",
+    "A.5.5.5.4",
+    "A.5.5.5.5",
+    "A.5.5.5.6",
+    "A.5.5.5.7",
+    "A.5.5.5.8",
+    "A.5.5.5.9"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-5-5-6",
+   "title": "Multi-Radio Dual Connectivity — Active BWP switch (A.5.5.6)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.5.5.6.1 and A.5.5.12.",
+   "clauses": [
+    "A.5.5.6.1",
+    "A.5.5.6.2",
+    "A.5.5.6.3",
+    "A.5.5.6.4",
+    "A.5.5.6.5",
+    "A.5.5.7",
+    "A.5.5.8",
+    "A.5.5.9",
+    "A.5.5.10",
+    "A.5.5.11",
+    "A.5.5.12"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-5-5-13",
+   "title": "Multi-Radio Dual Connectivity — Conditional PSCell addition and release delay (A.5.5.13)",
+   "summary": "This topic covers conditional PSCell addition and release delay in clause A.5.5.13.",
+   "clauses": [
+    "A.5.5.13"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-5-6-1",
+   "title": "Multi-Radio Dual Connectivity — Intra-frequency Measurements (A.5.6.1)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.5.6.1.1 and A.5.6.2.9.",
+   "clauses": [
+    "A.5.6.1.1",
+    "A.5.6.1.2",
+    "A.5.6.1.3",
+    "A.5.6.1.4",
+    "A.5.6.1.5",
+    "A.5.6.1.6",
+    "A.5.6.1.7",
+    "A.5.6.2.1",
+    "A.5.6.2.2",
+    "A.5.6.2.3",
+    "A.5.6.2.4",
+    "A.5.6.2.5",
+    "A.5.6.2.6",
+    "A.5.6.2.7",
+    "A.5.6.2.8",
+    "A.5.6.2.9"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-5-6-3",
+   "title": "Multi-Radio Dual Connectivity — L1-RSRP measurement for beam reporting (A.5.6.3)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.5.6.3 and A.5.6.8.",
+   "clauses": [
+    "A.5.6.3",
+    "A.5.6.4",
+    "A.5.6.5",
+    "A.5.6.6",
+    "A.5.6.7",
+    "A.5.6.8"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-5-7",
+   "title": "Multi-Radio Dual Connectivity — Measurement Performance requirements (A.5.7)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.5.7 and A.5.7.9.",
+   "clauses": [
+    "A.5.7",
+    "A.5.7.1",
+    "A.5.7.2",
+    "A.5.7.3",
+    "A.5.7.4",
+    "A.5.7.5",
+    "A.5.7.6",
+    "A.5.7.7",
+    "A.5.7.8",
+    "A.5.7.9"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-10",
+   "title": "Multi-Radio Dual Connectivity — EN-DC Tests with NR PSCell under CCA and Other NR Cells in FR1 (A.10)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.10 and A.10.2.",
+   "clauses": [
+    "A.10",
+    "A.10.1.1",
+    "A.10.1.2",
+    "A.10.2"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-10-3",
+   "title": "Multi-Radio Dual Connectivity — Signalling characteristics (A.10.3)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.10.3.1 and A.10.3.6.",
+   "clauses": [
+    "A.10.3.1",
+    "A.10.3.3",
+    "A.10.3.4",
+    "A.10.3.5",
+    "A.10.3.6"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-10-4-1",
+   "title": "Multi-Radio Dual Connectivity — Intra-frequency measurements (A.10.4.1)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.10.4.1 and A.10.4.3.",
+   "clauses": [
+    "A.10.4.1",
+    "A.10.4.2.3",
+    "A.10.4.2.4",
+    "A.10.4.2.5",
+    "A.10.4.2.6",
+    "A.10.4.2.7",
+    "A.10.4.2.8",
+    "A.10.4.2.9",
+    "A.10.4.2.10",
+    "A.10.4.3"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-10-4-4",
+   "title": "Multi-Radio Dual Connectivity — E-UTRANNR inter-RAT measurements on NR carrier frequency under CCA (A.10.4.4)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.10.4.4.1 and A.10.4.4.4.",
+   "clauses": [
+    "A.10.4.4.1",
+    "A.10.4.4.2",
+    "A.10.4.4.3",
+    "A.10.4.4.4"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-a-10-5",
+   "title": "Multi-Radio Dual Connectivity — Measurement performance (A.10.5)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between A.10.5.1 and A.10.5.6.",
+   "clauses": [
+    "A.10.5.1",
+    "A.10.5.2",
+    "A.10.5.3",
+    "A.10.5.4",
+    "A.10.5.5",
+    "A.10.5.6"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "air-to-ground-networks",
+   "title": "Air to Ground Networks",
+   "summary": "NR air-to-ground mobility, timing, measurements and RRM tests.",
+   "clauses": [
+    "3.6.16",
+    "4.2D.2",
+    "5.1D.2",
+    "5.5D",
+    "5.5D.1",
+    "5.7D",
+    "6.1E.1",
+    "6.1E.2",
+    "6.2D.1",
+    "6.2D.2",
+    "6.2D.3",
+    "7.1D.2",
+    "7.2D.2",
+    "7.3D.2",
+    "7.6D.2",
+    "7.7D.1",
+    "7.9D.1",
+    "8.1D.2",
+    "8.1D.3",
+    "8.1D.4",
+    "8.1D.5",
+    "8.1D.6",
+    "8.1D.7",
+    "8.2D.1",
+    "8.3D.2",
+    "8.3D.3",
+    "8.3D.4",
+    "8.3D.5",
+    "8.3D.6",
+    "8.3D.7",
+    "8.3D.8",
+    "8.5D.2",
+    "8.5D.3",
+    "8.5D.4",
+    "8.5D.5",
+    "8.5D.6",
+    "8.5D.7",
+    "8.5D.8",
+    "8.5D.9",
+    "8.5D.10",
+    "8.6D.2",
+    "8.6D.2A",
+    "8.6D.2B",
+    "8.6D.3",
+    "8.6D.3A",
+    "8.10D",
+    "8.10D.6",
+    "8.13D.2",
+    "8.14D.2",
+    "8.14D.3",
+    "8.15D.4",
+    "8.15D.5",
+    "8.16D.3",
+    "8.16D.4",
+    "8.16D.5",
+    "8.19D.2",
+    "8.19D.3",
+    "8.19D.4"
+   ],
+   "related": [
+    "air-to-ground-networks-clause-9",
+    "air-to-ground-networks-clause-a-19-1",
+    "air-to-ground-networks-clause-a-19-4-1",
+    "air-to-ground-networks-clause-a-19-4-7",
+    "air-to-ground-networks-clause-a-19-5"
+   ]
+  },
+  {
+   "id": "air-to-ground-networks-clause-9",
+   "title": "Air to Ground Networks — Measurement Procedure (9)",
+   "summary": "This topic covers air to Ground Networks material in the listed clauses between 9.1D.2 and 9.11D.3.",
+   "clauses": [
+    "9.1D.2",
+    "9.1D.3",
+    "9.1D.5",
+    "9.1D.7",
+    "9.1D.8",
+    "9.1D.9",
+    "9.2D.2",
+    "9.2D.3",
+    "9.2D.4",
+    "9.2D.5",
+    "9.2D.6",
+    "9.3D.2",
+    "9.3D.3",
+    "9.3D.4",
+    "9.3D.5",
+    "9.3D.6",
+    "9.3D.9",
+    "9.5D.2",
+    "9.5D.3",
+    "9.5D.4",
+    "9.5D.5",
+    "9.5D.6",
+    "9.8D.2",
+    "9.8D.3",
+    "9.8D.4",
+    "9.8D.5",
+    "9.8D.6",
+    "9.10D.2",
+    "9.10D.3",
+    "9.11D",
+    "9.11D.2",
+    "9.11D.3"
+   ],
+   "related": [
+    "air-to-ground-networks"
+   ]
+  },
+  {
+   "id": "air-to-ground-networks-clause-a-19-1",
+   "title": "Air to Ground Networks — RRC_IDLE state mobility (A.19.1)",
+   "summary": "This topic covers air to Ground Networks material in the listed clauses between A.19.1 and A.19.3.",
+   "clauses": [
+    "A.19.1",
+    "A.19.2",
+    "A.19.3"
+   ],
+   "related": [
+    "air-to-ground-networks"
+   ]
+  },
+  {
+   "id": "air-to-ground-networks-clause-a-19-4-1",
+   "title": "Air to Ground Networks — Radio link Monitoring (A.19.4.1)",
+   "summary": "This topic covers air to Ground Networks material in the listed clauses between A.19.4.1 and A.19.4.6.",
+   "clauses": [
+    "A.19.4.1",
+    "A.19.4.2",
+    "A.19.4.3",
+    "a19-4-4-1-ue-specific-cbw-change-on-pcell-in-fr1-in-non-drx",
+    "A.19.4.5",
+    "A.19.4.6"
+   ],
+   "related": [
+    "air-to-ground-networks"
+   ]
+  },
+  {
+   "id": "air-to-ground-networks-clause-a-19-4-7",
+   "title": "Air to Ground Networks — SCell Activation and Deactivation Delay for ATG (A.19.4.7)",
+   "summary": "This topic covers air to Ground Networks material in the listed clauses between A.19.4.7.1 and A.19.4.7.9.",
+   "clauses": [
+    "A.19.4.7.1",
+    "A.19.4.7.2",
+    "A.19.4.7.3",
+    "A.19.4.7.4",
+    "A.19.4.7.5",
+    "A.19.4.7.6",
+    "A.19.4.7.7",
+    "A.19.4.7.8",
+    "A.19.4.7.9"
+   ],
+   "related": [
+    "air-to-ground-networks"
+   ]
+  },
+  {
+   "id": "air-to-ground-networks-clause-a-19-5",
+   "title": "Air to Ground Networks — Measurement procedure (A.19.5)",
+   "summary": "This topic covers air to Ground Networks material in the listed clauses between A.19.5 and A.19.6.",
+   "clauses": [
+    "A.19.5",
+    "A.19.6"
+   ],
+   "related": [
+    "air-to-ground-networks"
+   ]
+  },
+  {
+   "id": "small-data-transmission",
+   "title": "Small Data Transmission",
+   "summary": "RRM requirements for configured-grant and random-access small data transmission.",
+   "clauses": [
+    "5.5.1",
+    "5.5.2",
+    "5.5.3",
+    "5.5.4",
+    "5.5.5",
+    "5.7.1",
+    "5.7.2",
+    "5.7.3",
+    "5.7.4",
+    "5.7E.4"
+   ],
+   "related": [
+    "reduced-capability-devices",
+    "non-terrestrial-networks",
+    "ue-power-saving"
+   ]
+  },
+  {
+   "id": "mobility-overview-and-idle-inactive",
+   "title": "Mobility Overview and RRC_IDLE/RRC_INACTIVE Mobility",
+   "summary": "NR standalone idle and inactive cell selection and reselection requirements.",
+   "clauses": [
+    "4.1",
+    "4.2.2.1",
+    "4.2.2.2",
+    "4.2.2.3",
+    "4.2.2.4",
+    "4.2.2.5",
+    "4.2.2.6",
+    "4.2.2.7",
+    "4.2.2.8",
+    "4.2.2.9",
+    "4.2.2.10",
+    "4.2.2.11",
+    "4.3.2",
+    "4.3.3",
+    "4.3.4",
+    "4.3.5",
+    "5.1.2",
+    "5.3.2",
+    "5.3.3",
+    "5.3.4",
+    "5.3.5",
+    "5.3.6"
+   ],
+   "related": [
+    "connected-mobility-handover",
+    "radio-link-failure-and-beam-failure"
+   ]
+  },
+  {
+   "id": "radio-link-failure-and-beam-failure",
+   "title": "Radio Link Failure and Beam Failure Recovery",
+   "summary": "Radio link monitoring and link or beam recovery requirements.",
+   "clauses": [
+    "8.1.1",
+    "8.1.2",
+    "8.1.3",
+    "8.1.4",
+    "8.1.5",
+    "8.1.6",
+    "8.1.7",
+    "8.1.8",
+    "8.1A.2",
+    "8.1A.3",
+    "8.1A.4",
+    "8.1A.5",
+    "8.1A.6"
+   ],
+   "related": [
+    "radio-link-failure-and-beam-failure-clause-8-5",
+    "radio-link-failure-and-beam-failure-clause-8-18",
+    "connected-mobility-handover",
+    "mobility-overview-and-idle-inactive"
+   ]
+  },
+  {
+   "id": "radio-link-failure-and-beam-failure-clause-8-5",
+   "title": "Radio Link Failure and Beam Failure Recovery — Link Recovery Procedures (8.5)",
+   "summary": "This topic covers radio Link Failure and Beam Failure Recovery material in the listed clauses between 8.5.2 and 8.5A.8.",
+   "clauses": [
+    "8.5.2",
+    "8.5.3",
+    "8.5.4",
+    "8.5.5",
+    "8.5.6",
+    "8.5.7",
+    "8.5.8",
+    "8.5.9",
+    "8.5.10",
+    "8.5.11",
+    "8.5.12",
+    "8.5A.2",
+    "8.5A.4",
+    "8.5A.5",
+    "8.5A.7",
+    "8.5A.8"
+   ],
+   "related": [
+    "radio-link-failure-and-beam-failure"
+   ]
+  },
+  {
+   "id": "radio-link-failure-and-beam-failure-clause-8-18",
+   "title": "Radio Link Failure and Beam Failure Recovery — TRP specific Link Recovery Procedures (8.18)",
+   "summary": "This topic covers radio Link Failure and Beam Failure Recovery material in the listed clauses between 8.18.2 and 8.18.9.",
+   "clauses": [
+    "8.18.2",
+    "8.18.3",
+    "8.18.4",
+    "8.18.5",
+    "8.18.6",
+    "8.18.7",
+    "8.18.8",
+    "8.18.9"
+   ],
+   "related": [
+    "radio-link-failure-and-beam-failure"
+   ]
+  },
+  {
+   "id": "shared-spectrum-channel-access",
+   "title": "Shared Spectrum Channel Access",
+   "summary": "RRM and test requirements for NR operation with clear channel assessment.",
+   "clauses": [
+    "4.2A.2",
+    "5.1A.2",
+    "6.1B.1",
+    "9.2A.2",
+    "9.2A.3",
+    "9.2A.4",
+    "9.2A.5",
+    "9.2A.6",
+    "9.2A.7",
+    "9.3A.2",
+    "9.3A.3",
+    "9.3A.4",
+    "9.3A.5",
+    "9.3A.6",
+    "9.3A.8",
+    "9.3A.9"
+   ],
+   "related": [
+    "shared-spectrum-channel-access-clause-a-11",
+    "shared-spectrum-channel-access-clause-a-11-2-1",
+    "shared-spectrum-channel-access-clause-a-11-2-2",
+    "shared-spectrum-channel-access-clause-a-11-3",
+    "shared-spectrum-channel-access-clause-a-11-5",
+    "shared-spectrum-channel-access-clause-a-11-6",
+    "shared-spectrum-channel-access-clause-a-12",
+    "shared-spectrum-channel-access-clause-a-13-2",
+    "shared-spectrum-channel-access-clause-a-13-4"
+   ]
+  },
+  {
+   "id": "shared-spectrum-channel-access-clause-a-11",
+   "title": "Shared Spectrum Channel Access — NR Standalone Tests with NR PCell under CCA and Other NR Cells in FR1 (A.11)",
+   "summary": "This topic covers shared Spectrum Channel Access material in the listed clauses between A.11 and A.11.1.4.",
+   "clauses": [
+    "A.11",
+    "A.11.1.1",
+    "A.11.1.2",
+    "A.11.1.3",
+    "A.11.1.4"
+   ],
+   "related": [
+    "shared-spectrum-channel-access"
+   ]
+  },
+  {
+   "id": "shared-spectrum-channel-access-clause-a-11-2-1",
+   "title": "Shared Spectrum Channel Access — Handover (A.11.2.1)",
+   "summary": "This topic covers shared Spectrum Channel Access material in the listed clauses between A.11.2.1.1 and A.11.2.1.9.",
+   "clauses": [
+    "A.11.2.1.1",
+    "A.11.2.1.2",
+    "A.11.2.1.3",
+    "A.11.2.1.4",
+    "A.11.2.1.5",
+    "A.11.2.1.6",
+    "A.11.2.1.7",
+    "A.11.2.1.8",
+    "A.11.2.1.9"
+   ],
+   "related": [
+    "shared-spectrum-channel-access"
+   ]
+  },
+  {
+   "id": "shared-spectrum-channel-access-clause-a-11-2-2",
+   "title": "Shared Spectrum Channel Access — RRC connection mobility control (A.11.2.2)",
+   "summary": "This topic covers shared Spectrum Channel Access material in the listed clauses between A.11.2.2.1 and A.11.2.2.3.",
+   "clauses": [
+    "A.11.2.2.1",
+    "A.11.2.2.2",
+    "A.11.2.2.3"
+   ],
+   "related": [
+    "shared-spectrum-channel-access"
+   ]
+  },
+  {
+   "id": "shared-spectrum-channel-access-clause-a-11-3",
+   "title": "Shared Spectrum Channel Access — Timing (A.11.3)",
+   "summary": "This topic covers shared Spectrum Channel Access material in the listed clauses between A.11.3 and A.11.4.5.",
+   "clauses": [
+    "A.11.3",
+    "A.11.4.1",
+    "A.11.4.3",
+    "A.11.4.4",
+    "A.11.4.5"
+   ],
+   "related": [
+    "shared-spectrum-channel-access"
+   ]
+  },
+  {
+   "id": "shared-spectrum-channel-access-clause-a-11-5",
+   "title": "Shared Spectrum Channel Access — Measurement procedure (A.11.5)",
+   "summary": "This topic covers shared Spectrum Channel Access material in the listed clauses between A.11.5.1 and A.11.5.4.",
+   "clauses": [
+    "A.11.5.1",
+    "A.11.5.2.3",
+    "A.11.5.2.4",
+    "A.11.5.2.5",
+    "A.11.5.2.6",
+    "A.11.5.2.7",
+    "A.11.5.2.8",
+    "A.11.5.2.9",
+    "A.11.5.2.10",
+    "A.11.5.3",
+    "A.11.5.4"
+   ],
+   "related": [
+    "shared-spectrum-channel-access"
+   ]
+  },
+  {
+   "id": "shared-spectrum-channel-access-clause-a-11-6",
+   "title": "Shared Spectrum Channel Access — Measurement performance (A.11.6)",
+   "summary": "This topic covers shared Spectrum Channel Access material in the listed clauses between A.11.6.1 and A.11.6.6.",
+   "clauses": [
+    "A.11.6.1",
+    "A.11.6.2",
+    "A.11.6.3",
+    "A.11.6.4",
+    "A.11.6.5",
+    "A.11.6.6"
+   ],
+   "related": [
+    "shared-spectrum-channel-access"
+   ]
+  },
+  {
+   "id": "shared-spectrum-channel-access-clause-a-12",
+   "title": "Shared Spectrum Channel Access — E-UTRA Standalone Tests with at Least One NR Cell under CCA (A.12)",
+   "summary": "This topic covers shared Spectrum Channel Access material in the listed clauses between A.12.1 and A.12.5.",
+   "clauses": [
+    "A.12.1",
+    "A.12.2",
+    "A.12.4.1",
+    "A.12.4.2.1",
+    "A.12.4.2.2",
+    "A.12.4.2.3",
+    "A.12.4.2.4",
+    "A.12.5"
+   ],
+   "related": [
+    "shared-spectrum-channel-access"
+   ]
+  },
+  {
+   "id": "shared-spectrum-channel-access-clause-a-13-2",
+   "title": "Shared Spectrum Channel Access — Signalling characteristics (A.13.2)",
+   "summary": "This topic covers shared Spectrum Channel Access material in the listed clauses between A.13.2 and A.13.3.3.",
+   "clauses": [
+    "A.13.2",
+    "A.13.3.1.1",
+    "A.13.3.1.2",
+    "A.13.3.1.3",
+    "A.13.3.1.4",
+    "A.13.3.2.3",
+    "A.13.3.2.4",
+    "A.13.3.2.5",
+    "A.13.3.2.6",
+    "A.13.3.3"
+   ],
+   "related": [
+    "shared-spectrum-channel-access"
+   ]
+  },
+  {
+   "id": "shared-spectrum-channel-access-clause-a-13-4",
+   "title": "Shared Spectrum Channel Access — Measurement performance (A.13.4)",
+   "summary": "This topic covers shared Spectrum Channel Access material in the listed clauses between A.13.4.1 and A.13.4.6.",
+   "clauses": [
+    "A.13.4.1",
+    "A.13.4.2",
+    "A.13.4.3",
+    "A.13.4.4",
+    "A.13.4.5",
+    "A.13.4.6"
+   ],
+   "related": [
+    "shared-spectrum-channel-access"
+   ]
+  },
+  {
+   "id": "nr-rrm-test-methods",
+   "title": "NR RRM Test Methods",
+   "summary": "NR RRM test tolerances, band groupings, conditions and statistical methods.",
+   "clauses": [
+    "3.4",
+    "3.5.2",
+    "3.5.3",
+    "3.6",
+    "3.6.1",
+    "3.6.2",
+    "3.6.3",
+    "3.6.4",
+    "3.6.5",
+    "3.6.6",
+    "3.6.7",
+    "3.6.8",
+    "3.6.9",
+    "3.6.10",
+    "3.6.13",
+    "3.6.14",
+    "3.6.15",
+    "3.6.17",
+    "3.6.18",
+    "3.6.19",
+    "3.6.21",
+    "3.6.23"
+   ],
+   "related": [
+    "nr-rrm-test-methods-clause-a-1",
+    "nr-rrm-test-methods-clause-a-3-1",
+    "nr-rrm-test-methods-clause-a-3-10",
+    "nr-rrm-test-methods-clause-a-3-20a"
+   ]
+  },
+  {
+   "id": "nr-rrm-test-methods-clause-a-1",
+   "title": "NR RRM Test Methods — Purpose of annex (A.1)",
+   "summary": "This topic covers nR RRM Test Methods material in the listed clauses between A.1 and A.2.1.",
+   "clauses": [
+    "A.1",
+    "A.2",
+    "A.2.1"
+   ],
+   "related": [
+    "nr-rrm-test-methods"
+   ]
+  },
+  {
+   "id": "nr-rrm-test-methods-clause-a-3-1",
+   "title": "NR RRM Test Methods — Reference measurement channels (A.3.1)",
+   "summary": "This topic covers nR RRM Test Methods material in the listed clauses between A.3.1 and A.3.9.",
+   "clauses": [
+    "A.3.1",
+    "A.3.1A",
+    "A.3.3",
+    "A.3.4",
+    "A.3.5",
+    "A.3.6",
+    "A.3.6A",
+    "A.3.7",
+    "A.3.7A",
+    "A.3.7B",
+    "A.3.7C",
+    "A.3.7D",
+    "A.3.8",
+    "A.3.8A",
+    "A.3.9"
+   ],
+   "related": [
+    "nr-rrm-test-methods"
+   ]
+  },
+  {
+   "id": "nr-rrm-test-methods-clause-a-3-10",
+   "title": "NR RRM Test Methods — SSB Configurations (A.3.10)",
+   "summary": "This topic covers nR RRM Test Methods material in the listed clauses between A.3.10.1 and A.3.20.",
+   "clauses": [
+    "A.3.10.1",
+    "A.3.10.2",
+    "A.3.10A",
+    "A.3.11",
+    "A.3.12",
+    "A.3.13",
+    "A.3.13B",
+    "A.3.14",
+    "A.3.15",
+    "A.3.15C",
+    "A.3.16",
+    "A.3.16A",
+    "A.3.17",
+    "A.3.18",
+    "A.3.19",
+    "A.3.20"
+   ],
+   "related": [
+    "nr-rrm-test-methods"
+   ]
+  },
+  {
+   "id": "nr-rrm-test-methods-clause-a-3-20a",
+   "title": "NR RRM Test Methods — MsgA configurations under CCA (A.3.20A)",
+   "summary": "This topic covers nR RRM Test Methods material in the listed clauses between A.3.20A and A.3.43.",
+   "clauses": [
+    "A.3.20A",
+    "A.3.21",
+    "A.3.21A",
+    "A.3.22",
+    "A.3.23",
+    "A.3.24",
+    "A.3.25",
+    "A.3.26",
+    "A.3.28",
+    "A.3.29",
+    "A.3.30",
+    "A.3.31",
+    "A.3.32",
+    "A.3.33",
+    "A.3.34",
+    "A.3.37",
+    "A.3.38",
+    "A.3.40",
+    "A.3.41",
+    "A.3.42",
+    "A.3.43"
+   ],
+   "related": [
+    "nr-rrm-test-methods"
+   ]
+  },
+  {
+   "id": "nr-rrm-timing",
+   "title": "NR RRM Timing",
+   "summary": "This topic covers the material in clause 7 on timing.",
+   "clauses": [
+    "7.1.2",
+    "7.2.2",
+    "7.3.2",
+    "7.4.1",
+    "7.4.2",
+    "7.5.2",
+    "7.5.3",
+    "7.5.4",
+    "7.5.5",
+    "7.5.6",
+    "7.5.7",
+    "7.6.2",
+    "7.6.3",
+    "7.6.4",
+    "7.6.5",
+    "7.6.6",
+    "7.6.7",
+    "7.6.8",
+    "7.7.1",
+    "7.9.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-rrm-signalling-characteristics",
+   "title": "NR RRM Signalling characteristics",
+   "summary": "This topic covers the material in clause 8 on signalling characteristics.",
+   "clauses": [
+    "8.2.1.2.1",
+    "8.2.1.2.2",
+    "8.2.1.2.3",
+    "8.2.1.2.4",
+    "8.2.1.2.5",
+    "8.2.1.2.6",
+    "8.2.1.2.7",
+    "8.2.1.2.8",
+    "8.2.1.2.9",
+    "8.2.1.2.10",
+    "8.2.1.2.11",
+    "8.2.1.2.12",
+    "8.2.1.2.13",
+    "8.2.1.2.14",
+    "8.2.1.2.15",
+    "8.2.1.2.16",
+    "8.2.1.2.17",
+    "8.2.1.2.18",
+    "8.2.1.2.19",
+    "8.2.1.2.20",
+    "8.2.1.2.21",
+    "8.2.2.2.1",
+    "8.2.2.2.2",
+    "8.2.2.2.3",
+    "8.2.2.2.4",
+    "8.2.2.2.5",
+    "8.2.2.2.6",
+    "8.2.2.2.7",
+    "8.2.2.2.8",
+    "8.2.2.2.9",
+    "8.2.2.2.10",
+    "8.2.2.2.10A",
+    "8.2.2.2.10B",
+    "8.2.2.2.10C",
+    "8.2.2.2.10D",
+    "8.2.2.2.10E",
+    "8.2.2.2.11",
+    "8.2.2.2.12",
+    "8.2.2.2.13",
+    "8.2.2.2.14",
+    "8.2.2.2.15",
+    "8.2.2.2.16",
+    "8.2.2.2.17",
+    "8.2.2.2.18",
+    "8.2.2.2.19",
+    "8.2.2.2.21",
+    "8.2.2.2.22",
+    "8.2.3"
+   ],
+   "related": [
+    "nr-rrm-signalling-characteristics-clause-8-2-4",
+    "nr-rrm-signalling-characteristics-clause-8-4",
+    "on-demand-ssb-and-scell-activation"
+   ]
+  },
+  {
+   "id": "nr-rrm-signalling-characteristics-clause-8-2-4",
+   "title": "NR RRM Signalling characteristics — NR-DC: Interruptions (8.2.4)",
+   "summary": "This topic covers nR-DC: Interruptions in clause 8.2.4.",
+   "clauses": [
+    "8.2.4"
+   ],
+   "related": [
+    "nr-rrm-signalling-characteristics"
+   ]
+  },
+  {
+   "id": "nr-rrm-signalling-characteristics-clause-8-4",
+   "title": "NR RRM Signalling characteristics — UE UL carrier RRC reconfiguration delay (8.4)",
+   "summary": "This topic covers nR RRM Signalling characteristics material in the listed clauses between 8.4.2 and 8.19.5.",
+   "clauses": [
+    "8.4.2",
+    "8.4.3",
+    "8.10A.2",
+    "8.10A.3",
+    "8.10A.4",
+    "8.10A.5",
+    "8.10A.6",
+    "8.19.2",
+    "8.19.3",
+    "8.19.4",
+    "8.19.5"
+   ],
+   "related": [
+    "nr-rrm-signalling-characteristics"
+   ]
+  },
+  {
+   "id": "nr-rrm-measurement-procedure",
+   "title": "NR RRM Measurement Procedure",
+   "summary": "This topic covers the material in clause 9 on measurement Procedure.",
+   "clauses": [
+    "9.1.2",
+    "9.1.3",
+    "9.1.3A",
+    "9.1.4",
+    "9.1.5",
+    "9.1.5.1",
+    "9.1.5.2",
+    "9.1.5.3",
+    "9.1.5.4",
+    "9.1.6"
+   ],
+   "related": [
+    "nr-rrm-measurement-procedure-clause-9-1-7",
+    "nr-rrm-measurement-procedure-clause-9-2",
+    "nr-rrm-measurement-procedure-clause-9-3",
+    "nr-rrm-measurement-procedure-clause-9-4",
+    "nr-rrm-measurement-procedure-clause-9-18"
+   ]
+  },
+  {
+   "id": "nr-rrm-measurement-procedure-clause-9-1-7",
+   "title": "NR RRM Measurement Procedure — Pre-configured measurement gap (9.1.7)",
+   "summary": "This topic covers nR RRM Measurement Procedure material in the listed clauses between 9.1.7 and 9.1.14.",
+   "clauses": [
+    "9.1.7",
+    "9.1.8",
+    "9.1.9",
+    "9.1.10",
+    "9.1.11",
+    "9.1.12",
+    "9.1.13",
+    "9.1.14"
+   ],
+   "related": [
+    "nr-rrm-measurement-procedure"
+   ]
+  },
+  {
+   "id": "nr-rrm-measurement-procedure-clause-9-2",
+   "title": "NR RRM Measurement Procedure — NR intra-frequency measurements (9.2)",
+   "summary": "This topic covers nR RRM Measurement Procedure material in the listed clauses between 9.2.2 and 9.2.7.",
+   "clauses": [
+    "9.2.2",
+    "9.2.3",
+    "9.2.4",
+    "9.2.5.1",
+    "9.2.5.2",
+    "9.2.5.3",
+    "9.2.5.4",
+    "9.2.6",
+    "9.2.7"
+   ],
+   "related": [
+    "nr-rrm-measurement-procedure"
+   ]
+  },
+  {
+   "id": "nr-rrm-measurement-procedure-clause-9-3",
+   "title": "NR RRM Measurement Procedure — NR inter-frequency measurements (9.3)",
+   "summary": "This topic covers nR RRM Measurement Procedure material in the listed clauses between 9.3.2 and 9.3.10.",
+   "clauses": [
+    "9.3.2",
+    "9.3.3",
+    "9.3.4",
+    "9.3.5",
+    "9.3.6",
+    "9.3.8",
+    "9.3.9",
+    "9.3.10"
+   ],
+   "related": [
+    "nr-rrm-measurement-procedure"
+   ]
+  },
+  {
+   "id": "nr-rrm-measurement-procedure-clause-9-4",
+   "title": "NR RRM Measurement Procedure — Inter-RAT measurements (9.4)",
+   "summary": "This topic covers nR RRM Measurement Procedure material in the listed clauses between 9.4.2 and 9.12.8.",
+   "clauses": [
+    "9.4.2",
+    "9.4.3",
+    "9.4.4",
+    "9.4.5",
+    "9.4.6",
+    "9.4.7",
+    "9.4.8",
+    "9.5A.2",
+    "9.5A.3",
+    "9.5A.4",
+    "9.5A.5",
+    "9.5A.6",
+    "9.7.2",
+    "9.7.3",
+    "9.7.4",
+    "9.10.2",
+    "9.10.3",
+    "9.11.2",
+    "9.11.3",
+    "9.12.2",
+    "9.12.3",
+    "9.12.4",
+    "9.12.5",
+    "9.12.6",
+    "9.12.7",
+    "9.12.8"
+   ],
+   "related": [
+    "nr-rrm-measurement-procedure"
+   ]
+  },
+  {
+   "id": "nr-rrm-measurement-procedure-clause-9-18",
+   "title": "NR RRM Measurement Procedure — L1 Cross Link Interference measurements (9.18)",
+   "summary": "This topic covers nR RRM Measurement Procedure material in the listed clauses between 9.18.2 and 9.18.3.",
+   "clauses": [
+    "9.18.2",
+    "9.18.3"
+   ],
+   "related": [
+    "nr-rrm-measurement-procedure"
+   ]
+  },
+  {
+   "id": "nr-rrm-measurement-performance-requirements",
+   "title": "NR RRM Measurement Performance requirements",
+   "summary": "This topic covers the material in clause 10 on measurement Performance requirements.",
+   "clauses": [
+    "10.1.2",
+    "10.1.2B",
+    "10.1.2C",
+    "10.1.3",
+    "10.1.3B",
+    "10.1.3C",
+    "10.1.4",
+    "10.1.4B",
+    "10.1.4C",
+    "10.1.5",
+    "10.1.5B",
+    "10.1.5C",
+    "10.1.6",
+    "10.1.7",
+    "10.1.7B",
+    "10.1.7C",
+    "10.1.8",
+    "10.1.8B",
+    "10.1.8C",
+    "10.1.9",
+    "10.1.9B",
+    "10.1.9C",
+    "10.1.10",
+    "10.1.10B",
+    "10.1.10C",
+    "10.1.11",
+    "10.1.12",
+    "10.1.12C",
+    "10.1.13",
+    "10.1.13C",
+    "10.1.14",
+    "10.1.14C",
+    "10.1.15",
+    "10.1.15C",
+    "10.1.16",
+    "10.1.17",
+    "10.1.18"
+   ],
+   "related": [
+    "nr-rrm-measurement-performance-requirements-clause-10-1-19",
+    "nr-rrm-measurement-performance-requirements-clause-10-1-25",
+    "nr-rrm-measurement-performance-requirements-clause-10-1-32",
+    "nr-rrm-measurement-performance-requirements-clause-10-2"
+   ]
+  },
+  {
+   "id": "nr-rrm-measurement-performance-requirements-clause-10-1-19",
+   "title": "NR RRM Measurement Performance requirements — L1-RSRP accuracy requirements for FR1 (10.1.19)",
+   "summary": "This topic covers nR RRM Measurement Performance requirements material in the listed clauses between 10.1.19 and 10.1.24A.",
+   "clauses": [
+    "10.1.19",
+    "10.1.19C",
+    "10.1.20",
+    "10.1.20C",
+    "10.1.20D",
+    "10.1.21",
+    "10.1.22",
+    "10.1.23",
+    "10.1.23A",
+    "10.1.24",
+    "10.1.24A"
+   ],
+   "related": [
+    "nr-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "nr-rrm-measurement-performance-requirements-clause-10-1-25",
+   "title": "NR RRM Measurement Performance requirements — UE Rx-Tx Time Difference Measurements (10.1.25)",
+   "summary": "This topic covers nR RRM Measurement Performance requirements material in the listed clauses between 10.1.25.2 and 10.1.31.",
+   "clauses": [
+    "10.1.25.2",
+    "10.1.25.3",
+    "10.1.25A",
+    "10.1.25C",
+    "10.1.26",
+    "10.1.27",
+    "10.1.28",
+    "10.1.29",
+    "10.1.30",
+    "10.1.31"
+   ],
+   "related": [
+    "nr-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "nr-rrm-measurement-performance-requirements-clause-10-1-32",
+   "title": "NR RRM Measurement Performance requirements — Inter-frequency SINR accuracy requirements under CCA (10.1.32)",
+   "summary": "This topic covers nR RRM Measurement Performance requirements material in the listed clauses between 10.1.32 and 10.1.48.",
+   "clauses": [
+    "10.1.32",
+    "10.1.33",
+    "10.1.34",
+    "10.1.35",
+    "10.1.36",
+    "10.1.37",
+    "10.1.38",
+    "10.1.38A",
+    "10.1.39",
+    "10.1.41",
+    "10.1.42",
+    "10.1.43",
+    "10.1.44",
+    "10.1.45",
+    "10.1.46",
+    "10.1.47",
+    "10.1.48"
+   ],
+   "related": [
+    "nr-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "nr-rrm-measurement-performance-requirements-clause-10-2",
+   "title": "NR RRM Measurement Performance requirements — E-UTRAN measurements (10.2)",
+   "summary": "This topic covers nR RRM Measurement Performance requirements material in the listed clauses between 10.2.2 and 10.3.2.",
+   "clauses": [
+    "10.2.2",
+    "10.2.3",
+    "10.2.4",
+    "10.2.5",
+    "10.2.6",
+    "10.2.7",
+    "10.3",
+    "10.3.1",
+    "10.3.2"
+   ],
+   "related": [
+    "nr-rrm-measurement-performance-requirements"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1",
+   "summary": "This topic covers the material in clause A.6 on nR standalone tests with all NR cells in FR1.",
+   "clauses": [
+    "A.6.1.1.1",
+    "A.6.1.1.2",
+    "A.6.1.1.3",
+    "A.6.1.1.4",
+    "A.6.1.1.5",
+    "A.6.1.1.6",
+    "A.6.1.1.8",
+    "A.6.1.1.9",
+    "A.6.1.1.10",
+    "A.6.1.1.11",
+    "A.6.1.2.1",
+    "A.6.1.2.2",
+    "A.6.1.2.3",
+    "A.6.1.2.4",
+    "A.6.1.2.5",
+    "A.6.1.1.7"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-2",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-3-1-1",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-3-1-14",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-3-2",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-3-3",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-4",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-1",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-2",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-3-1",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-3-14",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-3-26",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-4",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-6",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-7c",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-1",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-2",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-4",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-8",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-12",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-15",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-22",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-32",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-7",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-7-8",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-7-14",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-8",
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-9"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-2",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — SA: RRC_INACTIVE state mobility (A.6.2)",
+   "summary": "This topic covers sA: RRC_INACTIVE state mobility in clause A.6.2.",
+   "clauses": [
+    "A.6.2"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-3-1-1",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — Intra-frequency handover from FR1 to FR1; known target cell (A.6.3.1.1)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.3.1.1 and A.6.3.1.13.",
+   "clauses": [
+    "A.6.3.1.1",
+    "A.6.3.1.2",
+    "A.6.3.1.3",
+    "A.6.3.1.4",
+    "A.6.3.1.5",
+    "A.6.3.1.6",
+    "A.6.3.1.7",
+    "A.6.3.1.8",
+    "A.6.3.1.9",
+    "A.6.3.1.10",
+    "A.6.3.1.11",
+    "A.6.3.1.12",
+    "A.6.3.1.13"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-3-1-14",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — SA NR - E-UTRAN handover with NR FR1 PSCell addition (A.6.3.1.14)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.3.1.14 and A.6.3.1.19.",
+   "clauses": [
+    "A.6.3.1.14",
+    "A.6.3.1.15",
+    "A.6.3.1.16",
+    "A.6.3.1.17",
+    "A.6.3.1.18",
+    "A.6.3.1.19"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-3-2",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — RRC Connection Mobility Control (A.6.3.2)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.3.2.1 and A.6.3.2.3.",
+   "clauses": [
+    "A.6.3.2.1",
+    "A.6.3.2.2",
+    "A.6.3.2.3"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-3-3",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — Conditional handover (A.6.3.3)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.3.3.1 and A.6.3.6.",
+   "clauses": [
+    "A.6.3.3.1",
+    "A.6.3.3.2",
+    "A.6.3.3.3",
+    "A.6.3.3.4",
+    "A.6.3.3.5",
+    "A.6.3.3.6",
+    "A.6.3.3.7",
+    "A.6.3.6"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-4",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — Timing (A.6.4)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.4.1 and A.6.4.3.",
+   "clauses": [
+    "A.6.4.1",
+    "A.6.4.3"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-1",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — Radio link Monitoring (A.6.5.1)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.5.1 and test-requirements-specified-in-clause-a-6-5-1-4-2-apply-to-this-test-a-6-5-1-17-radio-link-monitoring-out-of-sync-test-for-fr1-pcell-with-lowbandca-switching-r19-configured-with-ssb-based-rlm-rs-in-non-drx-mode.",
+   "clauses": [
+    "A.6.5.1",
+    "A.6.5.1.1",
+    "A.6.5.1.2",
+    "A.6.5.1.3",
+    "A.6.5.1.4",
+    "A.6.5.1.5",
+    "A.6.5.1.6",
+    "A.6.5.1.7",
+    "A.6.5.1.8",
+    "A.6.5.1.9",
+    "A.6.5.1.10",
+    "A.6.5.1.11",
+    "A.6.5.1.12",
+    "A.6.5.1.13",
+    "A.6.5.1.14",
+    "A.6.5.1.15",
+    "A.6.5.1.16",
+    "test-requirements-specified-in-clause-a-6-5-1-4-2-apply-to-this-test-a-6-5-1-17-radio-link-monitoring-out-of-sync-test-for-fr1-pcell-with-lowbandca-switching-r19-configured-with-ssb-based-rlm-rs-in-non-drx-mode"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-2",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — Interruption (A.6.5.2)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.5.2.1 and A.6.5.2.5.",
+   "clauses": [
+    "A.6.5.2.1",
+    "A.6.5.2.1A",
+    "A.6.5.2.2",
+    "A.6.5.2.3",
+    "A.6.5.2.4",
+    "A.6.5.2.5"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-3-1",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 (A.6.5.3.1)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.5.3.1 and A.6.5.3.13.",
+   "clauses": [
+    "A.6.5.3.1",
+    "A.6.5.3.2",
+    "A.6.5.3.3",
+    "A.6.5.3.4",
+    "A.6.5.3.5",
+    "A.6.5.3.6",
+    "A.6.5.3.7",
+    "A.6.5.3.8",
+    "A.6.5.3.9",
+    "A.6.5.3.10",
+    "A.6.5.3.11",
+    "A.6.5.3.12",
+    "A.6.5.3.13"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-3-14",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 (A.6.5.3.14)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.5.3.14 and A.6.5.3.25.",
+   "clauses": [
+    "A.6.5.3.14",
+    "A.6.5.3.15",
+    "A.6.5.3.16",
+    "A.6.5.3.17",
+    "A.6.5.3.18",
+    "A.6.5.3.19",
+    "A.6.5.3.20",
+    "A.6.5.3.21",
+    "A.6.5.3.22",
+    "A.6.5.3.23",
+    "A.6.5.3.24",
+    "A.6.5.3.25"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-3-26",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — EMR based SCell activation of unknown SCell in FR1 (A.6.5.3.26)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.5.3.26 and A.6.5.3.27.",
+   "clauses": [
+    "A.6.5.3.26",
+    "A.6.5.3.27"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-4",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — UE UL carrier RRC reconfiguration Delay (A.6.5.4)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.5.4 and A.6.5.5.9.",
+   "clauses": [
+    "A.6.5.4",
+    "A.6.5.5.1",
+    "A.6.5.5.2",
+    "A.6.5.5.3",
+    "A.6.5.5.4",
+    "A.6.5.5.5",
+    "A.6.5.5.6",
+    "A.6.5.5.7",
+    "A.6.5.5.8",
+    "A.6.5.5.9"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-6",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — Active BWP switch (A.6.5.6)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.5.6.1 and A.6.5.7B.",
+   "clauses": [
+    "A.6.5.6.1",
+    "A.6.5.6.2",
+    "A.6.5.6.3",
+    "A.6.5.6.4",
+    "A.6.5.6.5",
+    "A.6.5.7",
+    "A.6.5.7A",
+    "A.6.5.7B"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-5-7c",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 (A.6.5.7C)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.5.7C and A.6.5.13.",
+   "clauses": [
+    "A.6.5.7C",
+    "A.6.5.7D",
+    "A.6.5.8",
+    "A.6.5.9",
+    "A.6.5.10",
+    "A.6.5.11",
+    "A.6.5.12",
+    "A.6.5.13"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-1",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — Intra-frequency Measurements (A.6.6.1)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.6.1.1 and A.6.6.1.20.",
+   "clauses": [
+    "A.6.6.1.1",
+    "A.6.6.1.2",
+    "A.6.6.1.3",
+    "A.6.6.1.4",
+    "A.6.6.1.5",
+    "A.6.6.1.6",
+    "A.6.6.1.7",
+    "A.6.6.1.8",
+    "A.6.6.1.9",
+    "A.6.6.1.10",
+    "A.6.6.1.11",
+    "A.6.6.1.12",
+    "A.6.6.1.13",
+    "A.6.6.1.14",
+    "A.6.6.1.15",
+    "A.6.6.1.16",
+    "A.6.6.1.17",
+    "A.6.6.1.18",
+    "A.6.6.1.19",
+    "A.6.6.1.20"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-2",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — Inter-frequency Measurements (A.6.6.2)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.6.2.1 and A.6.6.3.",
+   "clauses": [
+    "A.6.6.2.1",
+    "A.6.6.2.2",
+    "A.6.6.2.5",
+    "A.6.6.2.6",
+    "A.6.6.2.9",
+    "A.6.6.2.10",
+    "A.6.6.2.11",
+    "A.6.6.2.12",
+    "A.6.6.2.13",
+    "A.6.6.2.14",
+    "A.6.6.2.15",
+    "A.6.6.2.16",
+    "A.6.6.2.17",
+    "A.6.6.2.18",
+    "A.6.6.3"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-4",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — L1-RSRP measurement for beam reporting (A.6.6.4)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.6.4.1 and A.6.6.7.",
+   "clauses": [
+    "A.6.6.4.1",
+    "A.6.6.4.2",
+    "A.6.6.4.3",
+    "A.6.6.4.4",
+    "A.6.6.4.5",
+    "A.6.6.4.6",
+    "A.6.6.4.7",
+    "A.6.6.4.8",
+    "A.6.6.4.9",
+    "A.6.6.4.10",
+    "A.6.6.4.11",
+    "A.6.6.4.12",
+    "A.6.6.4.13",
+    "A.6.6.4.14",
+    "A.6.6.4.15",
+    "A.6.6.5",
+    "A.6.6.6",
+    "A.6.6.7"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-8",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — L1-SINR measurement for beam reporting (A.6.6.8)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.6.8 and A.6.6.11.",
+   "clauses": [
+    "A.6.6.8",
+    "A.6.6.9",
+    "A.6.6.10",
+    "A.6.6.11"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-12",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — RSTD measurements (A.6.6.12)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.6.12.1 and A.6.6.14.6.",
+   "clauses": [
+    "A.6.6.12.1",
+    "A.6.6.12.2",
+    "A.6.6.12.3",
+    "A.6.6.12.4",
+    "A.6.6.12.5",
+    "A.6.6.12.6",
+    "A.6.6.13",
+    "A.6.6.14.1",
+    "A.6.6.14.2",
+    "A.6.6.14.3",
+    "A.6.6.14.4",
+    "A.6.6.14.5",
+    "A.6.6.14.6"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-15",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — Idle Mode measurements of inter-RAT DC candidate cells for early reporting (A.6.6.15)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.6.15 and A.6.6.21.",
+   "clauses": [
+    "A.6.6.15",
+    "A.6.6.16",
+    "A.6.6.17",
+    "A.6.6.18.1",
+    "A.6.6.18.2",
+    "A.6.6.18.3",
+    "A.6.6.18.4",
+    "A.6.6.19",
+    "A.6.6.20",
+    "A.6.6.21"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-22",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — SA event triggered reporting tests for concurrent measurement gaps with Pre-MG (A.6.6.22)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.6.22 and A.6.6.31.",
+   "clauses": [
+    "A.6.6.22",
+    "A.6.6.23",
+    "A.6.6.24",
+    "A.6.6.25",
+    "A.6.6.29",
+    "A.6.6.30",
+    "A.6.6.31"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-6-32",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — L1 CLI measurements (A.6.6.32)",
+   "summary": "This topic covers l1 CLI measurements in clause A.6.6.32.",
+   "clauses": [
+    "A.6.6.32"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-7",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — Measurement Performance requirements (A.6.7)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.7 and A.6.7.7.",
+   "clauses": [
+    "A.6.7",
+    "A.6.7.1",
+    "A.6.7.2",
+    "A.6.7.3",
+    "A.6.7.4",
+    "A.6.7.5",
+    "A.6.7.6",
+    "A.6.7.7"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-7-8",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — CLI measurements (A.6.7.8)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.7.8 and A.6.7.13.",
+   "clauses": [
+    "A.6.7.8",
+    "A.6.7.9",
+    "A.6.7.10",
+    "A.6.7.11",
+    "A.6.7.12",
+    "A.6.7.13"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-7-14",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — PRS-RSRP measurements (A.6.7.14)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.7.14 and A.6.7.21.",
+   "clauses": [
+    "A.6.7.14",
+    "A.6.7.15",
+    "A.6.7.16",
+    "A.6.7.18",
+    "A.6.7.19",
+    "A.6.7.20",
+    "A.6.7.21"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-8",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — Measurement procedure in RRC_INACTIVE (A.6.8)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.8.1 and A.6.8.6.",
+   "clauses": [
+    "A.6.8.1",
+    "A.6.8.2",
+    "A.6.8.3",
+    "A.6.8.4",
+    "A.6.8.5",
+    "A.6.8.6"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1-clause-a-6-9",
+   "title": "NR RRM NR standalone tests with all NR cells in FR1 — Measurement performance requirements in RRC_INACTIVE (A.6.9)",
+   "summary": "This topic covers nR RRM NR standalone tests with all NR cells in FR1 material in the listed clauses between A.6.9.1 and A.6.11.",
+   "clauses": [
+    "A.6.9.1",
+    "A.6.9.2",
+    "A.6.9.3",
+    "A.6.9.4",
+    "A.6.9.5",
+    "A.6.9.6",
+    "A.6.10",
+    "A.6.11"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-all-nr-cells-in-fr1"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2",
+   "summary": "This topic covers the material in clause A.7 on nR standalone tests with one or more NR cells in FR2.",
+   "clauses": [
+    "A.7.1.1.1",
+    "A.7.1.1.2",
+    "A.7.1.1.3",
+    "A.7.1.1.4",
+    "A.7.1.1.5",
+    "A.7.1.1.6",
+    "A.7.1.1.7",
+    "A.7.1.1.8",
+    "A.7.1.1.9",
+    "A.7.1.1.10",
+    "A.7.2"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-3-1-1",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-3-1-14",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-3-2",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-3-3",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-4",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-5-1",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-5-3-1",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-5-3-15",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-5-5",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-5-6",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-5-8",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-5-18",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-6-1",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-6-2-1",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-6-2-17",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-6-3",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-6-9",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-6-12",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-6-23",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-7",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-7-9",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-8",
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-9"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-3-1-1",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — Inter-frequency handover from FR1 to FR2; unknown target cell (A.7.3.1.1)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.3.1.1 and A.7.3.1.13.",
+   "clauses": [
+    "A.7.3.1.1",
+    "A.7.3.1.2",
+    "A.7.3.1.3",
+    "A.7.3.1.4",
+    "A.7.3.1.5",
+    "A.7.3.1.6",
+    "A.7.3.1.7",
+    "A.7.3.1.8",
+    "A.7.3.1.9",
+    "A.7.3.1.10",
+    "A.7.3.1.11",
+    "A.7.3.1.12",
+    "A.7.3.1.13"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-3-1-14",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — Handover with PSCell from FR1-FR2 NR-DC to FR1-FR1 NR-DC with target PSCell in FR1 (A.7.3.1.14)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.3.1.14 and A.7.3.1.17.",
+   "clauses": [
+    "A.7.3.1.14",
+    "A.7.3.1.15",
+    "A.7.3.1.16",
+    "A.7.3.1.17"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-3-2",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — RRC Connection Mobility Control (A.7.3.2)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.3.2.1.1 and A.7.3.2.3.",
+   "clauses": [
+    "A.7.3.2.1.1",
+    "A.7.3.2.1.2",
+    "A.7.3.2.1.3",
+    "A.7.3.2.1.4",
+    "A.7.3.2.1.5",
+    "A.7.3.2.1.6",
+    "A.7.3.2.1.7",
+    "A.7.3.2.1.8",
+    "A.7.3.2.2",
+    "A.7.3.2.3"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-3-3",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — Conditional Handover (A.7.3.3)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.3.3.1 and A.7.3.3.6.",
+   "clauses": [
+    "A.7.3.3.1",
+    "A.7.3.3.2",
+    "A.7.3.3.3",
+    "A.7.3.3.4",
+    "A.7.3.3.5",
+    "A.7.3.3.6"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-4",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — Timing (A.7.4)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.4.1 and A.7.4.3.",
+   "clauses": [
+    "A.7.4.1",
+    "A.7.4.3"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-5-1",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — Radio link Monitoring (A.7.5.1)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.5.1 and A.7.5.2.",
+   "clauses": [
+    "A.7.5.1",
+    "A.7.5.1.1",
+    "A.7.5.1.2",
+    "A.7.5.1.3",
+    "A.7.5.1.4",
+    "A.7.5.1.5",
+    "A.7.5.1.6",
+    "A.7.5.1.7",
+    "A.7.5.1.8",
+    "A.7.5.1.9",
+    "A.7.5.1.10",
+    "A.7.5.1.11",
+    "A.7.5.1.12",
+    "A.7.5.1.13",
+    "A.7.5.1.14",
+    "A.7.5.2"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-5-3-1",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — SCell Activation and deactivation for SCell in FR2 intra-band in non-DRX (A.7.5.3.1)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.5.3.1 and A.7.5.3.14.",
+   "clauses": [
+    "A.7.5.3.1",
+    "A.7.5.3.2",
+    "A.7.5.3.3",
+    "A.7.5.3.4",
+    "A.7.5.3.5",
+    "A.7.5.3.6",
+    "A.7.5.3.7",
+    "A.7.5.3.8",
+    "A.7.5.3.9",
+    "A.7.5.3.10",
+    "A.7.5.3.11",
+    "A.7.5.3.13",
+    "A.7.5.3.14"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-5-3-15",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 (A.7.5.3.15)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.5.3.15 and A.7.5.3.25.",
+   "clauses": [
+    "A.7.5.3.15",
+    "A.7.5.3.16",
+    "A.7.5.3.17",
+    "A.7.5.3.18",
+    "A.7.5.3.19",
+    "A.7.5.3.20",
+    "A.7.5.3.21",
+    "A.7.5.3.22",
+    "A.7.5.3.23",
+    "A.7.5.3.24",
+    "A.7.5.3.25"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-5-5",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — Beam Failure Detection and Link recovery procedures (A.7.5.5)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.5.5.1 and A.7.5.5.15.",
+   "clauses": [
+    "A.7.5.5.1",
+    "A.7.5.5.2",
+    "A.7.5.5.3",
+    "A.7.5.5.4",
+    "A.7.5.5.5",
+    "A.7.5.5.6",
+    "A.7.5.5.7",
+    "A.7.5.5.8",
+    "A.7.5.5.9",
+    "A.7.5.5.10",
+    "A.7.5.5.11",
+    "A.7.5.5.12",
+    "A.7.5.5.13",
+    "A.7.5.5.14",
+    "A.7.5.5.15"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-5-6",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — Active BWP switch (A.7.5.6)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.5.6.1 and A.7.5.7.",
+   "clauses": [
+    "A.7.5.6.1",
+    "A.7.5.6.2",
+    "A.7.5.6.3",
+    "A.7.5.6.4",
+    "A.7.5.6.5",
+    "A.7.5.7"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-5-8",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — Active TCI state switch delay (A.7.5.8)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.5.8 and A.7.5.17.",
+   "clauses": [
+    "A.7.5.8",
+    "A.7.5.9",
+    "A.7.5.10",
+    "A.7.5.11",
+    "A.7.5.12",
+    "A.7.5.13",
+    "A.7.5.14",
+    "A.7.5.16",
+    "A.7.5.17"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-5-18",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — Subsequent conditional PSCell addition/change (A.7.5.18)",
+   "summary": "This topic covers subsequent conditional PSCell addition/change in clause A.7.5.18.",
+   "clauses": [
+    "A.7.5.18"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-6-1",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — Intra-frequency Measurements (A.7.6.1)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.6.1.1 and A.7.6.1.19.",
+   "clauses": [
+    "A.7.6.1.1",
+    "A.7.6.1.2",
+    "A.7.6.1.3",
+    "A.7.6.1.4",
+    "A.7.6.1.5",
+    "A.7.6.1.6",
+    "A.7.6.1.7",
+    "A.7.6.1.8",
+    "A.7.6.1.9",
+    "A.7.6.1.10",
+    "A.7.6.1.11",
+    "A.7.6.1.12",
+    "A.7.6.1.13",
+    "A.7.6.1.14",
+    "A.7.6.1.15",
+    "A.7.6.1.16",
+    "A.7.6.1.17",
+    "A.7.6.1.18",
+    "A.7.6.1.19"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-6-2-1",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 (A.7.6.2.1)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.6.2.1 and A.7.6.2.16.",
+   "clauses": [
+    "A.7.6.2.1",
+    "A.7.6.2.2",
+    "A.7.6.2.3",
+    "A.7.6.2.4",
+    "A.7.6.2.5",
+    "A.7.6.2.6",
+    "A.7.6.2.7",
+    "A.7.6.2.8",
+    "A.7.6.2.9",
+    "A.7.6.2.10",
+    "A.7.6.2.11",
+    "A.7.6.2.12",
+    "A.7.6.2.13",
+    "A.7.6.2.14",
+    "A.7.6.2.15",
+    "A.7.6.2.16"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-6-2-17",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 (A.7.6.2.17)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.6.2.17 and A.7.6.2.28.",
+   "clauses": [
+    "A.7.6.2.17",
+    "A.7.6.2.18",
+    "A.7.6.2.19",
+    "A.7.6.2.20",
+    "A.7.6.2.21",
+    "A.7.6.2.22",
+    "A.7.6.2.23",
+    "A.7.6.2.24",
+    "A.7.6.2.25",
+    "A.7.6.2.26",
+    "A.7.6.2.27",
+    "A.7.6.2.28"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-6-3",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — L1-RSRP measurement for beam reporting (A.7.6.3)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.6.3.1 and A.7.6.8.",
+   "clauses": [
+    "A.7.6.3.1",
+    "A.7.6.3.2",
+    "A.7.6.3.3",
+    "A.7.6.3.4",
+    "A.7.6.3.5",
+    "A.7.6.3.6",
+    "A.7.6.3.7",
+    "A.7.6.3.8",
+    "A.7.6.3.9",
+    "A.7.6.3.10",
+    "A.7.6.3.11",
+    "A.7.6.3.12",
+    "A.7.6.3.13",
+    "A.7.6.3.14",
+    "A.7.6.3.15",
+    "A.7.6.3.16",
+    "A.7.6.4",
+    "A.7.6.5",
+    "A.7.6.6",
+    "A.7.6.7",
+    "A.7.6.8"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-6-9",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — RSTD measurements (A.7.6.9)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.6.9.1 and A.7.6.11.",
+   "clauses": [
+    "A.7.6.9.1",
+    "A.7.6.9.2",
+    "A.7.6.9.3",
+    "A.7.6.9.4",
+    "A.7.6.9.5",
+    "A.7.6.9.6",
+    "A.7.6.10",
+    "A.7.6.11"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-6-12",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — PRS-RSRPP measurements (A.7.6.12)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.6.12 and A.7.6.19.",
+   "clauses": [
+    "A.7.6.12",
+    "A.7.6.13",
+    "A.7.6.14",
+    "A.7.6.15",
+    "A.7.6.16",
+    "A.7.6.17",
+    "A.7.6.18",
+    "A.7.6.19"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-6-23",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — Idle Mode CA/DC Measurements (A.7.6.23)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.6.23 and A.7.6.27.",
+   "clauses": [
+    "A.7.6.23",
+    "A.7.6.24",
+    "A.7.6.25",
+    "A.7.6.26",
+    "A.7.6.27"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-7",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — Measurement Performance requirements (A.7.7)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.7 and A.7.7.8.",
+   "clauses": [
+    "A.7.7",
+    "A.7.7.1",
+    "A.7.7.2",
+    "A.7.7.3",
+    "A.7.7.4",
+    "A.7.7.5",
+    "A.7.7.6",
+    "A.7.7.7",
+    "A.7.7.8"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-7-9",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — CSI-SINR (A.7.7.9)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.7.9 and A.7.7.19.",
+   "clauses": [
+    "A.7.7.9",
+    "A.7.7.10",
+    "A.7.7.11",
+    "A.7.7.12",
+    "A.7.7.13",
+    "A.7.7.14",
+    "A.7.7.16",
+    "A.7.7.17",
+    "A.7.7.18",
+    "A.7.7.19"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-8",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — Measurement procedure in RRC_INACTIVE (A.7.8)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.8.1 and A.7.8.6.",
+   "clauses": [
+    "A.7.8.1",
+    "A.7.8.2",
+    "A.7.8.3",
+    "A.7.8.4",
+    "A.7.8.5",
+    "A.7.8.6"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-clause-a-7-9",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2 — Measurement performance requirements in RRC_INACTIVE (A.7.9)",
+   "summary": "This topic covers nR RRM NR standalone tests with one or more NR cells in FR2 material in the listed clauses between A.7.9.1 and A.7.11.",
+   "clauses": [
+    "A.7.9.1",
+    "A.7.9.2",
+    "A.7.9.3",
+    "A.7.9.4",
+    "A.7.9.5",
+    "A.7.9.6",
+    "A.7.10",
+    "A.7.11"
+   ],
+   "related": [
+    "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2"
+   ]
+  },
+  {
+   "id": "nr-rrm-e-utra-standalone-tests-for-nr-rrm",
+   "title": "NR RRM E-UTRA standalone tests for NR RRM",
+   "summary": "This topic covers the material in clause A.8 on e-UTRA standalone tests for NR RRM.",
+   "clauses": [
+    "A.8",
+    "A.8.2",
+    "A.8.3"
+   ],
+   "related": [
+    "nr-rrm-e-utra-standalone-tests-for-nr-rrm-clause-a-8-4",
+    "nr-rrm-e-utra-standalone-tests-for-nr-rrm-clause-a-8-5"
+   ]
+  },
+  {
+   "id": "nr-rrm-e-utra-standalone-tests-for-nr-rrm-clause-a-8-4",
+   "title": "NR RRM E-UTRA standalone tests for NR RRM — Measurement procedure (A.8.4)",
+   "summary": "This topic covers nR RRM E-UTRA standalone tests for NR RRM material in the listed clauses between A.8.4.1 and A.8.4.3.",
+   "clauses": [
+    "A.8.4.1",
+    "A.8.4.2.1",
+    "A.8.4.2.2",
+    "A.8.4.2.3",
+    "A.8.4.2.4",
+    "A.8.4.2.5",
+    "A.8.4.2.6",
+    "A.8.4.2.7",
+    "A.8.4.2.8",
+    "A.8.4.2.9",
+    "A.8.4.3"
+   ],
+   "related": [
+    "nr-rrm-e-utra-standalone-tests-for-nr-rrm"
+   ]
+  },
+  {
+   "id": "nr-rrm-e-utra-standalone-tests-for-nr-rrm-clause-a-8-5",
+   "title": "NR RRM E-UTRA standalone tests for NR RRM — Measurement performance (A.8.5)",
+   "summary": "This topic covers nR RRM E-UTRA standalone tests for NR RRM material in the listed clauses between A.8.5.1 and A.8.5.2.3.",
+   "clauses": [
+    "A.8.5.1",
+    "A.8.5.2.1",
+    "A.8.5.2.2",
+    "A.8.5.2.3"
+   ],
+   "related": [
+    "nr-rrm-e-utra-standalone-tests-for-nr-rrm"
+   ]
+  },
+  {
+   "id": "nr-rrm-nr-standalone-tests-with-one-or-more-nr-cells-in-fr2-2",
+   "title": "NR RRM NR standalone tests with one or more NR cells in FR2-2",
+   "summary": "This topic covers the material in clause A.15 on nR standalone tests with one or more NR cells in FR2-2.",
+   "clauses": [
+    "A.15.1.1",
+    "A.15.1.2",
+    "A.15.1.3",
+    "A.15.1.4",
+    "A.15.1.5",
+    "A.15.1.6",
+    "A.15.2.1.1",
+    "A.15.2.1.2",
+    "A.15.2.1.3",
+    "A.15.2.1.4",
+    "A.15.2.1.5",
+    "A.15.3",
+    "A.15.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-rrm-conditions-for-rrm-requirements-applicability-for-operating-bands",
+   "title": "NR RRM Conditions for RRM requirements applicability for operating bands",
+   "summary": "This topic covers the material in clause B on conditions for RRM requirements applicability for operating bands.",
+   "clauses": [
+    "B.1.2",
+    "B.1.2A",
+    "B.1.3",
+    "B.1.3A",
+    "B.2.2",
+    "B.2.3",
+    "B.2.4",
+    "B.2.5",
+    "B.2.7",
+    "B.2.8",
+    "B.2.9",
+    "B.2.10",
+    "B.2.11",
+    "B.2.12",
+    "B.2.13",
+    "B.2.14",
+    "B.3.2",
+    "B.3.3",
+    "B.3.4",
+    "B.4.1",
+    "B.4.2",
+    "B.4.3",
+    "B.4.4",
+    "B.4.5",
+    "B.4.6",
+    "B.4.7",
+    "B.4A.1"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "3.3",
+  "3.5.1",
+  "4.2.1",
+  "4.2A.1",
+  "4.2B.1",
+  "4.2C.1",
+  "4.2D.1",
+  "4.2E.1",
+  "4.3.1",
+  "4.3C.1",
+  "4.3D.1",
+  "4.4.1",
+  "4.5.1",
+  "4.5A.1",
+  "4.6.1",
+  "4.7.1",
+  "4.8.1",
+  "5.1.1",
+  "5.1A.1",
+  "5.1C.1",
+  "5.1D.1",
+  "5.1E.1",
+  "5.2B.1",
+  "5.3.1",
+  "5.3C.1",
+  "5.3D.1",
+  "5.4.1",
+  "5.5.1",
+  "5.5E.1",
+  "5.6.1",
+  "5.6A.1",
+  "5.6B.1",
+  "5.7.1",
+  "5.7B.1",
+  "5.7E.1",
+  "5.8.1",
+  "5.9.1",
+  "6.1A.1",
+  "7.1.1",
+  "7.1A.1",
+  "7.1C.1",
+  "7.1D.1",
+  "7.1E.1",
+  "7.2.1",
+  "7.2A.1",
+  "7.2C.1",
+  "7.2D.1",
+  "7.2E.1",
+  "7.3.1",
+  "7.3A.1",
+  "7.3C.1",
+  "7.3D.1",
+  "7.3E.1",
+  "7.5.1",
+  "7.6.1",
+  "7.6D.1",
+  "8.1.1",
+  "8.1A.1",
+  "8.1B.1",
+  "8.1C.1",
+  "8.1D.1",
+  "8.1E.1",
+  "8.2.1.1",
+  "8.2.2.1",
+  "8.3.1",
+  "8.3A.1",
+  "8.3D.1",
+  "8.4.1",
+  "8.5.1",
+  "8.5A.1",
+  "8.5B.1",
+  "8.5C.1",
+  "8.5D.1",
+  "8.5E.1",
+  "8.6.1",
+  "8.6A.1",
+  "8.6C.1",
+  "8.6D.1",
+  "8.6E.1",
+  "8.8.1",
+  "8.9.1",
+  "8.9A.1",
+  "8.9B.1",
+  "8.9C.1",
+  "8.10.1",
+  "8.10A.1",
+  "8.10B.1",
+  "8.10C.1",
+  "8.10D.2",
+  "8.10E.1",
+  "8.10F.1",
+  "8.11B.1",
+  "8.11D.1",
+  "8.11E.1",
+  "8.12.1",
+  "8.12A.1",
+  "8.13.1",
+  "8.13A.1",
+  "8.13C.1",
+  "8.13D.1",
+  "8.13E.1",
+  "8.14.1",
+  "8.14C.1",
+  "8.14D.1",
+  "8.14E.1",
+  "8.15.1",
+  "8.15D.1",
+  "8.15D.2",
+  "8.16.1",
+  "8.16D.1",
+  "8.17.1",
+  "8.18.1",
+  "8.19.1",
+  "8.19D.1",
+  "8.20.1",
+  "8.21.1",
+  "8.22.1",
+  "8.23.1",
+  "8.24.1",
+  "8.25.1",
+  "9.1.1",
+  "9.1A.1",
+  "9.1C.1",
+  "9.1D.1",
+  "9.1E.1",
+  "9.2.1",
+  "9.2A.1",
+  "9.2B.1",
+  "9.2C.1",
+  "9.2D.1",
+  "9.2E.1",
+  "9.3.1",
+  "9.3A.1",
+  "9.3B.1",
+  "9.3C.1",
+  "9.3D.1",
+  "9.3E.1",
+  "9.4.1",
+  "9.4A.1",
+  "9.5.1",
+  "9.5.4A",
+  "9.5A.1",
+  "9.5B.1",
+  "9.5C.1",
+  "9.5D.1",
+  "9.5E.1",
+  "9.5F.1",
+  "9.6.1",
+  "9.7.1",
+  "9.8.1",
+  "9.8D.1",
+  "9.9.1",
+  "9.9A.1",
+  "9.9C.1",
+  "9.9D.1",
+  "9.9E.1",
+  "9.10.1",
+  "9.10D.1",
+  "9.11.1",
+  "9.11A.1",
+  "9.11D.1",
+  "9.12.1",
+  "9.13.1",
+  "9.14.1",
+  "9.14a.1",
+  "9.15.1",
+  "9.16.1",
+  "9.17.1",
+  "9.18.1",
+  "10.1.1",
+  "10.1.25.1",
+  "10.1A.1",
+  "10.2.1",
+  "10.2A.1",
+  "10.4.1",
+  "10.4A.1",
+  "12.1",
+  "12.2.1",
+  "12.3.1",
+  "12.3A.1",
+  "12.5.1",
+  "12.10.1",
+  "12A.1",
+  "12A.2.1",
+  "12A.3.1",
+  "12A.4.1",
+  "12A.5.1",
+  "12A.6.1",
+  "12A.7.1",
+  "A.3.13A",
+  "A.3.27",
+  "A.13.1",
+  "A.14.5.2.5",
+  "B.1.1",
+  "B.2.1",
+  "B.2.6",
+  "B.3.1"
+ ]
+}

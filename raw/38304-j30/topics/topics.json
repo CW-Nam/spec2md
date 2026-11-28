@@ -1,0 +1,238 @@
+{
+ "spec": "TS 38.304",
+ "version": "19.3.0",
+ "topics": [
+  {
+   "id": "definitions-and-abbreviations",
+   "title": "Definitions and Abbreviations",
+   "summary": "Definitions and abbreviations used in the specification.",
+   "clauses": [
+    "3.1",
+    "3.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "idle-inactive-state-overview",
+   "title": "RRC_IDLE and RRC_INACTIVE State Overview",
+   "summary": "General description of RRC_IDLE and RRC_INACTIVE states, AS/NAS functional division, service types and cell categories.",
+   "clauses": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5"
+   ],
+   "related": [
+    "cell-selection-and-camping-states"
+   ]
+  },
+  {
+   "id": "plmn-and-snpn-selection",
+   "title": "PLMN and SNPN Selection",
+   "summary": "PLMN selection and SNPN selection support in the UE.",
+   "clauses": [
+    "5.1",
+    "5.1.1",
+    "5.1.2"
+   ],
+   "related": [
+    "cell-selection-and-camping-states"
+   ]
+  },
+  {
+   "id": "cell-selection-and-camping-states",
+   "title": "Cell Selection and Camping States",
+   "summary": "Cell selection process, state transitions and camping states in RRC_IDLE and RRC_INACTIVE.",
+   "clauses": [
+    "5.2.1",
+    "5.2.2",
+    "5.2.3",
+    "5.2.5",
+    "5.2.6",
+    "5.2.7",
+    "5.2.8"
+   ],
+   "related": [
+    "cell-reselection-priorities",
+    "cell-reselection-measurement-rules",
+    "cell-reselection-criteria-and-restrictions",
+    "initial-access-and-random-access"
+   ]
+  },
+  {
+   "id": "cell-reselection-priorities",
+   "title": "Cell Reselection Priorities",
+   "summary": "Reselection priorities handling, including slice-based cell reselection priorities.",
+   "clauses": [
+    "5.2.4.1",
+    "5.2.4.11"
+   ],
+   "related": [
+    "cell-reselection-measurement-rules",
+    "cell-reselection-criteria-and-restrictions"
+   ]
+  },
+  {
+   "id": "cell-reselection-measurement-rules",
+   "title": "Cell Reselection Measurement Rules",
+   "summary": "Measurement rules, UE mobility states, relaxed measurement and LP-WUS related measurement relaxation for cell reselection.",
+   "clauses": [
+    "5.2.4.2",
+    "5.2.4.3",
+    "5.2.4.9",
+    "5.2.4.12"
+   ],
+   "related": [
+    "cell-reselection-priorities",
+    "lp-wus-monitoring"
+   ]
+  },
+  {
+   "id": "cell-reselection-criteria-and-restrictions",
+   "title": "Cell Reselection Criteria and Restrictions",
+   "summary": "Reselection criteria, cell restrictions, broadcast parameters, inter-RAT and CAG-related reselection.",
+   "clauses": [
+    "5.2.4.4",
+    "5.2.4.5",
+    "5.2.4.6",
+    "5.2.4.7",
+    "5.2.4.8",
+    "5.2.4.10"
+   ],
+   "related": [
+    "cell-reselection-priorities",
+    "cell-reservations-and-access-restrictions"
+   ]
+  },
+  {
+   "id": "cell-reservations-and-access-restrictions",
+   "title": "Cell Reservations and Access Restrictions",
+   "summary": "Cell status, cell reservations and unified access control.",
+   "clauses": [
+    "5.3.0",
+    "5.3.1",
+    "5.3.2"
+   ],
+   "related": [
+    "cell-reselection-criteria-and-restrictions"
+   ]
+  },
+  {
+   "id": "area-registration",
+   "title": "Tracking Area and RAN Area Registration",
+   "summary": "Tracking Area registration and RAN Area registration.",
+   "clauses": [
+    "5.4",
+    "5.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "broadcast-information-reception",
+   "title": "Reception of Broadcast Information",
+   "summary": "Reception of system information and MBS.",
+   "clauses": [
+    "6.1",
+    "6.2"
+   ],
+   "related": [
+    "initial-access-and-random-access"
+   ]
+  },
+  {
+   "id": "paging-drx",
+   "title": "Paging DRX",
+   "summary": "Discontinuous reception for paging and paging in extended DRX.",
+   "clauses": [
+    "7.1",
+    "7.4"
+   ],
+   "related": [
+    "paging-early-indication",
+    "lp-wus-monitoring",
+    "paging-early-indication-and-low-power-wake-up"
+   ]
+  },
+  {
+   "id": "paging-early-indication",
+   "title": "Paging Early Indication and Subgrouping",
+   "summary": "Paging Early Indication reception and PEI subgrouping.",
+   "clauses": [
+    "7.2.1",
+    "7.3.0",
+    "7.3.1",
+    "7.3.2"
+   ],
+   "related": [
+    "paging-drx",
+    "paging-early-indication-and-low-power-wake-up"
+   ]
+  },
+  {
+   "id": "lp-wus-monitoring",
+   "title": "LP-WUS Monitoring and Subgrouping",
+   "summary": "LP-WUS monitoring conditions and LP-WUS subgrouping.",
+   "clauses": [
+    "7.5.0",
+    "7.5.1",
+    "7.6.0",
+    "7.6.1",
+    "7.6.2"
+   ],
+   "related": [
+    "paging-drx",
+    "cell-reselection-measurement-rules",
+    "paging-early-indication-and-low-power-wake-up"
+   ]
+  },
+  {
+   "id": "sidelink-operation",
+   "title": "Sidelink Operation",
+   "summary": "UE sidelink operation and cell selection and reselection for sidelink.",
+   "clauses": [
+    "8.1",
+    "8.2",
+    "8.2.1"
+   ],
+   "related": [
+    "cell-selection-and-camping-states"
+   ]
+  },
+  {
+   "id": "tracking-reference-signal",
+   "title": "Tracking Reference Signal",
+   "summary": "Tracking reference signal description.",
+   "clauses": [
+    "9"
+   ],
+   "related": []
+  },
+  {
+   "id": "hashed-id-calculation-example",
+   "title": "Hashed ID Calculation Example",
+   "summary": "Example of hashed ID calculation using a 32-bit FCS.",
+   "clauses": [
+    "A"
+   ],
+   "related": []
+  },
+  {
+   "id": "network-slicing",
+   "title": "Network Slicing",
+   "summary": "Slice-based cell reselection priorities in RRC_IDLE and RRC_INACTIVE.",
+   "clauses": [
+    "5.2.4.11"
+   ],
+   "related": [
+    "cell-reselection-priorities",
+    "cell-reselection-criteria-and-restrictions"
+   ]
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2"
+ ]
+}

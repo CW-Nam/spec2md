@@ -1,0 +1,752 @@
+{
+ "spec": "TS 38.101-4",
+ "version": "19.4.0",
+ "topics": [
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation",
+   "summary": "NR carrier aggregation RF requirements and applicable band combinations.",
+   "clauses": [
+    "5.2A",
+    "5.2A.1",
+    "5.2A.2",
+    "5.2A.3",
+    "5.2A.4",
+    "6.2A.1",
+    "6.2A.2",
+    "6.2A.3",
+    "6.2A.4",
+    "7.2A",
+    "7.2A.1",
+    "7.2A.2",
+    "8.2A.1",
+    "8.2A.2",
+    "8.2A.3",
+    "9.2A.1",
+    "9.3A.1",
+    "9.4A.1",
+    "10.2A.1",
+    "10.3A"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation-clause-11",
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-11",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — V2X requirements (11)",
+   "summary": "This topic covers carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation material in the listed clauses between 11.1.2A and 11.1.9A.",
+   "clauses": [
+    "11.1.2A",
+    "11.1.8A",
+    "11.1.9A"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "ue-power-saving",
+   "title": "UE Power Saving",
+   "summary": "NR RF and demodulation requirements for low-power wake-up signaling.",
+   "clauses": [
+    "5.7",
+    "5.7.1",
+    "7.7",
+    "7.7.1",
+    "A.3.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-sidelink-communication",
+   "title": "NR Sidelink Communication",
+   "summary": "NR V2X sidelink RF and performance requirements.",
+   "clauses": [
+    "11",
+    "11.1.1",
+    "11.1.2",
+    "11.1.3",
+    "11.1.4",
+    "11.1.5",
+    "11.1.6",
+    "11.1.7",
+    "11.1.8",
+    "11.1.9"
+   ],
+   "related": []
+  },
+  {
+   "id": "multi-radio-dual-connectivity",
+   "title": "Multi-Radio Dual Connectivity",
+   "summary": "NR dual connectivity RF requirements and applicable band combinations.",
+   "clauses": [
+    "9.2B.1",
+    "9.2B.2",
+    "9.3B.1",
+    "9.3B.2",
+    "9.4B.1",
+    "9.4B.2",
+    "9.4B.3",
+    "9.5B.1",
+    "10.2B.1",
+    "10.2B.2",
+    "10.3B.1",
+    "10.3B.2",
+    "10.4B.1",
+    "10.4B.2"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "air-to-ground-networks",
+   "title": "Air to Ground Networks",
+   "summary": "NR RF requirements for air-to-ground operation.",
+   "clauses": [
+    "5.1.1.12",
+    "5.2.2.1.22",
+    "5.2.2.2.23",
+    "5.2.3.1.21",
+    "5.2.3.2.22"
+   ],
+   "related": []
+  },
+  {
+   "id": "shared-spectrum-channel-access",
+   "title": "Shared Spectrum Channel Access",
+   "summary": "NR RF requirements for shared spectrum channel access.",
+   "clauses": [
+    "5.1.1.9",
+    "5.2.2.2.15",
+    "5.2.3.2.15",
+    "B.5",
+    "B.5.1",
+    "B.5.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-rf-requirements-and-applicability",
+   "title": "NR RF Requirements and Applicability",
+   "summary": "This topic covers the material in clause 4 on general.",
+   "clauses": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4.1",
+    "4.4.2",
+    "4.4.3",
+    "4.4.4",
+    "4.5.1",
+    "4.5.2",
+    "4.5.3",
+    "4.5.4",
+    "4.5.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-demodulation-performance-requirements-conducted-requirements",
+   "title": "NR UE Demodulation performance requirements (Conducted requirements)",
+   "summary": "This topic covers the material in clause 5 on demodulation performance requirements (Conducted requirements).",
+   "clauses": [
+    "5.1.1.1",
+    "5.1.1.2",
+    "5.1.1.3",
+    "5.1.1.4",
+    "5.1.1.5",
+    "5.1.1.6",
+    "5.1.1.7",
+    "5.1.1.8",
+    "5.1.1.10",
+    "5.1.1.11",
+    "5.1.1.13",
+    "5.1.1.14"
+   ],
+   "related": [
+    "nr-ue-demodulation-performance-requirements-conducted-requirements-clause-5-2",
+    "nr-ue-demodulation-performance-requirements-conducted-requirements-clause-5-2-2-1",
+    "nr-ue-demodulation-performance-requirements-conducted-requirements-clause-5-2-2-2",
+    "nr-ue-demodulation-performance-requirements-conducted-requirements-clause-5-2-3-1",
+    "nr-ue-demodulation-performance-requirements-conducted-requirements-clause-5-2-3-2",
+    "nr-ue-demodulation-performance-requirements-conducted-requirements-clause-5-2-4",
+    "nr-ue-demodulation-performance-requirements-conducted-requirements-clause-5-3"
+   ]
+  },
+  {
+   "id": "nr-ue-demodulation-performance-requirements-conducted-requirements-clause-5-2",
+   "title": "NR UE Demodulation performance requirements (Conducted requirements) — PDSCH demodulation requirements (5.2)",
+   "summary": "This topic covers nR UE Demodulation performance requirements (Conducted requirements) material in the listed clauses between 5.2 and 5.2.1.",
+   "clauses": [
+    "5.2",
+    "5.2.1"
+   ],
+   "related": [
+    "nr-ue-demodulation-performance-requirements-conducted-requirements"
+   ]
+  },
+  {
+   "id": "nr-ue-demodulation-performance-requirements-conducted-requirements-clause-5-2-2-1",
+   "title": "NR UE Demodulation performance requirements (Conducted requirements) — FDD (5.2.2.1)",
+   "summary": "This topic covers nR UE Demodulation performance requirements (Conducted requirements) material in the listed clauses between 5.2.2.1.1 and 5.2.2.1.23.",
+   "clauses": [
+    "5.2.2.1.1",
+    "5.2.2.1.2",
+    "5.2.2.1.3",
+    "5.2.2.1.4",
+    "5.2.2.1.5",
+    "5.2.2.1.6",
+    "5.2.2.1.7",
+    "5.2.2.1.8",
+    "5.2.2.1.9",
+    "5.2.2.1.10",
+    "5.2.2.1.11",
+    "5.2.2.1.12",
+    "5.2.2.1.13",
+    "5.2.2.1.14",
+    "5.2.2.1.15",
+    "5.2.2.1.16",
+    "5.2.2.1.17",
+    "5.2.2.1.18",
+    "5.2.2.1.19",
+    "5.2.2.1.20",
+    "5.2.2.1.21",
+    "5.2.2.1.23"
+   ],
+   "related": [
+    "nr-ue-demodulation-performance-requirements-conducted-requirements"
+   ]
+  },
+  {
+   "id": "nr-ue-demodulation-performance-requirements-conducted-requirements-clause-5-2-2-2",
+   "title": "NR UE Demodulation performance requirements (Conducted requirements) — TDD (5.2.2.2)",
+   "summary": "This topic covers nR UE Demodulation performance requirements (Conducted requirements) material in the listed clauses between 5.2.2.2.1 and 5.2.2.2.24.",
+   "clauses": [
+    "5.2.2.2.1",
+    "5.2.2.2.2",
+    "5.2.2.2.3",
+    "5.2.2.2.4",
+    "5.2.2.2.5",
+    "5.2.2.2.6",
+    "5.2.2.2.7",
+    "5.2.2.2.8",
+    "5.2.2.2.9",
+    "5.2.2.2.10",
+    "5.2.2.2.11",
+    "5.2.2.2.12",
+    "5.2.2.2.13",
+    "5.2.2.2.14",
+    "5.2.2.2.16",
+    "5.2.2.2.17",
+    "5.2.2.2.18",
+    "5.2.2.2.19",
+    "5.2.2.2.20",
+    "5.2.2.2.21",
+    "5.2.2.2.22",
+    "5.2.2.2.24"
+   ],
+   "related": [
+    "nr-ue-demodulation-performance-requirements-conducted-requirements"
+   ]
+  },
+  {
+   "id": "nr-ue-demodulation-performance-requirements-conducted-requirements-clause-5-2-3-1",
+   "title": "NR UE Demodulation performance requirements (Conducted requirements) — FDD (5.2.3.1)",
+   "summary": "This topic covers nR UE Demodulation performance requirements (Conducted requirements) material in the listed clauses between 5.2.3.1.1 and 5.2.3.1.20.",
+   "clauses": [
+    "5.2.3.1.1",
+    "5.2.3.1.2",
+    "5.2.3.1.3",
+    "5.2.3.1.4",
+    "5.2.3.1.5",
+    "5.2.3.1.6",
+    "5.2.3.1.7",
+    "5.2.3.1.8",
+    "5.2.3.1.9",
+    "5.2.3.1.10",
+    "5.2.3.1.11",
+    "5.2.3.1.12",
+    "5.2.3.1.13",
+    "5.2.3.1.14",
+    "5.2.3.1.15",
+    "5.2.3.1.16",
+    "5.2.3.1.17",
+    "5.2.3.1.18",
+    "5.2.3.1.19",
+    "5.2.3.1.20"
+   ],
+   "related": [
+    "nr-ue-demodulation-performance-requirements-conducted-requirements"
+   ]
+  },
+  {
+   "id": "nr-ue-demodulation-performance-requirements-conducted-requirements-clause-5-2-3-2",
+   "title": "NR UE Demodulation performance requirements (Conducted requirements) — TDD (5.2.3.2)",
+   "summary": "This topic covers nR UE Demodulation performance requirements (Conducted requirements) material in the listed clauses between 5.2.3.2.1 and 5.2.3.2.21.",
+   "clauses": [
+    "5.2.3.2.1",
+    "5.2.3.2.2",
+    "5.2.3.2.3",
+    "5.2.3.2.4",
+    "5.2.3.2.5",
+    "5.2.3.2.6",
+    "5.2.3.2.7",
+    "5.2.3.2.8",
+    "5.2.3.2.9",
+    "5.2.3.2.10",
+    "5.2.3.2.11",
+    "5.2.3.2.12",
+    "5.2.3.2.13",
+    "5.2.3.2.14",
+    "5.2.3.2.16",
+    "5.2.3.2.17",
+    "5.2.3.2.18",
+    "5.2.3.2.19",
+    "5.2.3.2.20",
+    "5.2.3.2.21"
+   ],
+   "related": [
+    "nr-ue-demodulation-performance-requirements-conducted-requirements"
+   ]
+  },
+  {
+   "id": "nr-ue-demodulation-performance-requirements-conducted-requirements-clause-5-2-4",
+   "title": "NR UE Demodulation performance requirements (Conducted requirements) — 8RX requirements (5.2.4)",
+   "summary": "This topic covers nR UE Demodulation performance requirements (Conducted requirements) material in the listed clauses between 5.2.4 and 5.2.5.",
+   "clauses": [
+    "5.2.4",
+    "5.2.5"
+   ],
+   "related": [
+    "nr-ue-demodulation-performance-requirements-conducted-requirements"
+   ]
+  },
+  {
+   "id": "nr-ue-demodulation-performance-requirements-conducted-requirements-clause-5-3",
+   "title": "NR UE Demodulation performance requirements (Conducted requirements) — PDCCH demodulation requirements (5.3)",
+   "summary": "This topic covers nR UE Demodulation performance requirements (Conducted requirements) material in the listed clauses between 5.3 and 5.6.3.",
+   "clauses": [
+    "5.3",
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.4",
+    "5.4.1",
+    "5.4.2",
+    "5.4.3",
+    "5.5.1",
+    "5.5A.1",
+    "5.6",
+    "5.6.1",
+    "5.6.2",
+    "5.6.3"
+   ],
+   "related": [
+    "nr-ue-demodulation-performance-requirements-conducted-requirements"
+   ]
+  },
+  {
+   "id": "nr-ue-csi-reporting-requirements-conducted-requirements",
+   "title": "NR UE CSI reporting requirements (Conducted requirements)",
+   "summary": "This topic covers the material in clause 6 on cSI reporting requirements (Conducted requirements).",
+   "clauses": [
+    "6.1",
+    "6.1.1",
+    "6.1.2"
+   ],
+   "related": [
+    "nr-ue-csi-reporting-requirements-conducted-requirements-clause-6-2",
+    "nr-ue-csi-reporting-requirements-conducted-requirements-clause-6-2-3",
+    "nr-ue-csi-reporting-requirements-conducted-requirements-clause-6-3",
+    "nr-ue-csi-reporting-requirements-conducted-requirements-clause-6-3-3",
+    "nr-ue-csi-reporting-requirements-conducted-requirements-clause-6-4"
+   ]
+  },
+  {
+   "id": "nr-ue-csi-reporting-requirements-conducted-requirements-clause-6-2",
+   "title": "NR UE CSI reporting requirements (Conducted requirements) — Reporting of Channel Quality Indicator (CQI) (6.2)",
+   "summary": "This topic covers nR UE CSI reporting requirements (Conducted requirements) material in the listed clauses between 6.2 and 6.2.2.2.2.",
+   "clauses": [
+    "6.2",
+    "6.2.1",
+    "6.2.2",
+    "6.2.2.1.1",
+    "6.2.2.1.2",
+    "6.2.2.2.1",
+    "6.2.2.2.2"
+   ],
+   "related": [
+    "nr-ue-csi-reporting-requirements-conducted-requirements"
+   ]
+  },
+  {
+   "id": "nr-ue-csi-reporting-requirements-conducted-requirements-clause-6-2-3",
+   "title": "NR UE CSI reporting requirements (Conducted requirements) — 4RX requirements (6.2.3)",
+   "summary": "This topic covers nR UE CSI reporting requirements (Conducted requirements) material in the listed clauses between 6.2.3 and 6.2.5.",
+   "clauses": [
+    "6.2.3",
+    "6.2.3.1",
+    "6.2.3.2",
+    "6.2.4",
+    "6.2.5"
+   ],
+   "related": [
+    "nr-ue-csi-reporting-requirements-conducted-requirements"
+   ]
+  },
+  {
+   "id": "nr-ue-csi-reporting-requirements-conducted-requirements-clause-6-3",
+   "title": "NR UE CSI reporting requirements (Conducted requirements) — Reporting of Precoding Matrix Indicator (PMI) (6.3)",
+   "summary": "This topic covers nR UE CSI reporting requirements (Conducted requirements) material in the listed clauses between 6.3 and 6.3.2.2.12.",
+   "clauses": [
+    "6.3",
+    "6.3.1",
+    "6.3.2.1.1",
+    "6.3.2.1.2",
+    "6.3.2.1.3",
+    "6.3.2.1.4",
+    "6.3.2.1.5",
+    "6.3.2.1.6",
+    "6.3.2.1.7",
+    "6.3.2.1.8",
+    "6.3.2.1.9",
+    "6.3.2.1.10",
+    "6.3.2.1.11",
+    "6.3.2.1.12",
+    "6.3.2.1.13",
+    "6.3.2.2.1",
+    "6.3.2.2.2",
+    "6.3.2.2.3",
+    "6.3.2.2.4",
+    "6.3.2.2.5",
+    "6.3.2.2.6",
+    "6.3.2.2.7",
+    "6.3.2.2.8",
+    "6.3.2.2.9",
+    "6.3.2.2.10",
+    "6.3.2.2.11",
+    "6.3.2.2.12"
+   ],
+   "related": [
+    "nr-ue-csi-reporting-requirements-conducted-requirements"
+   ]
+  },
+  {
+   "id": "nr-ue-csi-reporting-requirements-conducted-requirements-clause-6-3-3",
+   "title": "NR UE CSI reporting requirements (Conducted requirements) — 4RX requirements (6.3.3)",
+   "summary": "This topic covers nR UE CSI reporting requirements (Conducted requirements) material in the listed clauses between 6.3.3.1.1 and 6.3.3.2.11.",
+   "clauses": [
+    "6.3.3.1.1",
+    "6.3.3.1.2",
+    "6.3.3.1.3",
+    "6.3.3.1.4",
+    "6.3.3.1.5",
+    "6.3.3.1.6",
+    "6.3.3.1.7",
+    "6.3.3.1.8",
+    "6.3.3.1.9",
+    "6.3.3.1.10",
+    "6.3.3.1.11",
+    "6.3.3.2.1",
+    "6.3.3.2.2",
+    "6.3.3.2.3",
+    "6.3.3.2.4",
+    "6.3.3.2.5",
+    "6.3.3.2.6",
+    "6.3.3.2.7",
+    "6.3.3.2.8",
+    "6.3.3.2.9",
+    "6.3.3.2.10",
+    "6.3.3.2.11"
+   ],
+   "related": [
+    "nr-ue-csi-reporting-requirements-conducted-requirements"
+   ]
+  },
+  {
+   "id": "nr-ue-csi-reporting-requirements-conducted-requirements-clause-6-4",
+   "title": "NR UE CSI reporting requirements (Conducted requirements) — Reporting of Rank Indicator (RI) (6.4)",
+   "summary": "This topic covers nR UE CSI reporting requirements (Conducted requirements) material in the listed clauses between 6.4 and 6.4.3.",
+   "clauses": [
+    "6.4",
+    "6.4.1",
+    "6.4.2",
+    "6.4.3"
+   ],
+   "related": [
+    "nr-ue-csi-reporting-requirements-conducted-requirements"
+   ]
+  },
+  {
+   "id": "nr-ue-demodulation-performance-requirements-radiated-requirements",
+   "title": "NR UE Demodulation performance requirements (Radiated requirements)",
+   "summary": "This topic covers the material in clause 7 on demodulation performance requirements (Radiated requirements).",
+   "clauses": [
+    "7.1.1",
+    "7.2",
+    "7.2.1",
+    "7.2.2.1",
+    "7.2.2.2.1",
+    "7.2.2.2.2",
+    "7.2.2.2.3",
+    "7.2.2.2.4",
+    "7.2.2.2.5",
+    "7.2.2.2.6",
+    "7.2.2.2.7",
+    "7.2.2.2.8",
+    "7.3",
+    "7.3.1",
+    "7.3.2",
+    "7.4",
+    "7.4.1",
+    "7.4.2",
+    "7.5.1",
+    "7.5A.1",
+    "7.6",
+    "7.6.1",
+    "7.6.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-csi-reporting-requirements-radiated-requirements",
+   "title": "NR UE CSI reporting requirements (Radiated requirements)",
+   "summary": "This topic covers the material in clause 8 on cSI reporting requirements (Radiated requirements).",
+   "clauses": [
+    "8.1",
+    "8.1.1",
+    "8.1.2",
+    "8.2.1",
+    "8.2.2",
+    "8.3",
+    "8.3.1",
+    "8.3.2",
+    "8.4",
+    "8.4.1",
+    "8.4.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-demodulation-performance-requirements-for-interworking",
+   "title": "NR UE Demodulation performance requirements for interworking",
+   "summary": "This topic covers the material in clause 9 on demodulation performance requirements for interworking.",
+   "clauses": [
+    "9.1",
+    "9.1.1",
+    "9.1.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-csi-reporting-requirements-for-interworking",
+   "title": "NR UE CSI reporting requirements for interworking",
+   "summary": "This topic covers the material in clause 10 on cSI reporting requirements for interworking.",
+   "clauses": [
+    "10.1",
+    "10.1.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-measurement-channels",
+   "title": "NR UE Measurement channels",
+   "summary": "This topic covers the material in clause A on measurement channels.",
+   "clauses": [
+    "A.1.1",
+    "A.1.2",
+    "A.1.3"
+   ],
+   "related": [
+    "nr-ue-measurement-channels-clause-a-3-1",
+    "nr-ue-measurement-channels-clause-a-3-2",
+    "nr-ue-measurement-channels-clause-a-3-2-2-1",
+    "nr-ue-measurement-channels-clause-a-3-2-2-2",
+    "nr-ue-measurement-channels-clause-a-3-2-2-4",
+    "nr-ue-measurement-channels-clause-a-3-2-3",
+    "nr-ue-measurement-channels-clause-a-3-3",
+    "nr-ue-measurement-channels-clause-a-4"
+   ]
+  },
+  {
+   "id": "nr-ue-measurement-channels-clause-a-3-1",
+   "title": "NR UE Measurement channels (A.3.1)",
+   "summary": "This topic covers general in clause A.3.1.",
+   "clauses": [
+    "A.3.1"
+   ],
+   "related": [
+    "nr-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "nr-ue-measurement-channels-clause-a-3-2",
+   "title": "NR UE Measurement channels — Reference measurement channels for PDSCH performance requirements (A.3.2)",
+   "summary": "This topic covers nR UE Measurement channels material in the listed clauses between A.3.2 and A.3.2.1.5.",
+   "clauses": [
+    "A.3.2",
+    "A.3.2.1.1",
+    "A.3.2.1.2",
+    "A.3.2.1.4",
+    "A.3.2.1.5"
+   ],
+   "related": [
+    "nr-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "nr-ue-measurement-channels-clause-a-3-2-2-1",
+   "title": "NR UE Measurement channels — Reference measurement channels for SCS 15 kHz FR1 (A.3.2.2.1)",
+   "summary": "This topic covers reference measurement channels for SCS 15 kHz FR1 in clause A.3.2.2.1.",
+   "clauses": [
+    "A.3.2.2.1"
+   ],
+   "related": [
+    "nr-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "nr-ue-measurement-channels-clause-a-3-2-2-2",
+   "title": "NR UE Measurement channels — Reference measurement channels for SCS 30 kHz FR1 (A.3.2.2.2)",
+   "summary": "This topic covers reference measurement channels for SCS 30 kHz FR1 in clause A.3.2.2.2.",
+   "clauses": [
+    "A.3.2.2.2"
+   ],
+   "related": [
+    "nr-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "nr-ue-measurement-channels-clause-a-3-2-2-4",
+   "title": "NR UE Measurement channels — Reference measurement channels for SCS 60 kHz FR2 (A.3.2.2.4)",
+   "summary": "This topic covers nR UE Measurement channels material in the listed clauses between A.3.2.2.4 and A.3.2.2.8.",
+   "clauses": [
+    "A.3.2.2.4",
+    "A.3.2.2.5",
+    "A.3.2.2.6",
+    "A.3.2.2.7",
+    "A.3.2.2.8"
+   ],
+   "related": [
+    "nr-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "nr-ue-measurement-channels-clause-a-3-2-3",
+   "title": "NR UE Measurement channels — HD-FDD (A.3.2.3)",
+   "summary": "This topic covers hD-FDD in clause A.3.2.3.",
+   "clauses": [
+    "A.3.2.3"
+   ],
+   "related": [
+    "nr-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "nr-ue-measurement-channels-clause-a-3-3",
+   "title": "NR UE Measurement channels — Reference measurement channels for PDCCH performance requirements (A.3.3)",
+   "summary": "This topic covers nR UE Measurement channels material in the listed clauses between A.3.3 and A.3.4.",
+   "clauses": [
+    "A.3.3",
+    "A.3.4"
+   ],
+   "related": [
+    "nr-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "nr-ue-measurement-channels-clause-a-4",
+   "title": "NR UE Measurement channels — CSI reference measurement channels (A.4)",
+   "summary": "This topic covers nR UE Measurement channels material in the listed clauses between A.4 and A.6.4.",
+   "clauses": [
+    "A.4",
+    "A.5.1",
+    "A.5.2",
+    "A.6.1",
+    "A.6.2",
+    "A.6.3",
+    "A.6.4"
+   ],
+   "related": [
+    "nr-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "nr-ue-propagation-conditions",
+   "title": "NR UE Propagation conditions",
+   "summary": "This topic covers the material in clause B on propagation conditions.",
+   "clauses": [
+    "B.1.0",
+    "B.1.1",
+    "B.1.2",
+    "B.1.3",
+    "B.1.4",
+    "B.2",
+    "B.2.1",
+    "B.2.2",
+    "B.2.3",
+    "B.2.3.1",
+    "B.2.3.2",
+    "B.2.3.3",
+    "B.2.4",
+    "B.3.1",
+    "B.3.2",
+    "B.3.3",
+    "B.3.4",
+    "B.3.5",
+    "B.3.6",
+    "B.4.1",
+    "B.4.2",
+    "B.6.1",
+    "B.6.2",
+    "B.7"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-downlink-physical-channels",
+   "title": "NR UE Downlink physical channels",
+   "summary": "This topic covers the material in clause C on downlink physical channels.",
+   "clauses": [
+    "C.1",
+    "C.2",
+    "C.3",
+    "C.3.1",
+    "C.4",
+    "C.5",
+    "C.5.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-environmental-conditions",
+   "title": "NR UE Environmental conditions",
+   "summary": "This topic covers the material in clause E on environmental conditions.",
+   "clauses": [
+    "E.1",
+    "E.2",
+    "E.2.1",
+    "E.2.2",
+    "E.2.3",
+    "E.3",
+    "E.3.1",
+    "E.3.2"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "3.3",
+  "4.4.0",
+  "4.5.0",
+  "A.2"
+ ]
+}

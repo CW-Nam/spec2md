@@ -1,0 +1,225 @@
+{
+ "spec": "TS 23.503",
+ "version": "19.8.0",
+ "topics": [
+  {
+   "id": "network-slicing",
+   "title": "Network Slicing",
+   "summary": "Policy control requirements specific to network slices.",
+   "clauses": [
+    "4.4"
+   ],
+   "related": [
+    "policy-and-charging-control"
+   ]
+  },
+  {
+   "id": "policy-and-charging-control",
+   "title": "Policy and Charging Control",
+   "summary": "Policy and charging control architecture, network functions and migration or deployment options.",
+   "clauses": [
+    "4.1",
+    "4.2.1",
+    "4.2.2",
+    "4.2.3",
+    "4.2.4",
+    "4.2.5",
+    "4.2.6",
+    "4.2.7",
+    "4.3.1",
+    "4.3.2",
+    "4.3.3",
+    "4.3.4",
+    "4.3.5",
+    "4.3.6",
+    "4.3.7",
+    "4.3.8",
+    "5.1",
+    "5.2.1",
+    "5.2.2",
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.3.4",
+    "5.3.5",
+    "5.3.6",
+    "5.3.8",
+    "5.3.9",
+    "5.3.10",
+    "5.3.11",
+    "5.3.12",
+    "5.3.13",
+    "5.3.14"
+   ],
+   "related": [
+    "policy-and-charging-control-clause-6-1-1",
+    "policy-and-charging-control-clause-6-1-3-1",
+    "policy-and-charging-control-clause-6-1-3-29",
+    "policy-and-charging-control-clause-6-1-4",
+    "policy-and-charging-control-clause-6-2",
+    "policy-and-charging-control-clause-b",
+    "network-slicing"
+   ]
+  },
+  {
+   "id": "policy-and-charging-control-clause-6-1-1",
+   "title": "Policy and Charging Control (6.1.1)",
+   "summary": "This topic covers policy and Charging Control material in the listed clauses between 6.1.1 and 6.1.2.7.",
+   "clauses": [
+    "6.1.1",
+    "6.1.2.1",
+    "6.1.2.2",
+    "6.1.2.3",
+    "6.1.2.4",
+    "6.1.2.5",
+    "6.1.2.6",
+    "6.1.2.7"
+   ],
+   "related": [
+    "policy-and-charging-control"
+   ]
+  },
+  {
+   "id": "policy-and-charging-control-clause-6-1-3-1",
+   "title": "Policy and Charging Control (6.1.3.1)",
+   "summary": "This topic covers policy and Charging Control material in the listed clauses between 6.1.3.1 and 6.1.3.28.",
+   "clauses": [
+    "6.1.3.1",
+    "6.1.3.2",
+    "6.1.3.3",
+    "6.1.3.4",
+    "6.1.3.5",
+    "6.1.3.6",
+    "6.1.3.7",
+    "6.1.3.8",
+    "6.1.3.9",
+    "6.1.3.10",
+    "6.1.3.11",
+    "6.1.3.12",
+    "6.1.3.13",
+    "6.1.3.14",
+    "6.1.3.15",
+    "6.1.3.16",
+    "6.1.3.17",
+    "6.1.3.18",
+    "6.1.3.19",
+    "6.1.3.20",
+    "6.1.3.21",
+    "6.1.3.22",
+    "6.1.3.23",
+    "6.1.3.23a",
+    "6.1.3.23b",
+    "6.1.3.24",
+    "6.1.3.25",
+    "6.1.3.26",
+    "6.1.3.27",
+    "6.1.3.28"
+   ],
+   "related": [
+    "policy-and-charging-control"
+   ]
+  },
+  {
+   "id": "policy-and-charging-control-clause-6-1-3-29",
+   "title": "Policy and Charging Control — Network Slice replacement for a PDU Session (6.1.3.29)",
+   "summary": "This topic covers policy and Charging Control material in the listed clauses between 6.1.3.29 and 6.1.3.31.",
+   "clauses": [
+    "6.1.3.29",
+    "6.1.3.30",
+    "6.1.3.31"
+   ],
+   "related": [
+    "policy-and-charging-control"
+   ]
+  },
+  {
+   "id": "policy-and-charging-control-clause-6-1-4",
+   "title": "Policy and Charging Control — Network slice related policy control (6.1.4)",
+   "summary": "This topic covers policy and Charging Control material in the listed clauses between 6.1.4 and 6.1.5.",
+   "clauses": [
+    "6.1.4",
+    "6.1.5"
+   ],
+   "related": [
+    "policy-and-charging-control"
+   ]
+  },
+  {
+   "id": "policy-and-charging-control-clause-6-2",
+   "title": "Policy and Charging Control — Network functions and entities (6.2)",
+   "summary": "This topic covers policy and Charging Control material in the listed clauses between 6.2.1 and 6.2.11.",
+   "clauses": [
+    "6.2.1",
+    "6.2.2",
+    "6.2.3",
+    "6.2.4",
+    "6.2.5",
+    "6.2.7",
+    "6.2.8",
+    "6.2.9",
+    "6.2.11"
+   ],
+   "related": [
+    "policy-and-charging-control"
+   ]
+  },
+  {
+   "id": "policy-and-charging-control-clause-b",
+   "title": "Policy and Charging Control — Deployment option to support of BSF and DRA coexistence due to network migration (B)",
+   "summary": "This topic covers policy and Charging Control material in the listed clauses between B and D.2.",
+   "clauses": [
+    "B",
+    "C",
+    "D.1",
+    "D.2"
+   ],
+   "related": [
+    "policy-and-charging-control"
+   ]
+  },
+  {
+   "id": "pcc-rules-and-qos",
+   "title": "PCC Rules and QOS",
+   "summary": "PCC rules, PDU Session policy information and QoS treatment.",
+   "clauses": [
+    "6.3.1",
+    "6.3.2",
+    "6.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "access-and-mobility-policy",
+   "title": "Access and Mobility Policy",
+   "summary": "Policy control for access and mobility.",
+   "clauses": [
+    "6.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "ue-route-selection-policy",
+   "title": "UE Route Selection Policy",
+   "summary": "UE policy delivery and URSP rules.",
+   "clauses": [
+    "6.6.1",
+    "6.6.2",
+    "6.6.3",
+    "6.6.4",
+    "6.6.5",
+    "6.6.6",
+    "6.6.7",
+    "A"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "introduction",
+  "1",
+  "2",
+  "3.1",
+  "3.2"
+ ]
+}

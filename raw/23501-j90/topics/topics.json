@@ -1,0 +1,1054 @@
+{
+ "spec": "TS 23.501",
+ "version": "19.9.0",
+ "topics": [
+  {
+   "id": "registration-management",
+   "title": "Registration Management",
+   "summary": "5GS access control, registration, connection management and identifiers.",
+   "clauses": [
+    "5.2.1",
+    "5.2.2",
+    "5.2.3",
+    "5.2.4",
+    "5.2.5",
+    "5.2.6",
+    "5.2.7",
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.3.4",
+    "5.3.5",
+    "5.4.1",
+    "5.4.2",
+    "5.9.1",
+    "5.9.2",
+    "5.9.2a",
+    "5.9.3",
+    "5.9.4",
+    "5.9.5",
+    "5.9.6",
+    "5.9.7",
+    "5.9.8",
+    "5.9.9",
+    "5.9.10",
+    "B"
+   ],
+   "related": [
+    "network-slicing",
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "pdu-session-management",
+   "title": "PDU Session Management",
+   "summary": "PDU Sessions, session continuity, local access and routing selection.",
+   "clauses": [
+    "5.6.1",
+    "5.6.2",
+    "5.6.3",
+    "5.6.4",
+    "5.6.5",
+    "5.6.5a",
+    "5.6.6",
+    "5.6.7",
+    "5.6.8",
+    "5.6.9",
+    "5.6.10",
+    "5.6.11",
+    "5.6.12",
+    "5.6.13",
+    "5.6.14",
+    "5.6.15",
+    "5.6.16",
+    "5.6.17",
+    "5.23",
+    "5.24",
+    "5.34.1",
+    "5.34.2",
+    "5.34.3",
+    "5.34.4",
+    "5.34.5",
+    "5.34.6",
+    "5.34.7",
+    "5.34.8",
+    "5.34.9",
+    "5.34.10",
+    "5.34.11",
+    "5.48.1"
+   ],
+   "related": [
+    "registration-management",
+    "network-slicing",
+    "non-3gpp-access",
+    "access-traffic-steering-switching-and-splitting"
+   ]
+  },
+  {
+   "id": "network-slicing",
+   "title": "Network Slicing",
+   "summary": "S-NSSAI, slice selection, roaming, admission control and slice-specific authentication.",
+   "clauses": [
+    "5.15.1",
+    "5.15.2",
+    "5.15.3",
+    "5.15.4",
+    "5.15.5",
+    "5.15.6",
+    "5.15.7",
+    "5.15.8",
+    "5.15.9",
+    "5.15.10",
+    "5.15.11",
+    "5.15.12",
+    "5.15.13",
+    "5.15.14",
+    "5.15.15",
+    "5.15.16",
+    "5.15.17",
+    "5.15.18"
+   ],
+   "related": [
+    "network-slicing-clause-5-15-19",
+    "network-slicing-clause-5-39",
+    "registration-management",
+    "pdu-session-management",
+    "non-public-networks",
+    "qos",
+    "network-exposure",
+    "policy-and-charging-control"
+   ]
+  },
+  {
+   "id": "network-slicing-clause-5-15-19",
+   "title": "Network Slicing — Support of Network Slice Replacement (5.15.19)",
+   "summary": "This topic covers network Slicing material in the listed clauses between 5.15.19 and 5.15.20.",
+   "clauses": [
+    "5.15.19",
+    "5.15.20"
+   ],
+   "related": [
+    "network-slicing"
+   ]
+  },
+  {
+   "id": "network-slicing-clause-5-39",
+   "title": "Network Slicing — Remote provisioning of credentials for NSSAA or secondary authentication/authorization (5.39)",
+   "summary": "This topic covers network Slicing material in the listed clauses between 5.39.1 and 5.39.2.",
+   "clauses": [
+    "5.39.1",
+    "5.39.2"
+   ],
+   "related": [
+    "network-slicing"
+   ]
+  },
+  {
+   "id": "non-public-networks",
+   "title": "Non-Public Networks",
+   "summary": "SNPN and PNI-NPN architecture, onboarding and localized service access.",
+   "clauses": [
+    "5.30.1",
+    "5.30.2.0",
+    "5.30.2.1",
+    "5.30.2.2",
+    "5.30.2.3",
+    "5.30.2.4",
+    "5.30.2.5",
+    "5.30.2.6",
+    "5.30.2.7",
+    "5.30.2.8",
+    "5.30.2.9",
+    "5.30.2.10",
+    "5.30.2.11",
+    "5.30.2.12",
+    "5.30.2.13",
+    "5.30.2.14",
+    "5.30.2.15",
+    "5.30.3",
+    "D.2",
+    "D.3",
+    "D.4",
+    "D.5",
+    "D.6",
+    "D.7.1",
+    "D.7.2",
+    "N.1",
+    "N.2.1",
+    "N.2.2",
+    "N.2.3",
+    "N.3",
+    "N.4",
+    "N.5",
+    "N.6"
+   ],
+   "related": [
+    "network-slicing",
+    "qos",
+    "network-exposure",
+    "policy-and-charging-control"
+   ]
+  },
+  {
+   "id": "ims-voice",
+   "title": "IMS Voice",
+   "summary": "IMS support and indications for voice over a packet-switched session in 5GS.",
+   "clauses": [
+    "5.16.3"
+   ],
+   "related": [
+    "eps-interworking",
+    "emergency-services"
+   ]
+  },
+  {
+   "id": "eps-interworking",
+   "title": "EPS Interworking",
+   "summary": "Migration from EPC and 5GS interworking with EPS and legacy access.",
+   "clauses": [
+    "4.3.1",
+    "4.3.2",
+    "4.3.3",
+    "4.3.4",
+    "4.3.5",
+    "5.15.7",
+    "5.17.1",
+    "5.17.2",
+    "5.17.3",
+    "5.17.4",
+    "5.17.5",
+    "5.17.7",
+    "5.17.8",
+    "L"
+   ],
+   "related": [
+    "ims-voice",
+    "emergency-services"
+   ]
+  },
+  {
+   "id": "qos",
+   "title": "QoS",
+   "summary": "5GS QoS flows, QoS monitoring and differentiated traffic treatment.",
+   "clauses": [
+    "5.7.1",
+    "5.7.2",
+    "5.7.3",
+    "5.7.4",
+    "5.7.5",
+    "5.7.6",
+    "5.7.7",
+    "5.45.1",
+    "5.45.2",
+    "5.45.3",
+    "5.45.4",
+    "5.45.6",
+    "5.52.1",
+    "5.52.2",
+    "5.52.3",
+    "5.52.4",
+    "O",
+    "O.1",
+    "O.2",
+    "O.3"
+   ],
+   "related": [
+    "network-slicing",
+    "non-public-networks",
+    "network-exposure",
+    "policy-and-charging-control"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks",
+   "title": "Non-Terrestrial Networks",
+   "summary": "NR satellite access, discontinuous coverage, UE-to-UE via satellite and satellite backhaul.",
+   "clauses": [
+    "5.4.10",
+    "5.4.11",
+    "5.4.13",
+    "5.4.14",
+    "5.43.1",
+    "5.43.2",
+    "5.43.3",
+    "5.43.4",
+    "5.43.5",
+    "Q"
+   ],
+   "related": [
+    "reduced-capability-devices",
+    "cellular-iot",
+    "ue-power-saving"
+   ]
+  },
+  {
+   "id": "reduced-capability-devices",
+   "title": "RedCap, eRedCap and 2Rx XR Devices",
+   "summary": "5GS differentiation of NR RedCap and eRedCap devices.",
+   "clauses": [
+    "5.41"
+   ],
+   "related": [
+    "non-terrestrial-networks",
+    "cellular-iot",
+    "ue-power-saving"
+   ]
+  },
+  {
+   "id": "cellular-iot",
+   "title": "Cellular Iot",
+   "summary": "CIoT optimizations, NB-IoT and LTE-M support, and power and coverage behavior in 5GS.",
+   "clauses": [
+    "5.31.1",
+    "5.31.2",
+    "5.31.3",
+    "5.31.4",
+    "5.31.5",
+    "5.31.6",
+    "5.31.7",
+    "5.31.8",
+    "5.31.9",
+    "5.31.10",
+    "5.31.11",
+    "5.31.12",
+    "5.31.13",
+    "5.31.14",
+    "5.31.15",
+    "5.31.16",
+    "5.31.17",
+    "5.31.18",
+    "5.31.19",
+    "5.31.20"
+   ],
+   "related": [
+    "reduced-capability-devices",
+    "non-terrestrial-networks",
+    "ue-power-saving"
+   ]
+  },
+  {
+   "id": "positioning",
+   "title": "Positioning",
+   "summary": "NG-RAN location reporting in the 5GS.",
+   "clauses": [
+    "5.4.7"
+   ],
+   "related": [
+    "time-sensitive-communications"
+   ]
+  },
+  {
+   "id": "network-energy-saving",
+   "title": "Network Energy Saving",
+   "summary": "5GS energy saving and network energy consumption information.",
+   "clauses": [
+    "5.51.1",
+    "5.51.2",
+    "5.51.4",
+    "5.51.5",
+    "5.51.6",
+    "T.1",
+    "T.2"
+   ],
+   "related": [
+    "ue-power-saving",
+    "paging"
+   ]
+  },
+  {
+   "id": "ue-power-saving",
+   "title": "UE Power Saving",
+   "summary": "The DRX framework, wake-up signal assistance and LP-WUS.",
+   "clauses": [
+    "5.4.5",
+    "5.4.9",
+    "5.4.12a"
+   ],
+   "related": [
+    "reduced-capability-devices",
+    "non-terrestrial-networks",
+    "cellular-iot",
+    "network-energy-saving",
+    "paging"
+   ]
+  },
+  {
+   "id": "extended-reality-services",
+   "title": "eXtended Reality Services",
+   "summary": "5GS support for XR and interactive media, including media information over UDP tunnels.",
+   "clauses": [
+    "5.37.1",
+    "5.37.2",
+    "5.37.3",
+    "5.37.4",
+    "5.37.5",
+    "5.37.6",
+    "5.37.7",
+    "5.37.8",
+    "5.37.9",
+    "5.37.10",
+    "5.37.11",
+    "5.37.12",
+    "W"
+   ],
+   "related": []
+  },
+  {
+   "id": "multi-radio-dual-connectivity",
+   "title": "Multi-Radio Dual Connectivity",
+   "summary": "5GS support for dual and multi-connectivity.",
+   "clauses": [
+    "5.11.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "5g-core-architecture",
+   "title": "5G Core Architecture",
+   "summary": "5GC architecture, service-based interfaces, communication models and protocol stacks.",
+   "clauses": [
+    "4.1",
+    "4.2.1",
+    "4.2.2",
+    "4.2.3",
+    "4.2.4",
+    "4.2.5",
+    "4.2.5a",
+    "4.2.6",
+    "4.2.7",
+    "4.2.8",
+    "4.2.9",
+    "4.2.10",
+    "4.2.11",
+    "4.2.12",
+    "4.2.13",
+    "4.2.14",
+    "4.2.15",
+    "4.2.16",
+    "4.2.17",
+    "4.2.18",
+    "4.4.1",
+    "4.4.2",
+    "4.4.3",
+    "4.4.4",
+    "4.4.5",
+    "4.4.6",
+    "4.4.7",
+    "4.4.8",
+    "5.1",
+    "5.21.0",
+    "5.21.1",
+    "5.21.2",
+    "5.21.3",
+    "5.21.4",
+    "6.1",
+    "7.1.1",
+    "7.1.2",
+    "7.1.3",
+    "7.1.4",
+    "7.1.5",
+    "7.2.1",
+    "7.2.2",
+    "7.2.3",
+    "7.2.4",
+    "7.2.5",
+    "7.2.6",
+    "7.2.7",
+    "7.2.8",
+    "7.2.9",
+    "7.2.10",
+    "7.2.11",
+    "7.2.12",
+    "7.2.13",
+    "7.2.14",
+    "7.2.15",
+    "7.2.16",
+    "7.2.16A",
+    "7.2.17",
+    "7.2.18",
+    "7.2.19",
+    "7.2.20",
+    "7.2.21",
+    "7.2.22",
+    "7.2.23",
+    "7.2.24",
+    "7.2.25",
+    "7.2.26",
+    "7.2.27",
+    "7.2.28",
+    "7.2.29",
+    "7.2.30",
+    "7.2.31",
+    "8.1",
+    "8.2.1",
+    "8.2.2",
+    "8.2.3",
+    "8.2.4",
+    "8.2.5",
+    "8.2.6",
+    "8.2.7",
+    "8.3.1",
+    "8.3.2",
+    "8.3.3",
+    "8.3.4",
+    "8.3.5",
+    "8.3.6",
+    "A",
+    "C",
+    "E.1",
+    "G.1",
+    "G.2.2",
+    "G.3",
+    "G.4.0",
+    "G.4.1",
+    "G.4.2",
+    "J"
+   ],
+   "related": []
+  },
+  {
+   "id": "5g-core-network-functions",
+   "title": "5G Core Network Functions",
+   "summary": "Network function roles, discovery and selection in the 5GC.",
+   "clauses": [
+    "6.2.1",
+    "6.2.2",
+    "6.2.3",
+    "6.2.4",
+    "6.2.5",
+    "6.2.6",
+    "6.2.7",
+    "6.2.8",
+    "6.2.9",
+    "6.2.9A",
+    "6.2.10",
+    "6.2.11",
+    "6.2.12",
+    "6.2.13",
+    "6.2.14",
+    "6.2.15",
+    "6.2.16",
+    "6.2.16A",
+    "6.2.17",
+    "6.2.18",
+    "6.2.19",
+    "6.2.20",
+    "6.2.21",
+    "6.2.22",
+    "6.2.23",
+    "6.2.24",
+    "6.2.25",
+    "6.2.26",
+    "6.2.27",
+    "6.2.27a",
+    "6.2.27b",
+    "6.2.27c",
+    "6.2.28",
+    "6.2.29",
+    "6.2.30",
+    "6.2.31",
+    "6.2.32",
+    "6.2.33",
+    "6.2.34"
+   ],
+   "related": [
+    "5g-core-network-functions-clause-6-3"
+   ]
+  },
+  {
+   "id": "5g-core-network-functions-clause-6-3",
+   "title": "5G Core Network Functions — Principles for Network Function and Network Function Service discovery and selection (6.3)",
+   "summary": "This topic covers 5G Core Network Functions material in the listed clauses between 6.3.1 and 6.3.28.",
+   "clauses": [
+    "6.3.1",
+    "6.3.2",
+    "6.3.3",
+    "6.3.4",
+    "6.3.5",
+    "6.3.6",
+    "6.3.7",
+    "6.3.8",
+    "6.3.9",
+    "6.3.10",
+    "6.3.11",
+    "6.3.12",
+    "6.3.12a",
+    "6.3.12b",
+    "6.3.13",
+    "6.3.14",
+    "6.3.15",
+    "6.3.16",
+    "6.3.17",
+    "6.3.18",
+    "6.3.19",
+    "6.3.20",
+    "6.3.21",
+    "6.3.22",
+    "6.3.23",
+    "6.3.24",
+    "6.3.25",
+    "6.3.26",
+    "6.3.27",
+    "6.3.28"
+   ],
+   "related": [
+    "5g-core-network-functions"
+   ]
+  },
+  {
+   "id": "paging",
+   "title": "Paging",
+   "summary": "5GS paging strategy and paging early indication assistance.",
+   "clauses": [
+    "5.4.3",
+    "5.4.12"
+   ],
+   "related": [
+    "ue-power-saving",
+    "network-energy-saving"
+   ]
+  },
+  {
+   "id": "ue-capabilities",
+   "title": "UE Capabilities",
+   "summary": "UE radio and core network capability handling.",
+   "clauses": [
+    "5.4.4",
+    "5.4.4a",
+    "5.4.4b"
+   ],
+   "related": []
+  },
+  {
+   "id": "non-3gpp-access",
+   "title": "Non-3GPP Access",
+   "summary": "5GS non-3GPP access and non-seamless WLAN offload.",
+   "clauses": [
+    "5.5.0",
+    "5.5.1",
+    "5.5.2",
+    "5.5.3",
+    "5.42"
+   ],
+   "related": [
+    "access-traffic-steering-switching-and-splitting",
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "5g-core-user-plane-management",
+   "title": "5G Core User Plane Management",
+   "summary": "User plane management, redundant paths and roaming traffic offload.",
+   "clauses": [
+    "5.8.1",
+    "5.8.2.1",
+    "5.8.2.2",
+    "5.8.2.3",
+    "5.8.2.4",
+    "5.8.2.5",
+    "5.8.2.6",
+    "5.8.2.7",
+    "5.8.2.8",
+    "5.8.2.9",
+    "5.8.2.10",
+    "5.8.2.11",
+    "5.8.2.12",
+    "5.8.2.13",
+    "5.8.2.14",
+    "5.8.2.16",
+    "5.8.2.17",
+    "5.8.2.18",
+    "5.8.2.19",
+    "5.8.2.20",
+    "5.8.2.21",
+    "5.8.2.22",
+    "5.8.2.23",
+    "5.8.3",
+    "5.8.4",
+    "5.8.5",
+    "F",
+    "U.1",
+    "U.2",
+    "U.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "ran-sharing",
+   "title": "Radio Access Network Sharing",
+   "summary": "5GS network sharing and indirect sharing deployments.",
+   "clauses": [
+    "5.18.1",
+    "5.18.2",
+    "5.18.2a",
+    "5.18.3",
+    "5.18.4",
+    "5.18.5",
+    "R.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "security",
+   "title": "Security",
+   "summary": "5GS security architecture and procedures referenced by the system architecture.",
+   "clauses": [
+    "5.10.1",
+    "5.10.2",
+    "5.10.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "charging",
+   "title": "Charging",
+   "summary": "5GS charging architecture.",
+   "clauses": [
+    "5.12.1",
+    "5.12.2",
+    "5.12.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "edge-computing",
+   "title": "Edge Computing",
+   "summary": "Edge computing support and the related PDU Session anchor and traffic routing architecture.",
+   "clauses": [
+    "5.6.4",
+    "5.6.7",
+    "5.13"
+   ],
+   "related": []
+  },
+  {
+   "id": "policy-and-charging-control",
+   "title": "Policy and Charging Control",
+   "summary": "Policy control in the 5GS architecture.",
+   "clauses": [
+    "5.14"
+   ],
+   "related": [
+    "network-slicing",
+    "non-public-networks",
+    "qos",
+    "network-exposure"
+   ]
+  },
+  {
+   "id": "emergency-services",
+   "title": "Emergency Services",
+   "summary": "Emergency service support in the 5GS.",
+   "clauses": [
+    "5.16.4"
+   ],
+   "related": [
+    "ims-voice",
+    "eps-interworking"
+   ]
+  },
+  {
+   "id": "public-warning-system",
+   "title": "Public Warning System",
+   "summary": "Public warning system support in the 5GS.",
+   "clauses": [
+    "5.16.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "sms-over-nas",
+   "title": "SMS Over NAS",
+   "summary": "SMS transport over NAS in the 5GS.",
+   "clauses": [
+    "5.16.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "priority-and-mission-critical-services",
+   "title": "Priority and Mission Critical Services",
+   "summary": "Multimedia priority and mission-critical services and their system enablers.",
+   "clauses": [
+    "5.16.5",
+    "5.16.6",
+    "5.22.1",
+    "5.22.2",
+    "5.22.3",
+    "5.22.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "network-exposure",
+   "title": "Network Exposure",
+   "summary": "Exposure of 5GS capabilities, network events and group or user plane information.",
+   "clauses": [
+    "5.20",
+    "5.20a",
+    "5.20b.1",
+    "5.20b.2",
+    "5.20b.3",
+    "5.20c",
+    "5.20d.1",
+    "7.3"
+   ],
+   "related": [
+    "network-slicing",
+    "non-public-networks",
+    "qos",
+    "policy-and-charging-control"
+   ]
+  },
+  {
+   "id": "time-sensitive-communications",
+   "title": "Time Sensitive Communications and TSN Transport",
+   "summary": "5GS integration with TSN and DetNet, time synchronization and port management.",
+   "clauses": [
+    "5.27.0",
+    "5.27.1.1",
+    "5.27.1.2",
+    "5.27.1.3",
+    "5.27.1.4",
+    "5.27.1.5",
+    "5.27.1.6",
+    "5.27.1.7",
+    "5.27.1.8",
+    "5.27.1.9",
+    "5.27.1.10",
+    "5.27.1.11",
+    "5.27.1.12",
+    "5.27.1a",
+    "5.27.2",
+    "5.27.3",
+    "5.27.4",
+    "5.27.5",
+    "5.28.0",
+    "5.28.1",
+    "5.28.2",
+    "5.28.3",
+    "5.28.4",
+    "5.28.5",
+    "5.28a.1",
+    "5.28a.2",
+    "5.28a.3",
+    "H.1",
+    "H.2",
+    "H.4",
+    "I.1"
+   ],
+   "related": [
+    "time-sensitive-communications-clause-k",
+    "positioning"
+   ]
+  },
+  {
+   "id": "time-sensitive-communications-clause-k",
+   "title": "Time Sensitive Communications and TSN Transport — Port and user plane node management information exchange (K)",
+   "summary": "This topic covers time Sensitive Communications and TSN Transport material in the listed clauses between K.1 and M.2.",
+   "clauses": [
+    "K.1",
+    "K.2.1",
+    "K.2.2",
+    "M.1",
+    "M.2"
+   ],
+   "related": [
+    "time-sensitive-communications"
+   ]
+  },
+  {
+   "id": "access-traffic-steering-switching-and-splitting",
+   "title": "Access Traffic Steering, Switching and Splitting (ATSSS)",
+   "summary": "ATSSS functionality for multi-access PDU Sessions.",
+   "clauses": [
+    "5.32.1",
+    "5.32.2",
+    "5.32.3",
+    "5.32.4",
+    "5.32.5",
+    "5.32.6",
+    "5.32.7",
+    "5.32.8"
+   ],
+   "related": [
+    "non-3gpp-access",
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "urllc",
+   "title": "URLLC",
+   "summary": "5GS support for ultra-reliable low-latency communications.",
+   "clauses": [
+    "5.33.1",
+    "5.33.2",
+    "5.33.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "application-layer-ai-ml",
+   "title": "Application Layer Ai Ml",
+   "summary": "5GS assistance to AI/ML operations in the application layer.",
+   "clauses": [
+    "5.46.1",
+    "5.46.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "integrated-access-and-backhaul",
+   "title": "Integrated Access and Backhaul",
+   "summary": "5GC support for Integrated Access and Backhaul.",
+   "clauses": [
+    "5.35.1",
+    "5.35.2",
+    "5.35.3",
+    "5.35.4",
+    "5.35.5",
+    "5.35.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "network-controlled-repeaters",
+   "title": "Network-Controlled Repeaters",
+   "summary": "5GC support for network-controlled repeaters.",
+   "clauses": [
+    "5.47"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-femto-nodes-and-wireless-access-backhaul",
+   "title": "NR Femto Nodes and Wireless Access Backhaul",
+   "summary": "Mobile gNB wireless backhaul and NR Femto support.",
+   "clauses": [
+    "5.49.1",
+    "5.49.2",
+    "5.49.3",
+    "5.49.4",
+    "5.49.5",
+    "5.49.6",
+    "5.49.7",
+    "5.49.8",
+    "5.50.1",
+    "5.50.2",
+    "5.50.3",
+    "S.1",
+    "S.2",
+    "S.3",
+    "S.4.1",
+    "S.4.2",
+    "V.0",
+    "V.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "mobile-base-station-relay",
+   "title": "Mobile Base Station Relay",
+   "summary": "Mobile Base Station Relay support.",
+   "clauses": [
+    "5.35A.1",
+    "5.35A.2",
+    "5.35A.3",
+    "5.35A.4",
+    "5.35A.5",
+    "5.35A.6",
+    "5.35A.7"
+   ],
+   "related": []
+  },
+  {
+   "id": "multi-usim-devices",
+   "title": "Multi-USIM Devices",
+   "summary": "5GS support for multi-USIM UEs.",
+   "clauses": [
+    "5.38.1",
+    "5.38.2",
+    "5.38.3",
+    "5.38.4",
+    "5.38.5",
+    "5.38.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "minimization-of-service-interruption",
+   "title": "Minimization of Service Interruption",
+   "summary": "Disaster roaming and minimization of service interruption.",
+   "clauses": [
+    "5.40.1",
+    "5.40.2",
+    "5.40.3",
+    "5.40.4",
+    "5.40.5",
+    "5.40.6",
+    "5.40.7"
+   ],
+   "related": []
+  },
+  {
+   "id": "personal-iot-networks",
+   "title": "Personal Iot Networks",
+   "summary": "Personal IoT network service.",
+   "clauses": [
+    "5.44.1",
+    "5.44.2",
+    "5.44.3",
+    "5.44.4",
+    "P.1",
+    "P.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "5g-lan-services",
+   "title": "5G Lan Services",
+   "summary": "5G LAN-type service architecture.",
+   "clauses": [
+    "5.29.1",
+    "5.29.2",
+    "5.29.3",
+    "5.29.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "5g-core-operations",
+   "title": "5G Core Operations",
+   "summary": "Control plane load, congestion, OAM, configuration transfer and RAN assistance.",
+   "clauses": [
+    "5.4.6",
+    "5.4.8",
+    "5.19.1",
+    "5.19.2",
+    "5.19.3",
+    "5.19.4",
+    "5.19.5",
+    "5.19.6",
+    "5.19.7",
+    "5.25.1",
+    "5.25.2",
+    "5.25.3",
+    "5.26",
+    "5.26.1",
+    "5.26.2",
+    "5.36"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "D.1",
+  "G.2.1",
+  "G.4.3"
+ ]
+}

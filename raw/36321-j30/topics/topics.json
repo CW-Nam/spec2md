@@ -1,0 +1,236 @@
+{
+ "spec": "TS 36.321",
+ "version": "19.3.0",
+ "topics": [
+  {
+   "id": "non-terrestrial-networks",
+   "title": "Non-Terrestrial Networks",
+   "summary": "LTE NTN timing adjustment and GNSS measurement procedures.",
+   "clauses": [
+    "5.26",
+    "5.27"
+   ],
+   "related": [
+    "cellular-iot",
+    "ue-power-saving"
+   ]
+  },
+  {
+   "id": "cellular-iot",
+   "title": "Cellular Iot",
+   "summary": "LTE early data transmission and preallocated uplink grant procedures.",
+   "clauses": [
+    "5.1a.1",
+    "5.1a.2",
+    "5.1a.3",
+    "5.20"
+   ],
+   "related": [
+    "non-terrestrial-networks",
+    "ue-power-saving"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation",
+   "summary": "LTE secondary cell activation, deactivation and dormancy.",
+   "clauses": [
+    "5.13",
+    "5.22"
+   ],
+   "related": []
+  },
+  {
+   "id": "ue-power-saving",
+   "title": "UE Power Saving",
+   "summary": "LTE MAC DRX and data inactivity monitoring.",
+   "clauses": [
+    "5.7",
+    "5.17",
+    "C"
+   ],
+   "related": [
+    "non-terrestrial-networks",
+    "cellular-iot",
+    "paging"
+   ]
+  },
+  {
+   "id": "lte-sidelink-communication",
+   "title": "LTE Sidelink Communication",
+   "summary": "LTE sidelink shared, discovery and broadcast channel data transfer.",
+   "clauses": [
+    "5.14.1",
+    "5.14.2",
+    "5.15.1",
+    "5.15.2",
+    "5.16.1",
+    "5.16.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "random-access-and-timing-advance",
+   "title": "Random Access and Timing Advance",
+   "summary": "LTE random access, uplink alignment and contention resolution.",
+   "clauses": [
+    "5.1.1",
+    "5.1.2",
+    "5.1.3",
+    "5.1.4",
+    "5.1.5",
+    "5.1.6",
+    "5.2",
+    "5.2a",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.6",
+    "B"
+   ],
+   "related": []
+  },
+  {
+   "id": "mac-architecture-and-services",
+   "title": "MAC Architecture and Services",
+   "summary": "LTE MAC architecture, services and channel mapping.",
+   "clauses": [
+    "4.2",
+    "4.2.1",
+    "4.3.1",
+    "4.3.2",
+    "4.4",
+    "4.5",
+    "4.5.1",
+    "4.5.2",
+    "4.5.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "harq",
+   "title": "HARQ",
+   "summary": "LTE downlink and uplink shared channel data transfer, HARQ and repetition.",
+   "clauses": [
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.4.1",
+    "5.4.2",
+    "5.4.3",
+    "5.4.4",
+    "5.4.5",
+    "5.4.5a",
+    "5.4.6",
+    "5.4.7",
+    "5.4.8",
+    "5.4.9",
+    "5.4.10",
+    "7.5",
+    "7.7",
+    "7.8",
+    "7.9"
+   ],
+   "related": []
+  },
+  {
+   "id": "paging",
+   "title": "Paging",
+   "summary": "LTE paging channel reception by MAC.",
+   "clauses": [
+    "5.5"
+   ],
+   "related": [
+    "ue-power-saving"
+   ]
+  },
+  {
+   "id": "system-information-and-access-control",
+   "title": "System Information and Access Control",
+   "summary": "LTE broadcast channel reception at MAC.",
+   "clauses": [
+    "5.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "multicast-broadcast-services",
+   "title": "Multicast and Broadcast Services",
+   "summary": "LTE MAC multicast reception, SC-PTM indications and DRX.",
+   "clauses": [
+    "5.7a",
+    "5.12",
+    "5.21"
+   ],
+   "related": []
+  },
+  {
+   "id": "scheduling",
+   "title": "Scheduling",
+   "summary": "LTE MAC scheduling, rate control, autonomous uplink and channel quality reporting.",
+   "clauses": [
+    "5.10",
+    "5.10.1",
+    "5.10.2",
+    "5.18",
+    "5.23",
+    "5.25",
+    "5.28"
+   ],
+   "related": []
+  },
+  {
+   "id": "pdcp-duplication",
+   "title": "PDCP Duplication",
+   "summary": "LTE MAC controls for PDCP packet duplication.",
+   "clauses": [
+    "5.24"
+   ],
+   "related": []
+  },
+  {
+   "id": "mobility-measurements",
+   "title": "Measurements",
+   "summary": "LTE MAC CSI-RS activation and handling of measurement gaps.",
+   "clauses": [
+    "5.19",
+    "A"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-mac-format-and-state",
+   "title": "LTE MAC Format and State",
+   "summary": "LTE MAC reconfiguration, reset, protocol formats and identifiers.",
+   "clauses": [
+    "5.8",
+    "5.9",
+    "5.11",
+    "6.1.1",
+    "6.1.2",
+    "6.1.3",
+    "6.1.4",
+    "6.1.5",
+    "6.1.6",
+    "6.1.7",
+    "6.2.1",
+    "6.2.2",
+    "6.2.3",
+    "6.2.4",
+    "6.2.5",
+    "6.2.6",
+    "7.1"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "4.1",
+  "D"
+ ]
+}

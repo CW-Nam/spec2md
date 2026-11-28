@@ -1,0 +1,741 @@
+{
+ "spec": "TS 38.101-3",
+ "version": "19.7.0",
+ "topics": [
+  {
+   "id": "mimo-and-beam-management",
+   "title": "MIMO and Beam Management",
+   "summary": "NR RF requirements for MIMO, beam correspondence and antenna operation across multiple directions.",
+   "clauses": [
+    "6.2H.3",
+    "6.2L.3",
+    "6.3H.3",
+    "6.3L.3",
+    "6.5H.1",
+    "6.5L.1"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation",
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation",
+   "summary": "NR carrier aggregation RF requirements and applicable band combinations.",
+   "clauses": [
+    "5.2A.1",
+    "5.3A.1",
+    "5.4A"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation-clause-5-5a-1",
+    "carrier-aggregation-and-bandwidth-adaptation-clause-table-5-5a-1-1-1a-table-5-5a-1-1-1g",
+    "carrier-aggregation-and-bandwidth-adaptation-clause-table-5-5a-1-1-1h-table-5-5a-1-1-1k",
+    "carrier-aggregation-and-bandwidth-adaptation-clause-table-5-5a-1-1-1l-table-5-5a-1-1-1p",
+    "carrier-aggregation-and-bandwidth-adaptation-clause-table-5-5a-1-2-1a",
+    "carrier-aggregation-and-bandwidth-adaptation-clause-table-5-5a-1-2-1b",
+    "carrier-aggregation-and-bandwidth-adaptation-clause-table-5-5a-1-2-1c",
+    "carrier-aggregation-and-bandwidth-adaptation-clause-5-5a-1-3",
+    "carrier-aggregation-and-bandwidth-adaptation-clause-5-5a-1-4",
+    "carrier-aggregation-and-bandwidth-adaptation-clause-6",
+    "multi-radio-dual-connectivity",
+    "mimo-and-beam-management"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-5-5a-1",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — Inter-band CA configurations between FR1 and FR2 (5.5A.1)",
+   "summary": "This topic covers carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation material in the listed clauses between 5.5A.1 and 5.5A.1.0.",
+   "clauses": [
+    "5.5A.1",
+    "5.5A.1.0"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-table-5-5a-1-1-1a-table-5-5a-1-1-1g",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — Table 5.5A.1.1-1a ~ Table 5.5A.1.1-1g (table-5-5a-1-1-1a-table-5-5a-1-1-1g)",
+   "summary": "This topic covers table 5.5A.1.1-1a ~ Table 5.5A.1.1-1g in clause table-5-5a-1-1-1a-table-5-5a-1-1-1g.",
+   "clauses": [
+    "table-5-5a-1-1-1a-table-5-5a-1-1-1g"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-table-5-5a-1-1-1h-table-5-5a-1-1-1k",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — Table 5.5A.1.1-1h ~ Table 5.5A.1.1-1k (table-5-5a-1-1-1h-table-5-5a-1-1-1k)",
+   "summary": "This topic covers table 5.5A.1.1-1h ~ Table 5.5A.1.1-1k in clause table-5-5a-1-1-1h-table-5-5a-1-1-1k.",
+   "clauses": [
+    "table-5-5a-1-1-1h-table-5-5a-1-1-1k"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-table-5-5a-1-1-1l-table-5-5a-1-1-1p",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — Table 5.5A.1.1-1l ~ Table 5.5A.1.1-1p (table-5-5a-1-1-1l-table-5-5a-1-1-1p)",
+   "summary": "This topic covers table 5.5A.1.1-1l ~ Table 5.5A.1.1-1p in clause table-5-5a-1-1-1l-table-5-5a-1-1-1p.",
+   "clauses": [
+    "table-5-5a-1-1-1l-table-5-5a-1-1-1p"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-table-5-5a-1-2-1a",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — Table 5.5A.1.2-1a (table-5-5a-1-2-1a)",
+   "summary": "This topic covers table 5.5A.1.2-1a in clause table-5-5a-1-2-1a.",
+   "clauses": [
+    "table-5-5a-1-2-1a"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-table-5-5a-1-2-1b",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — Table 5.5A.1.2-1b (table-5-5a-1-2-1b)",
+   "summary": "This topic covers table 5.5A.1.2-1b in clause table-5-5a-1-2-1b.",
+   "clauses": [
+    "table-5-5a-1-2-1b"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-table-5-5a-1-2-1c",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — Table 5.5A.1.2-1c (table-5-5a-1-2-1c)",
+   "summary": "This topic covers table 5.5A.1.2-1c in clause table-5-5a-1-2-1c.",
+   "clauses": [
+    "table-5-5a-1-2-1c"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-5-5a-1-3",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — Inter-band CA configurations between FR1 and FR2 (four bands) (5.5A.1.3)",
+   "summary": "This topic covers carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation material in the listed clauses between table-5-5a-1-3-1a and table-5-5a-1-3-1b.",
+   "clauses": [
+    "table-5-5a-1-3-1a",
+    "table-5-5a-1-3-1b"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-5-5a-1-4",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — Inter-band CA configurations between FR1 and FR2 (five bands) (5.5A.1.4)",
+   "summary": "This topic covers inter-band CA configurations between FR1 and FR2 (five bands) in clause 5.5A.1.4.",
+   "clauses": [
+    "5.5A.1.4"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-6",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — Transmitter characteristics (6)",
+   "summary": "This topic covers carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation material in the listed clauses between 6.2A.1 and 7.9A.",
+   "clauses": [
+    "6.2A.1",
+    "6.2A.2",
+    "6.2A.3",
+    "6.2A.4",
+    "6.3A",
+    "6.4A.1",
+    "6.4A.2",
+    "6.5A.1",
+    "6.5A.2",
+    "6.5A.3",
+    "6.5A.4",
+    "7.3A.1",
+    "7.3A.3",
+    "7.4A",
+    "7.5A",
+    "7.6A",
+    "7.7A",
+    "7.8A",
+    "7.9A"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "nr-sidelink-communication",
+   "title": "NR Sidelink Communication",
+   "summary": "NR V2X sidelink RF and performance requirements.",
+   "clauses": [
+    "5.2E.1",
+    "5.2E.2",
+    "5.3E.0",
+    "5.3E.1",
+    "5.3E.2",
+    "5.3E.3",
+    "5.5E.1",
+    "5.5E.2",
+    "5.5E.3",
+    "5.5E.4",
+    "6.2E.1",
+    "6.2E.2",
+    "6.2E.3",
+    "6.2E.4",
+    "6.3E.1",
+    "6.3E.2",
+    "6.3E.3",
+    "6.4E.1",
+    "6.4E.2",
+    "6.5E.1",
+    "6.5E.2",
+    "6.5E.3",
+    "6.5E.4",
+    "7.3E.1",
+    "7.3E.2",
+    "7.4E",
+    "7.5E",
+    "7.6E",
+    "7.7E",
+    "7.8E"
+   ],
+   "related": []
+  },
+  {
+   "id": "multi-radio-dual-connectivity",
+   "title": "Multi-Radio Dual Connectivity",
+   "summary": "NR dual connectivity RF requirements and applicable band combinations.",
+   "clauses": [
+    "5.2B.1",
+    "5.3B.0",
+    "5.3B.1",
+    "5.3B.1a",
+    "5.4B.0",
+    "5.4B.1"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity-clause-5-5b-1",
+    "multi-radio-dual-connectivity-clause-5-5b-4",
+    "multi-radio-dual-connectivity-clause-5-5b-4-3",
+    "multi-radio-dual-connectivity-clause-5-5b-4-4",
+    "multi-radio-dual-connectivity-clause-5-5b-4a",
+    "multi-radio-dual-connectivity-clause-5-5b-5-1",
+    "multi-radio-dual-connectivity-clause-5-5b-5-4",
+    "multi-radio-dual-connectivity-clause-5-5b-5a",
+    "multi-radio-dual-connectivity-clause-5-5b-7",
+    "multi-radio-dual-connectivity-clause-6-2b-1",
+    "multi-radio-dual-connectivity-clause-6-2b-4-1",
+    "multi-radio-dual-connectivity-clause-6-2b-4-2-0",
+    "multi-radio-dual-connectivity-clause-6-2b-4-2-3-1",
+    "multi-radio-dual-connectivity-clause-6-2b-4-2-3-4",
+    "multi-radio-dual-connectivity-clause-6-2b-4-2-3a",
+    "multi-radio-dual-connectivity-clause-6-2b-5",
+    "multi-radio-dual-connectivity-clause-6-2h",
+    "multi-radio-dual-connectivity-clause-7-3b-1",
+    "multi-radio-dual-connectivity-clause-7-3b-2-1",
+    "multi-radio-dual-connectivity-clause-7-3b-2-3-0",
+    "multi-radio-dual-connectivity-clause-7-3b-2-3-5-0",
+    "multi-radio-dual-connectivity-clause-7-3b-2-3-5-2",
+    "multi-radio-dual-connectivity-clause-7-3b-2-3-5-4",
+    "multi-radio-dual-connectivity-clause-7-3b-2-3a",
+    "multi-radio-dual-connectivity-clause-7-3b-3-0",
+    "multi-radio-dual-connectivity-clause-7-3b-3-3",
+    "multi-radio-dual-connectivity-clause-7-4b",
+    "carrier-aggregation-and-bandwidth-adaptation",
+    "mimo-and-beam-management",
+    "uplink-transmission-switching"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-5-5b-1",
+   "title": "Multi-Radio Dual Connectivity (5.5B.1)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 5.5B.1 and 5.5B.3.",
+   "clauses": [
+    "5.5B.1",
+    "5.5B.2",
+    "5.5B.2a",
+    "5.5B.3"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-5-5b-4",
+   "title": "Multi-Radio Dual Connectivity — Inter-band EN-DC within FR1 (5.5B.4)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 5.5B.4 and 5.5B.4.2.",
+   "clauses": [
+    "5.5B.4",
+    "5.5B.4.1",
+    "5.5B.4.2"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-5-5b-4-3",
+   "title": "Multi-Radio Dual Connectivity — Inter-band EN-DC configurations within FR1 (four bands) (5.5B.4.3)",
+   "summary": "This topic covers inter-band EN-DC configurations within FR1 (four bands) in clause 5.5B.4.3.",
+   "clauses": [
+    "5.5B.4.3"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-5-5b-4-4",
+   "title": "Multi-Radio Dual Connectivity — Inter-band EN-DC configurations within FR1 (five bands) (5.5B.4.4)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 5.5B.4.4 and 5.5B.4.5.",
+   "clauses": [
+    "5.5B.4.4",
+    "5.5B.4.5"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-5-5b-4a",
+   "title": "Multi-Radio Dual Connectivity — Inter-band NE-DC within FR1 (5.5B.4a)",
+   "summary": "This topic covers inter-band NE-DC within FR1 in clause 5.5B.4a.",
+   "clauses": [
+    "5.5B.4a"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-5-5b-5-1",
+   "title": "Multi-Radio Dual Connectivity — Inter-band EN-DC configurations including FR2 (two bands) (5.5B.5.1)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 5.5B.5.1 and 5.5B.5.3.",
+   "clauses": [
+    "5.5B.5.1",
+    "5.5B.5.2",
+    "5.5B.5.3"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-5-5b-5-4",
+   "title": "Multi-Radio Dual Connectivity — Inter-band EN-DC configurations including FR2 (five bands) (5.5B.5.4)",
+   "summary": "This topic covers inter-band EN-DC configurations including FR2 (five bands) in clause 5.5B.5.4.",
+   "clauses": [
+    "5.5B.5.4"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-5-5b-5a",
+   "title": "Multi-Radio Dual Connectivity — Inter-band NE-DC including FR2 (5.5B.5a)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 5.5B.5a and 5.5B.6a.",
+   "clauses": [
+    "5.5B.5a",
+    "5.5B.6.2",
+    "5.5B.6.3",
+    "5.5B.6.4",
+    "5.5B.6.5",
+    "5.5B.6a"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-5-5b-7",
+   "title": "Multi-Radio Dual Connectivity — Inter-band NR-DC between FR1 and FR2 (5.5B.7)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 5.5B.7.0 and 5.5B.7.4.",
+   "clauses": [
+    "5.5B.7.0",
+    "5.5B.7.1",
+    "5.5B.7.2",
+    "5.5B.7.3",
+    "5.5B.7.4"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-6-2b-1",
+   "title": "Multi-Radio Dual Connectivity — UE maximum output power for DC (6.2B.1)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 6.2B.1 and 6.2B.3.",
+   "clauses": [
+    "6.2B.1",
+    "6.2B.2",
+    "6.2B.3"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-6-2b-4-1",
+   "title": "Multi-Radio Dual Connectivity — Configured output power level (6.2B.4.1)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 6.2B.4.1.1 and 6.2B.4.1.5.",
+   "clauses": [
+    "6.2B.4.1.1",
+    "6.2B.4.1.1a",
+    "6.2B.4.1.2",
+    "6.2B.4.1.3",
+    "6.2B.4.1.3a",
+    "6.2B.4.1.4",
+    "6.2B.4.1.5"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-6-2b-4-2-0",
+   "title": "Multi-Radio Dual Connectivity (6.2B.4.2.0)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 6.2B.4.2.0 and 6.2B.4.2.2.",
+   "clauses": [
+    "6.2B.4.2.0",
+    "6.2B.4.2.1",
+    "6.2B.4.2.2"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-6-2b-4-2-3-1",
+   "title": "Multi-Radio Dual Connectivity — ΔTIB,c for EN-DC two bands (6.2B.4.2.3.1)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 6.2B.4.2.3.1 and 6.2B.4.2.3.3.",
+   "clauses": [
+    "6.2B.4.2.3.1",
+    "6.2B.4.2.3.2",
+    "6.2B.4.2.3.3"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-6-2b-4-2-3-4",
+   "title": "Multi-Radio Dual Connectivity — ΔTIB,c for EN-DC five bands (6.2B.4.2.3.4)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 6.2B.4.2.3.4 and 6.2B.4.2.3.5.",
+   "clauses": [
+    "6.2B.4.2.3.4",
+    "6.2B.4.2.3.5"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-6-2b-4-2-3a",
+   "title": "Multi-Radio Dual Connectivity — Inter-band NE-DC within FR1 (6.2B.4.2.3a)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 6.2B.4.2.3a and 6.2B.4.2.5.",
+   "clauses": [
+    "6.2B.4.2.3a",
+    "6.2B.4.2.4",
+    "6.2B.4.2.5"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-6-2b-5",
+   "title": "Multi-Radio Dual Connectivity — Configured output power for NR-DC (6.2B.5)",
+   "summary": "This topic covers configured output power for NR-DC in clause 6.2B.5.",
+   "clauses": [
+    "6.2B.5"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-6-2h",
+   "title": "Multi-Radio Dual Connectivity — Transmitter power for DC with UL MIMO (6.2H)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 6.2H.1 and 6.6B.5.",
+   "clauses": [
+    "6.2H.1",
+    "6.2H.2",
+    "6.2H.4",
+    "6.2L.1",
+    "6.2L.2",
+    "6.2L.4",
+    "6.3B.0",
+    "6.3B.1",
+    "6.3B.2",
+    "6.3B.3",
+    "6.3B.4",
+    "6.3B.5",
+    "6.3H.0",
+    "6.3L.0",
+    "6.4B.1",
+    "6.4B.2",
+    "6.4H.1",
+    "6.4H.2",
+    "6.4L.1",
+    "6.4L.2",
+    "6.5B.1",
+    "6.5B.2",
+    "6.5B.3",
+    "6.5B.4",
+    "6.5B.5",
+    "6.5H.2",
+    "6.5H.3",
+    "6.5H.4",
+    "6.5H.5",
+    "6.5L.2",
+    "6.5L.3",
+    "6.5L.4",
+    "6.5L.5",
+    "6.6B.4",
+    "6.6B.5"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-7-3b-1",
+   "title": "Multi-Radio Dual Connectivity (7.3B.1)",
+   "summary": "This topic covers general in clause 7.3B.1.",
+   "clauses": [
+    "7.3B.1"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-7-3b-2-1",
+   "title": "Multi-Radio Dual Connectivity — Intra-band contiguous EN-DC (7.3B.2.1)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 7.3B.2.1 and 7.3B.2.2.",
+   "clauses": [
+    "7.3B.2.1",
+    "7.3B.2.2"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-7-3b-2-3-0",
+   "title": "Multi-Radio Dual Connectivity (7.3B.2.3.0)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 7.3B.2.3.0 and 7.3B.2.3.4.",
+   "clauses": [
+    "7.3B.2.3.0",
+    "7.3B.2.3.1",
+    "7.3B.2.3.2",
+    "7.3B.2.3.4"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-7-3b-2-3-5-0",
+   "title": "Multi-Radio Dual Connectivity (7.3B.2.3.5.0)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 7.3B.2.3.5.0 and 7.3B.2.3.5.1.",
+   "clauses": [
+    "7.3B.2.3.5.0",
+    "7.3B.2.3.5.1"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-7-3b-2-3-5-2",
+   "title": "Multi-Radio Dual Connectivity (7.3B.2.3.5.2)",
+   "summary": "This topic covers mSD test points for intermodulation interference due to dual uplink operation for EN-DC in NR FR1 involving three bands in clause 7.3B.2.3.5.2.",
+   "clauses": [
+    "7.3B.2.3.5.2"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-7-3b-2-3-5-4",
+   "title": "Multi-Radio Dual Connectivity (7.3B.2.3.5.4)",
+   "summary": "This topic covers mSD test points for intermodulation interference due to dual uplink operation for EN-DC in NR FR1 involving four bands in clause 7.3B.2.3.5.4.",
+   "clauses": [
+    "7.3B.2.3.5.4"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-7-3b-2-3a",
+   "title": "Multi-Radio Dual Connectivity — Inter-band NE-DC within FR1 (7.3B.2.3a)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 7.3B.2.3a and 7.3B.2.5.",
+   "clauses": [
+    "7.3B.2.3a",
+    "7.3B.2.4",
+    "7.3B.2.5"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-7-3b-3-0",
+   "title": "Multi-Radio Dual Connectivity (7.3B.3.0)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 7.3B.3.0 and 7.3B.3.2.",
+   "clauses": [
+    "7.3B.3.0",
+    "7.3B.3.2"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-7-3b-3-3",
+   "title": "Multi-Radio Dual Connectivity — Inter-band EN-DC within FR1 (7.3B.3.3)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 7.3B.3.3.1 and 7.3B.3.5.",
+   "clauses": [
+    "7.3B.3.3.1",
+    "7.3B.3.3.2",
+    "7.3B.3.3.3",
+    "7.3B.3.3.4",
+    "7.3B.3.3.5",
+    "7.3B.3.3a",
+    "7.3B.3.4",
+    "7.3B.3.5"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "multi-radio-dual-connectivity-clause-7-4b",
+   "title": "Multi-Radio Dual Connectivity — Maximum input level for DC in FR1 (7.4B)",
+   "summary": "This topic covers multi-Radio Dual Connectivity material in the listed clauses between 7.4B.1 and 7.10B.3.",
+   "clauses": [
+    "7.4B.1",
+    "7.4B.2",
+    "7.4B.3",
+    "7.4B.4",
+    "7.4B.5",
+    "7.5B.1",
+    "7.5B.2",
+    "7.5B.3",
+    "7.5B.4",
+    "7.5B.5",
+    "7.6B.2",
+    "7.6B.3",
+    "7.6B.4",
+    "7.7B.1",
+    "7.7B.2",
+    "7.7B.3",
+    "7.7B.4",
+    "7.7B.5",
+    "7.8B.2",
+    "7.9B.1",
+    "7.9B.2",
+    "7.9B.3",
+    "7.9B.4",
+    "7.9B.5",
+    "7.10B.1",
+    "7.10B.3"
+   ],
+   "related": [
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "nr-rf-requirements-and-applicability",
+   "title": "NR RF Requirements and Applicability",
+   "summary": "This topic covers the material in clause 4 on general.",
+   "clauses": [
+    "4.1",
+    "4.2",
+    "4.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-operating-bands-and-channel-arrangement",
+   "title": "NR UE Operating bands and channel arrangement",
+   "summary": "This topic covers the material in clause 5 on operating bands and channel arrangement.",
+   "clauses": [
+    "5.1",
+    "5.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-transmitter-characteristics",
+   "title": "NR UE Transmitter characteristics",
+   "summary": "This topic covers the material in clause 6 on transmitter characteristics.",
+   "clauses": [
+    "6.1",
+    "6.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-receiver-characteristics",
+   "title": "NR UE Receiver characteristics",
+   "summary": "This topic covers the material in clause 7 on receiver characteristics.",
+   "clauses": [
+    "7.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-measurement-channels",
+   "title": "NR UE Measurement channels",
+   "summary": "This topic covers the material in clause A on measurement channels.",
+   "clauses": [
+    "A.1",
+    "A.2.1",
+    "A.2.2",
+    "A.3.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-modified-mpr-behavior",
+   "title": "NR UE Modified MPR behavior",
+   "summary": "This topic covers the material in clause H on modified MPR behavior.",
+   "clauses": [
+    "H"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-ue-dual-uplink-interferer",
+   "title": "NR UE Dual uplink interferer",
+   "summary": "This topic covers the material in clause I on dual uplink interferer.",
+   "clauses": [
+    "I"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "3.3"
+ ]
+}

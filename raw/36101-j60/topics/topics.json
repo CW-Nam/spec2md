@@ -1,0 +1,1343 @@
+{
+ "spec": "TS 36.101",
+ "version": "19.6.0",
+ "topics": [
+  {
+   "id": "cellular-iot",
+   "title": "Cellular Iot",
+   "summary": "Radio and performance requirements for LTE-M, NB-IoT and coverage-enhanced LTE UEs.",
+   "clauses": [
+    "5.5E",
+    "5.5F",
+    "5.6F",
+    "8.11",
+    "8.11.1.1",
+    "8.11.1.2",
+    "8.11.2",
+    "8.11.3",
+    "8.12.1",
+    "8.12.2",
+    "8.12.3"
+   ],
+   "related": [
+    "cellular-iot-clause-9"
+   ]
+  },
+  {
+   "id": "cellular-iot-clause-9",
+   "title": "Cellular Iot — Reporting of Channel State Information (9)",
+   "summary": "This topic covers cellular Iot material in the listed clauses between 9.8 and 9.14.1.",
+   "clauses": [
+    "9.8",
+    "9.8.1",
+    "9.8.2",
+    "9.8.3",
+    "9.8.4",
+    "9.8.5",
+    "9.14",
+    "9.14.1"
+   ],
+   "related": [
+    "cellular-iot"
+   ]
+  },
+  {
+   "id": "lte-mimo-and-csi",
+   "title": "LTE MIMO and CSI",
+   "summary": "LTE UE MIMO radio requirements and CSI feedback.",
+   "clauses": [
+    "5.5B",
+    "5.6B",
+    "6.8B",
+    "6.8B.1",
+    "7.6B"
+   ],
+   "related": [
+    "lte-mimo-and-csi-clause-8-10",
+    "lte-mimo-and-csi-clause-8-10-3",
+    "lte-mimo-and-csi-clause-8-15",
+    "lte-mimo-and-csi-clause-9-1",
+    "lte-mimo-and-csi-clause-9-3-1",
+    "lte-mimo-and-csi-clause-9-3-8",
+    "lte-mimo-and-csi-clause-9-4",
+    "lte-mimo-and-csi-clause-9-7"
+   ]
+  },
+  {
+   "id": "lte-mimo-and-csi-clause-8-10",
+   "title": "LTE MIMO and CSI — Demodulation (4 receiver antenna ports) (8.10)",
+   "summary": "This topic covers lTE MIMO and CSI material in the listed clauses between 8.10 and 8.10.2.",
+   "clauses": [
+    "8.10",
+    "8.10.1.1",
+    "8.10.1.1.1",
+    "8.10.1.1.1A",
+    "8.10.1.1.2",
+    "8.10.1.1.3",
+    "8.10.1.1.4",
+    "8.10.1.1.4A",
+    "8.10.1.1.5",
+    "8.10.1.1.5A",
+    "8.10.1.1.5B",
+    "8.10.1.1.6",
+    "8.10.1.1.6A",
+    "8.10.1.1.6B",
+    "8.10.1.1.7",
+    "8.10.1.1.7A",
+    "8.10.1.1.8",
+    "8.10.1.1.9",
+    "8.10.1.1.9A",
+    "8.10.1.1.10",
+    "8.10.1.1.11",
+    "8.10.1.1.12",
+    "8.10.1.1.13",
+    "8.10.1.1.14",
+    "8.10.1.2",
+    "8.10.1.2.1",
+    "8.10.1.2.1A",
+    "8.10.1.2.2",
+    "8.10.1.2.3",
+    "8.10.1.2.4",
+    "8.10.1.2.4A",
+    "8.10.1.2.5",
+    "8.10.1.2.5A",
+    "8.10.1.2.5B",
+    "8.10.1.2.6",
+    "8.10.1.2.6A",
+    "8.10.1.2.6B",
+    "8.10.1.2.7",
+    "8.10.1.2.7A",
+    "8.10.1.2.8",
+    "8.10.1.2.9",
+    "8.10.1.2.9A",
+    "8.10.1.2.10",
+    "8.10.1.2.11",
+    "8.10.1.2.12",
+    "8.10.1.2.13",
+    "8.10.1.2.14",
+    "8.10.2"
+   ],
+   "related": [
+    "lte-mimo-and-csi"
+   ]
+  },
+  {
+   "id": "lte-mimo-and-csi-clause-8-10-3",
+   "title": "LTE MIMO and CSI — PHICH (8.10.3)",
+   "summary": "This topic covers lTE MIMO and CSI material in the listed clauses between 8.10.3 and 8.10.4.",
+   "clauses": [
+    "8.10.3",
+    "8.10.4"
+   ],
+   "related": [
+    "lte-mimo-and-csi"
+   ]
+  },
+  {
+   "id": "lte-mimo-and-csi-clause-8-15",
+   "title": "LTE MIMO and CSI — Demodulation (8 receiver antenna ports) (8.15)",
+   "summary": "This topic covers lTE MIMO and CSI material in the listed clauses between 8.15.1 and 8.15.2.",
+   "clauses": [
+    "8.15.1",
+    "8.15.2"
+   ],
+   "related": [
+    "lte-mimo-and-csi"
+   ]
+  },
+  {
+   "id": "lte-mimo-and-csi-clause-9-1",
+   "title": "LTE MIMO and CSI (9.1)",
+   "summary": "This topic covers lTE MIMO and CSI material in the listed clauses between 9.1 and 9.2.7.",
+   "clauses": [
+    "9.1",
+    "9.1.1",
+    "9.2",
+    "9.2.1",
+    "9.2.2",
+    "9.2.3",
+    "9.2.4",
+    "9.2.5",
+    "9.2.6",
+    "9.2.7"
+   ],
+   "related": [
+    "lte-mimo-and-csi"
+   ]
+  },
+  {
+   "id": "lte-mimo-and-csi-clause-9-3-1",
+   "title": "LTE MIMO and CSI — Frequency-selective scheduling mode (9.3.1)",
+   "summary": "This topic covers lTE MIMO and CSI material in the listed clauses between 9.3.1 and 9.3.7.",
+   "clauses": [
+    "9.3.1",
+    "9.3.2",
+    "9.3.3",
+    "9.3.4",
+    "9.3.5",
+    "9.3.6",
+    "9.3.7"
+   ],
+   "related": [
+    "lte-mimo-and-csi"
+   ]
+  },
+  {
+   "id": "lte-mimo-and-csi-clause-9-3-8",
+   "title": "LTE MIMO and CSI — Additional requirements for enhanced receiver Type B (9.3.8)",
+   "summary": "This topic covers additional requirements for enhanced receiver Type B in clause 9.3.8.",
+   "clauses": [
+    "9.3.8"
+   ],
+   "related": [
+    "lte-mimo-and-csi"
+   ]
+  },
+  {
+   "id": "lte-mimo-and-csi-clause-9-4",
+   "title": "LTE MIMO and CSI — Reporting of Precoding Matrix Indicator (PMI) (9.4)",
+   "summary": "This topic covers lTE MIMO and CSI material in the listed clauses between 9.4 and 9.5.5.",
+   "clauses": [
+    "9.4",
+    "9.4.1.1",
+    "9.4.1.2",
+    "9.4.1.3",
+    "9.4.1.4",
+    "9.4.2",
+    "9.5",
+    "9.5.1",
+    "9.5.2",
+    "9.5.3",
+    "9.5.4",
+    "9.5.5"
+   ],
+   "related": [
+    "lte-mimo-and-csi"
+   ]
+  },
+  {
+   "id": "lte-mimo-and-csi-clause-9-7",
+   "title": "LTE MIMO and CSI — CSI reporting (Single receiver antenna) (9.7)",
+   "summary": "This topic covers lTE MIMO and CSI material in the listed clauses between 9.7 and 9.13.1.",
+   "clauses": [
+    "9.7",
+    "9.7.1",
+    "9.7.2",
+    "9.9.1",
+    "9.9.2",
+    "9.9.3",
+    "9.9.4",
+    "9.10",
+    "9.10.1",
+    "9.10.2",
+    "9.11.1",
+    "9.12",
+    "9.12.1",
+    "9.12.2",
+    "9.13.1"
+   ],
+   "related": [
+    "lte-mimo-and-csi"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation",
+   "summary": "LTE UE band combinations, channel bandwidth and performance for carrier aggregation and combined CA/DC operation.",
+   "clauses": [
+    "5.5A"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation-clause-5-6a",
+    "carrier-aggregation-and-bandwidth-adaptation-clause-5-6a-1",
+    "carrier-aggregation-and-bandwidth-adaptation-clause-8-13-1",
+    "carrier-aggregation-and-bandwidth-adaptation-clause-8-13-3",
+    "carrier-aggregation-and-bandwidth-adaptation-clause-9",
+    "multi-radio-dual-connectivity"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-5-6a",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — Channel bandwidth for CA (5.6A)",
+   "summary": "This topic covers channel bandwidth for CA in clause 5.6A.",
+   "clauses": [
+    "5.6A"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-5-6a-1",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — Channel bandwidths per operating band for CA (5.6A.1)",
+   "summary": "This topic covers channel bandwidths per operating band for CA in clause 5.6A.1.",
+   "clauses": [
+    "5.6A.1"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-8-13-1",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — FDD (CA and DC) (8.13.1)",
+   "summary": "This topic covers carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation material in the listed clauses between 8.13.1 and 8.13.2.",
+   "clauses": [
+    "8.13.1",
+    "8.13.2"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-8-13-3",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — TDD-FDD (CA and DC) (8.13.3)",
+   "summary": "This topic covers carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation material in the listed clauses between 8.13.3 and 8.13.3.7.",
+   "clauses": [
+    "8.13.3",
+    "8.13.3.1",
+    "8.13.3.2",
+    "8.13.3.3",
+    "8.13.3.4",
+    "8.13.3.5",
+    "8.13.3.6",
+    "8.13.3.7"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "carrier-aggregation-and-bandwidth-adaptation-clause-9",
+   "title": "Carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation — Reporting of Channel State Information (9)",
+   "summary": "This topic covers carrier Aggregation, Supplementary Uplink and Bandwidth Adaptation material in the listed clauses between 9.6 and 9.6.1.4.",
+   "clauses": [
+    "9.6",
+    "9.6.1.1",
+    "9.6.1.2",
+    "9.6.1.3",
+    "9.6.1.4"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "lte-sidelink-communication",
+   "title": "LTE Sidelink Communication",
+   "summary": "LTE ProSe and V2X sidelink RF and performance requirements.",
+   "clauses": [
+    "5.5D",
+    "5.5G",
+    "5.6D.1",
+    "5.6G.1",
+    "11",
+    "11.1.1",
+    "11.1.2",
+    "11.2",
+    "11.2.1",
+    "11.2.2",
+    "11.2.3",
+    "11.3",
+    "11.3.1",
+    "11.3.2",
+    "11.4",
+    "11.4.1",
+    "11.5",
+    "11.5.1",
+    "11.5.2",
+    "12",
+    "12.1.1",
+    "12.1.2",
+    "12.2",
+    "12.2.1",
+    "12.3",
+    "12.3.1",
+    "12.4",
+    "12.4.1",
+    "12.5",
+    "12.5.1",
+    "12.6",
+    "12.6.1",
+    "12.7",
+    "12.7.1",
+    "12.8",
+    "14",
+    "14.1.1",
+    "14.2",
+    "14.3",
+    "14.4",
+    "14.5",
+    "14.6",
+    "14.7",
+    "14.8",
+    "14.9",
+    "14.10",
+    "14.11"
+   ],
+   "related": []
+  },
+  {
+   "id": "multi-radio-dual-connectivity",
+   "title": "Multi-Radio Dual Connectivity",
+   "summary": "LTE UE dual connectivity band combinations and bandwidth.",
+   "clauses": [
+    "5.5C",
+    "5.6C"
+   ],
+   "related": [
+    "carrier-aggregation-and-bandwidth-adaptation"
+   ]
+  },
+  {
+   "id": "multicast-broadcast-services",
+   "title": "Multicast and Broadcast Services",
+   "summary": "LTE broadcast spectrum and MBMS demodulation performance.",
+   "clauses": [
+    "5.5H",
+    "5.6H",
+    "5.6H.1",
+    "10.1",
+    "10.1.1",
+    "10.2",
+    "10.2.1",
+    "10.3",
+    "10.3.1",
+    "10.3.2",
+    "10.3.3",
+    "10.4",
+    "10.4.1",
+    "10.4.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "aerial-ue-communication",
+   "title": "Aerial UE Communication",
+   "summary": "LTE operating bands for aerial UEs.",
+   "clauses": [
+    "5.5K"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-rf-requirements-and-applicability",
+   "title": "LTE RF Requirements and Applicability",
+   "summary": "This topic covers the material in clause 4 on general.",
+   "clauses": [
+    "4.1",
+    "4.2",
+    "4.3A",
+    "4.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-ue-operating-bands-and-channel-arrangement",
+   "title": "LTE UE Operating bands and channel arrangement",
+   "summary": "This topic covers the material in clause 5 on operating bands and channel arrangement.",
+   "clauses": [
+    "5.1",
+    "5.5",
+    "5.6",
+    "5.6.1",
+    "5.7.1",
+    "5.7.1A",
+    "5.7.1F",
+    "5.7.1H",
+    "5.7.2",
+    "5.7.2A",
+    "5.7.2F",
+    "5.7.3",
+    "5.7.3F",
+    "5.7.3H",
+    "5.7.4",
+    "5.7.4A",
+    "5.7.4E",
+    "5.7.4F"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-ue-transmitter-characteristics",
+   "title": "LTE UE Transmitter characteristics",
+   "summary": "This topic covers the material in clause 6 on transmitter characteristics.",
+   "clauses": [
+    "6.1"
+   ],
+   "related": [
+    "lte-ue-transmitter-characteristics-clause-6-2-2",
+    "lte-ue-transmitter-characteristics-clause-6-2-4a",
+    "lte-ue-transmitter-characteristics-clause-6-2-5",
+    "lte-ue-transmitter-characteristics-clause-6-3",
+    "lte-ue-transmitter-characteristics-clause-6-6",
+    "lte-ue-transmitter-characteristics-clause-6-6-3",
+    "lte-ue-transmitter-characteristics-clause-6-7"
+   ]
+  },
+  {
+   "id": "lte-ue-transmitter-characteristics-clause-6-2-2",
+   "title": "LTE UE Transmitter characteristics — UE maximum output power (6.2.2)",
+   "summary": "This topic covers lTE UE Transmitter characteristics material in the listed clauses between 6.2.2 and 6.2.4.",
+   "clauses": [
+    "6.2.2",
+    "6.2.2A",
+    "6.2.2B",
+    "6.2.2D",
+    "6.2.2E",
+    "6.2.2F",
+    "6.2.2G",
+    "6.2.2K",
+    "6.2.3",
+    "6.2.3A",
+    "6.2.3B",
+    "6.2.3D",
+    "6.2.3E",
+    "6.2.3F",
+    "6.2.3G",
+    "6.2.3K",
+    "6.2.4"
+   ],
+   "related": [
+    "lte-ue-transmitter-characteristics"
+   ]
+  },
+  {
+   "id": "lte-ue-transmitter-characteristics-clause-6-2-4a",
+   "title": "LTE UE Transmitter characteristics — UE maximum output power with additional requirements for CA (6.2.4A)",
+   "summary": "This topic covers lTE UE Transmitter characteristics material in the listed clauses between 6.2.4A and 6.2.4G.",
+   "clauses": [
+    "6.2.4A",
+    "6.2.4A.1",
+    "6.2.4A.2",
+    "6.2.4A.3",
+    "6.2.4A.4",
+    "6.2.4A.5",
+    "6.2.4A.6",
+    "6.2.4A.7",
+    "6.2.4A.8",
+    "6.2.4A.10",
+    "6.2.4A.11",
+    "6.2.4A.12",
+    "6.2.4A.13",
+    "6.2.4A.14",
+    "6.2.4A.15",
+    "6.2.4B",
+    "6.2.4D",
+    "6.2.4E",
+    "6.2.4F",
+    "6.2.4G"
+   ],
+   "related": [
+    "lte-ue-transmitter-characteristics"
+   ]
+  },
+  {
+   "id": "lte-ue-transmitter-characteristics-clause-6-2-5",
+   "title": "LTE UE Transmitter characteristics — Configured transmitted power (6.2.5)",
+   "summary": "This topic covers lTE UE Transmitter characteristics material in the listed clauses between 6.2.5 and 6.2.5K.",
+   "clauses": [
+    "6.2.5",
+    "6.2.5A",
+    "6.2.5B",
+    "6.2.5C",
+    "6.2.5D",
+    "6.2.5F",
+    "6.2.5G",
+    "6.2.5K"
+   ],
+   "related": [
+    "lte-ue-transmitter-characteristics"
+   ]
+  },
+  {
+   "id": "lte-ue-transmitter-characteristics-clause-6-3",
+   "title": "LTE UE Transmitter characteristics — Output power dynamics (6.3)",
+   "summary": "This topic covers lTE UE Transmitter characteristics material in the listed clauses between 6.3.2 and 6.5.2G.",
+   "clauses": [
+    "6.3.2",
+    "6.3.2A",
+    "6.3.2B",
+    "6.3.2D",
+    "6.3.2F",
+    "6.3.2G",
+    "6.3.3",
+    "6.3.3A",
+    "6.3.3B",
+    "6.3.3D",
+    "6.3.3F",
+    "6.3.3G",
+    "6.3.4",
+    "6.3.4A",
+    "6.3.4B",
+    "6.3.4D",
+    "6.3.4F",
+    "6.3.4G",
+    "6.3.5",
+    "6.3.5A",
+    "6.3.5B",
+    "6.3.5D",
+    "6.3.5E",
+    "6.3.5F",
+    "6.3.5G",
+    "6.5.1",
+    "6.5.1A",
+    "6.5.1B",
+    "6.5.1D",
+    "6.5.1E",
+    "6.5.1F",
+    "6.5.1G",
+    "6.5.2",
+    "6.5.2A",
+    "6.5.2B",
+    "6.5.2D",
+    "6.5.2E",
+    "6.5.2F",
+    "6.5.2G"
+   ],
+   "related": [
+    "lte-ue-transmitter-characteristics"
+   ]
+  },
+  {
+   "id": "lte-ue-transmitter-characteristics-clause-6-6",
+   "title": "LTE UE Transmitter characteristics — Output RF spectrum emissions (6.6)",
+   "summary": "This topic covers lTE UE Transmitter characteristics material in the listed clauses between 6.6 and 6.6.2G.",
+   "clauses": [
+    "6.6",
+    "6.6.1",
+    "6.6.1A",
+    "6.6.1B",
+    "6.6.1F",
+    "6.6.1G",
+    "6.6.2",
+    "6.6.2B",
+    "6.6.2D",
+    "6.6.2F",
+    "6.6.2G"
+   ],
+   "related": [
+    "lte-ue-transmitter-characteristics"
+   ]
+  },
+  {
+   "id": "lte-ue-transmitter-characteristics-clause-6-6-3",
+   "title": "LTE UE Transmitter characteristics — Spurious emissions (6.6.3)",
+   "summary": "This topic covers lTE UE Transmitter characteristics material in the listed clauses between 6.6.3 and 6.6.3K.",
+   "clauses": [
+    "6.6.3",
+    "6.6.3.1",
+    "6.6.3.1A",
+    "6.6.3.2",
+    "6.6.3.2A",
+    "6.6.3.3",
+    "6.6.3.3A",
+    "6.6.3B",
+    "6.6.3D",
+    "6.6.3F",
+    "6.6.3G",
+    "6.6.3K"
+   ],
+   "related": [
+    "lte-ue-transmitter-characteristics"
+   ]
+  },
+  {
+   "id": "lte-ue-transmitter-characteristics-clause-6-7",
+   "title": "LTE UE Transmitter characteristics — Transmit intermodulation (6.7)",
+   "summary": "This topic covers lTE UE Transmitter characteristics material in the listed clauses between 6.7 and 6.8G.",
+   "clauses": [
+    "6.7",
+    "6.7.1",
+    "6.7.1A",
+    "6.7.1B",
+    "6.7.1F",
+    "6.7.1G",
+    "6.8G"
+   ],
+   "related": [
+    "lte-ue-transmitter-characteristics"
+   ]
+  },
+  {
+   "id": "lte-ue-receiver-characteristics",
+   "title": "LTE UE Receiver characteristics",
+   "summary": "This topic covers the material in clause 7 on receiver characteristics.",
+   "clauses": [
+    "7.1",
+    "7.2"
+   ],
+   "related": [
+    "lte-ue-receiver-characteristics-clause-7-3",
+    "lte-ue-receiver-characteristics-clause-7-3-1a",
+    "lte-ue-receiver-characteristics-clause-7-3-1e",
+    "lte-ue-receiver-characteristics-clause-7-4"
+   ]
+  },
+  {
+   "id": "lte-ue-receiver-characteristics-clause-7-3",
+   "title": "LTE UE Receiver characteristics — Reference sensitivity power level (7.3)",
+   "summary": "This topic covers lTE UE Receiver characteristics material in the listed clauses between 7.3 and 7.3.1.",
+   "clauses": [
+    "7.3",
+    "7.3.1"
+   ],
+   "related": [
+    "lte-ue-receiver-characteristics"
+   ]
+  },
+  {
+   "id": "lte-ue-receiver-characteristics-clause-7-3-1a",
+   "title": "LTE UE Receiver characteristics — Minimum requirements (QPSK) for CA (7.3.1A)",
+   "summary": "This topic covers lTE UE Receiver characteristics material in the listed clauses between 7.3.1A and 7.3.1D.",
+   "clauses": [
+    "7.3.1A",
+    "7.3.1B",
+    "7.3.1D"
+   ],
+   "related": [
+    "lte-ue-receiver-characteristics"
+   ]
+  },
+  {
+   "id": "lte-ue-receiver-characteristics-clause-7-3-1e",
+   "title": "LTE UE Receiver characteristics — Minimum requirements (QPSK) for UE category 0, M1, M2 and 1bis (7.3.1E)",
+   "summary": "This topic covers lTE UE Receiver characteristics material in the listed clauses between 7.3.1E and 7.3.1H.",
+   "clauses": [
+    "7.3.1E",
+    "7.3.1F",
+    "7.3.1G",
+    "7.3.1H"
+   ],
+   "related": [
+    "lte-ue-receiver-characteristics"
+   ]
+  },
+  {
+   "id": "lte-ue-receiver-characteristics-clause-7-4",
+   "title": "LTE UE Receiver characteristics — Maximum input level (7.4)",
+   "summary": "This topic covers lTE UE Receiver characteristics material in the listed clauses between 7.4 and 7.10.1G.",
+   "clauses": [
+    "7.4",
+    "7.4.1",
+    "7.4.1A",
+    "7.4.1B",
+    "7.4.1D",
+    "7.4.1F",
+    "7.4.1G",
+    "7.4.1H",
+    "7.5",
+    "7.5.1",
+    "7.5.1A",
+    "7.5.1B",
+    "7.5.1D",
+    "7.5.1F",
+    "7.5.1G",
+    "7.5.1H",
+    "7.6",
+    "7.6.1",
+    "7.6.2",
+    "7.6.3",
+    "7.7",
+    "7.7.1",
+    "7.7.1A",
+    "7.7.1B",
+    "7.7.1D",
+    "7.7.1F",
+    "7.7.1G",
+    "7.7.1H",
+    "7.8",
+    "7.8.1",
+    "7.8.1A",
+    "7.8.1B",
+    "7.8.1D",
+    "7.8.1F",
+    "7.8.1G",
+    "7.8.1H",
+    "7.9",
+    "7.9.1",
+    "7.9.1A",
+    "7.10.1A",
+    "7.10.1G"
+   ],
+   "related": [
+    "lte-ue-receiver-characteristics"
+   ]
+  },
+  {
+   "id": "lte-ue-performance-requirement",
+   "title": "LTE UE Performance requirement",
+   "summary": "This topic covers the material in clause 8 on performance requirement.",
+   "clauses": [
+    "8",
+    "8.1.1",
+    "8.1.2.1",
+    "8.1.2.2",
+    "8.1.2.2A",
+    "8.1.2.3",
+    "8.1.2.3A",
+    "8.1.2.3B",
+    "8.1.2.3C",
+    "8.1.2.3D",
+    "8.1.2.3E",
+    "8.1.2.4",
+    "8.1.2.5",
+    "8.1.2.6",
+    "8.1.2.7",
+    "8.1.2.8",
+    "8.1.2.8A",
+    "8.1.2.9",
+    "8.1.2.10",
+    "8.1.2.11",
+    "8.1.2.12",
+    "8.1.3"
+   ],
+   "related": [
+    "lte-ue-performance-requirement-clause-8-2-1",
+    "lte-ue-performance-requirement-clause-8-2-2",
+    "lte-ue-performance-requirement-clause-8-2-3",
+    "lte-ue-performance-requirement-clause-8-3-1",
+    "lte-ue-performance-requirement-clause-8-3-2",
+    "lte-ue-performance-requirement-clause-8-4",
+    "lte-ue-performance-requirement-clause-8-7",
+    "lte-ue-performance-requirement-clause-8-7-13",
+    "lte-ue-performance-requirement-clause-8-8"
+   ]
+  },
+  {
+   "id": "lte-ue-performance-requirement-clause-8-2-1",
+   "title": "LTE UE Performance requirement — FDD (Fixed Reference Channel) (8.2.1)",
+   "summary": "This topic covers lTE UE Performance requirement material in the listed clauses between 8.2.1 and 8.2.1.10.",
+   "clauses": [
+    "8.2.1",
+    "8.2.1.1",
+    "8.2.1.2",
+    "8.2.1.3",
+    "8.2.1.4.1",
+    "8.2.1.4.1A",
+    "8.2.1.4.1B",
+    "8.2.1.4.1C",
+    "8.2.1.4.1D",
+    "8.2.1.4.1E",
+    "8.2.1.4.1F",
+    "8.2.1.4.2",
+    "8.2.1.4.2A",
+    "8.2.1.4.3",
+    "8.2.1.4.3A",
+    "8.2.1.4.4",
+    "8.2.1.7",
+    "8.2.1.8",
+    "8.2.1.9",
+    "8.2.1.10"
+   ],
+   "related": [
+    "lte-ue-performance-requirement"
+   ]
+  },
+  {
+   "id": "lte-ue-performance-requirement-clause-8-2-2",
+   "title": "LTE UE Performance requirement — TDD (Fixed Reference Channel) (8.2.2)",
+   "summary": "This topic covers lTE UE Performance requirement material in the listed clauses between 8.2.2 and 8.2.2.9.",
+   "clauses": [
+    "8.2.2",
+    "8.2.2.1",
+    "8.2.2.2",
+    "8.2.2.3",
+    "8.2.2.4.1",
+    "8.2.2.4.1A",
+    "8.2.2.4.1B",
+    "8.2.2.4.1C",
+    "8.2.2.4.1D",
+    "8.2.2.4.1E",
+    "8.2.2.4.1F",
+    "8.2.2.4.2",
+    "8.2.2.4.2A",
+    "8.2.2.4.3",
+    "8.2.2.4.3A",
+    "8.2.2.4.5",
+    "8.2.2.7",
+    "8.2.2.8",
+    "8.2.2.9"
+   ],
+   "related": [
+    "lte-ue-performance-requirement"
+   ]
+  },
+  {
+   "id": "lte-ue-performance-requirement-clause-8-2-3",
+   "title": "LTE UE Performance requirement — TDD FDD CA (Fixed Reference Channel) (8.2.3)",
+   "summary": "This topic covers lTE UE Performance requirement material in the listed clauses between 8.2.3 and 8.2.4.",
+   "clauses": [
+    "8.2.3",
+    "8.2.3.1",
+    "8.2.3.2",
+    "8.2.3.3",
+    "8.2.3.4",
+    "8.2.3.5",
+    "8.2.4"
+   ],
+   "related": [
+    "lte-ue-performance-requirement"
+   ]
+  },
+  {
+   "id": "lte-ue-performance-requirement-clause-8-3-1",
+   "title": "LTE UE Performance requirement — FDD (8.3.1)",
+   "summary": "This topic covers lTE UE Performance requirement material in the listed clauses between 8.3.1 and 8.3.1.4.",
+   "clauses": [
+    "8.3.1",
+    "8.3.1.1",
+    "8.3.1.1A",
+    "8.3.1.1B",
+    "8.3.1.1C",
+    "8.3.1.1D",
+    "8.3.1.1E",
+    "8.3.1.1F",
+    "8.3.1.1G",
+    "8.3.1.1H",
+    "8.3.1.1I",
+    "8.3.1.2",
+    "8.3.1.2A",
+    "8.3.1.3",
+    "8.3.1.4"
+   ],
+   "related": [
+    "lte-ue-performance-requirement"
+   ]
+  },
+  {
+   "id": "lte-ue-performance-requirement-clause-8-3-2",
+   "title": "LTE UE Performance requirement — TDD (8.3.2)",
+   "summary": "This topic covers lTE UE Performance requirement material in the listed clauses between 8.3.2 and 8.3.3.",
+   "clauses": [
+    "8.3.2",
+    "8.3.2.1",
+    "8.3.2.1A",
+    "8.3.2.1B",
+    "8.3.2.1C",
+    "8.3.2.1D",
+    "8.3.2.1E",
+    "8.3.2.1F",
+    "8.3.2.1G",
+    "8.3.2.1H",
+    "8.3.2.1I",
+    "8.3.2.1J",
+    "8.3.2.2",
+    "8.3.2.2A",
+    "8.3.2.3",
+    "8.3.2.4",
+    "8.3.2.5",
+    "8.3.3"
+   ],
+   "related": [
+    "lte-ue-performance-requirement"
+   ]
+  },
+  {
+   "id": "lte-ue-performance-requirement-clause-8-4",
+   "title": "LTE UE Performance requirement — Demodulation of PDCCH/PCFICH (8.4)",
+   "summary": "This topic covers lTE UE Performance requirement material in the listed clauses between 8.4 and 8.6.2.",
+   "clauses": [
+    "8.4",
+    "8.4.1",
+    "8.4.2",
+    "8.4.3",
+    "8.5",
+    "8.5.1",
+    "8.5.2",
+    "8.6",
+    "8.6.1",
+    "8.6.2"
+   ],
+   "related": [
+    "lte-ue-performance-requirement"
+   ]
+  },
+  {
+   "id": "lte-ue-performance-requirement-clause-8-7",
+   "title": "LTE UE Performance requirement — Sustained downlink data rate provided by lower layers (8.7)",
+   "summary": "This topic covers lTE UE Performance requirement material in the listed clauses between 8.7 and 8.7.12.",
+   "clauses": [
+    "8.7",
+    "8.7.1",
+    "8.7.2",
+    "8.7.3",
+    "8.7.4",
+    "8.7.5",
+    "8.7.6",
+    "8.7.7",
+    "8.7.8",
+    "8.7.9",
+    "8.7.10",
+    "8.7.11",
+    "8.7.12"
+   ],
+   "related": [
+    "lte-ue-performance-requirement"
+   ]
+  },
+  {
+   "id": "lte-ue-performance-requirement-clause-8-7-13",
+   "title": "LTE UE Performance requirement — FDD DC (4 Rx) (8.7.13)",
+   "summary": "This topic covers lTE UE Performance requirement material in the listed clauses between 8.7.13 and 8.7.19.",
+   "clauses": [
+    "8.7.13",
+    "8.7.14",
+    "8.7.15",
+    "8.7.16",
+    "8.7.17",
+    "8.7.18",
+    "8.7.19"
+   ],
+   "related": [
+    "lte-ue-performance-requirement"
+   ]
+  },
+  {
+   "id": "lte-ue-performance-requirement-clause-8-8",
+   "title": "LTE UE Performance requirement — Demodulation of EPDCCH (8.8)",
+   "summary": "This topic covers lTE UE Performance requirement material in the listed clauses between 8.8 and 8.14.2.",
+   "clauses": [
+    "8.8",
+    "8.8.1",
+    "8.8.2",
+    "8.8.3",
+    "8.8.4",
+    "8.8.5",
+    "8.8.6",
+    "8.9",
+    "8.9.1",
+    "8.9.2",
+    "8.9.3",
+    "8.9.4",
+    "8.14",
+    "8.14.1",
+    "8.14.2"
+   ],
+   "related": [
+    "lte-ue-performance-requirement"
+   ]
+  },
+  {
+   "id": "lte-ue-measurement-channels",
+   "title": "LTE UE Measurement channels",
+   "summary": "This topic covers the material in clause A on measurement channels.",
+   "clauses": [
+    "A.1"
+   ],
+   "related": [
+    "lte-ue-measurement-channels-clause-a-2-1",
+    "lte-ue-measurement-channels-clause-a-2-3",
+    "lte-ue-measurement-channels-clause-a-3-1",
+    "lte-ue-measurement-channels-clause-a-3-2",
+    "lte-ue-measurement-channels-clause-a-3-3",
+    "lte-ue-measurement-channels-clause-a-3-4",
+    "lte-ue-measurement-channels-clause-a-3-8",
+    "lte-ue-measurement-channels-clause-a-4"
+   ]
+  },
+  {
+   "id": "lte-ue-measurement-channels-clause-a-2-1",
+   "title": "LTE UE Measurement channels (A.2.1)",
+   "summary": "This topic covers lTE UE Measurement channels material in the listed clauses between A.2.1 and A.2.2.4.",
+   "clauses": [
+    "A.2.1",
+    "A.2.2.1",
+    "A.2.2.2",
+    "A.2.2.4"
+   ],
+   "related": [
+    "lte-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "lte-ue-measurement-channels-clause-a-2-3",
+   "title": "LTE UE Measurement channels — Reference measurement channels for TDD (A.2.3)",
+   "summary": "This topic covers lTE UE Measurement channels material in the listed clauses between A.2.3 and A.2.5.",
+   "clauses": [
+    "A.2.3",
+    "A.2.3.1",
+    "A.2.3.2",
+    "A.2.3.4",
+    "A.2.4",
+    "A.2.5"
+   ],
+   "related": [
+    "lte-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "lte-ue-measurement-channels-clause-a-3-1",
+   "title": "LTE UE Measurement channels (A.3.1)",
+   "summary": "This topic covers lTE UE Measurement channels material in the listed clauses between A.3.1 and A.3.1.1.",
+   "clauses": [
+    "A.3.1",
+    "A.3.1.1"
+   ],
+   "related": [
+    "lte-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "lte-ue-measurement-channels-clause-a-3-2",
+   "title": "LTE UE Measurement channels — Reference measurement channel for receiver characteristics (A.3.2)",
+   "summary": "This topic covers reference measurement channel for receiver characteristics in clause A.3.2.",
+   "clauses": [
+    "A.3.2"
+   ],
+   "related": [
+    "lte-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "lte-ue-measurement-channels-clause-a-3-3",
+   "title": "LTE UE Measurement channels — Reference measurement channels for PDSCH performance requirements (FDD) (A.3.3)",
+   "summary": "This topic covers lTE UE Measurement channels material in the listed clauses between A.3.3.1 and A.3.3.3.",
+   "clauses": [
+    "A.3.3.1",
+    "A.3.3.2",
+    "A.3.3.3"
+   ],
+   "related": [
+    "lte-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "lte-ue-measurement-channels-clause-a-3-4",
+   "title": "LTE UE Measurement channels — Reference measurement channels for PDSCH performance requirements (TDD) (A.3.4)",
+   "summary": "This topic covers lTE UE Measurement channels material in the listed clauses between A.3.4.1 and A.3.7.",
+   "clauses": [
+    "A.3.4.1",
+    "A.3.4.2",
+    "A.3.4.3.1",
+    "A.3.4.3.2",
+    "A.3.4.3.3",
+    "A.3.4.3.4",
+    "A.3.4.3.5",
+    "A.3.4.3.6",
+    "A.3.4.3.7",
+    "A.3.4.3.8",
+    "A.3.4.3.9",
+    "A.3.5",
+    "A.3.6",
+    "A.3.7"
+   ],
+   "related": [
+    "lte-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "lte-ue-measurement-channels-clause-a-3-8",
+   "title": "LTE UE Measurement channels — Reference measurement channels for MBMS performance requirements (A.3.8)",
+   "summary": "This topic covers lTE UE Measurement channels material in the listed clauses between A.3.8 and A.3.18.",
+   "clauses": [
+    "A.3.8",
+    "A.3.9.1",
+    "A.3.9.2",
+    "A.3.9.3",
+    "A.3.9.4",
+    "A.3.9.5",
+    "A.3.10",
+    "A.3.11",
+    "A.3.12",
+    "A.3.13",
+    "A.3.14",
+    "A.3.15",
+    "A.3.16",
+    "A.3.17",
+    "A.3.18"
+   ],
+   "related": [
+    "lte-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "lte-ue-measurement-channels-clause-a-4",
+   "title": "LTE UE Measurement channels — CSI reference measurement channels (A.4)",
+   "summary": "This topic covers lTE UE Measurement channels material in the listed clauses between A.4 and A.9.",
+   "clauses": [
+    "A.4",
+    "A.5.1",
+    "A.5.2",
+    "A.5.3",
+    "A.5.4",
+    "A.6.1",
+    "A.6.2",
+    "A.6.3",
+    "A.6.4",
+    "A.6.5",
+    "A.6.6",
+    "A.7.1",
+    "A.7.2",
+    "A.8.1",
+    "A.8.2",
+    "A.8.3",
+    "A.8.4",
+    "A.8.5",
+    "A.8.6",
+    "A.9"
+   ],
+   "related": [
+    "lte-ue-measurement-channels"
+   ]
+  },
+  {
+   "id": "lte-ue-propagation-conditions",
+   "title": "LTE UE Propagation conditions",
+   "summary": "This topic covers the material in clause B on propagation conditions.",
+   "clauses": [
+    "B.1.1",
+    "B.1.2",
+    "B.1.3",
+    "B.2",
+    "B.2.1",
+    "B.2.2",
+    "B.2.3",
+    "B.2.3A",
+    "B.2.3B",
+    "B.2.4",
+    "B.2.6",
+    "B.3",
+    "B.3A",
+    "B.3B",
+    "B.3C",
+    "B.4.1",
+    "B.4.1A",
+    "B.4.2",
+    "B.4.3",
+    "B.4.4",
+    "B.4.5",
+    "B.4.6",
+    "B.5",
+    "B.5.1",
+    "B.5.2",
+    "B.5.3",
+    "B.5.4",
+    "B.6",
+    "B.6.1",
+    "B.6.2",
+    "B.6.3",
+    "B.6.4",
+    "B.6.5",
+    "B.6.6",
+    "B.7",
+    "B.7.1",
+    "B.8",
+    "B.8.1",
+    "B.8.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-ue-downlink-physical-channels",
+   "title": "LTE UE Downlink Physical Channels",
+   "summary": "This topic covers the material in clause C on downlink Physical Channels.",
+   "clauses": [
+    "C.1",
+    "C.2",
+    "C.3",
+    "C.3.1",
+    "C.3.2",
+    "C.3.3",
+    "C.3.4",
+    "C.3.5",
+    "C.3.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-ue-characteristics-of-the-interfering-signal",
+   "title": "LTE UE Characteristics of the interfering signal",
+   "summary": "This topic covers the material in clause D on characteristics of the interfering signal.",
+   "clauses": [
+    "D.1",
+    "D.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-ue-environmental-conditions",
+   "title": "LTE UE Environmental conditions",
+   "summary": "This topic covers the material in clause E on environmental conditions.",
+   "clauses": [
+    "E.1",
+    "E.2",
+    "E.2.1",
+    "E.2.2",
+    "E.2.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-ue-transmit-modulation",
+   "title": "LTE UE Transmit modulation",
+   "summary": "This topic covers the material in clause F on transmit modulation.",
+   "clauses": [
+    "F.1",
+    "F.2",
+    "F.3",
+    "F.4",
+    "F.5.1",
+    "F.5.2",
+    "F.5.3",
+    "F.5.4",
+    "F.5.5",
+    "F.5.F",
+    "F.6",
+    "F.6.F",
+    "F.7"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-ue-reference-sensitivity-level-in-lower-snr",
+   "title": "LTE UE Reference sensitivity level in lower SNR",
+   "summary": "This topic covers the material in clause G on reference sensitivity level in lower SNR.",
+   "clauses": [
+    "G",
+    "G.1",
+    "G.2",
+    "G.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-ue-modified-mpr-behavior",
+   "title": "LTE UE Modified MPR behavior",
+   "summary": "This topic covers the material in clause H on modified MPR behavior.",
+   "clauses": [
+    "H.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "lte-ue-supported-post-antenna-gain",
+   "title": "LTE UE Supported Post Antenna Gain",
+   "summary": "This topic covers the material in clause I on supported Post Antenna Gain.",
+   "clauses": [
+    "I.1"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "3.3",
+  "5.6C.1",
+  "6.2.2C",
+  "6.3.2C",
+  "6.6.2A",
+  "6.6.2C",
+  "6.6.3A",
+  "6.6.3C",
+  "7.6A",
+  "9.4.1a",
+  "A.2.2.3",
+  "A.2.3.3"
+ ]
+}

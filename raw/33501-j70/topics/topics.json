@@ -1,0 +1,657 @@
+{
+ "spec": "TS 33.501",
+ "version": "19.7.0",
+ "topics": [
+  {
+   "id": "pdu-session-management",
+   "title": "PDU Session Management",
+   "summary": "Secondary authentication for access to external data networks.",
+   "clauses": [
+    "11.1.1",
+    "11.1.2",
+    "11.1.3",
+    "11.1.4"
+   ],
+   "related": [
+    "network-slicing",
+    "non-3gpp-access",
+    "access-traffic-steering-switching-and-splitting"
+   ]
+  },
+  {
+   "id": "network-slicing",
+   "title": "Network Slicing",
+   "summary": "5GS security for slice management, slice access and slice-specific authentication.",
+   "clauses": [
+    "5.13",
+    "14.4.1",
+    "14.4.2",
+    "15.1",
+    "15.2",
+    "15.3",
+    "15.4",
+    "16.1",
+    "16.2",
+    "16.3",
+    "16.4",
+    "16.5",
+    "16.6.2",
+    "16.6.3"
+   ],
+   "related": [
+    "pdu-session-management",
+    "non-public-networks",
+    "network-exposure"
+   ]
+  },
+  {
+   "id": "non-public-networks",
+   "title": "Non-Public Networks",
+   "summary": "5GS security and primary authentication for non-public networks.",
+   "clauses": [
+    "I.1",
+    "I.2.1",
+    "I.2.2",
+    "I.2.3",
+    "I.2.4",
+    "I.3.1",
+    "I.3.2",
+    "I.4",
+    "I.5",
+    "I.6",
+    "I.7.1",
+    "I.8.1",
+    "I.9.1",
+    "I.9.2",
+    "I.10.1",
+    "I.10.2",
+    "I.10.3",
+    "I.10.4",
+    "I.10.5",
+    "I.11",
+    "U.2",
+    "AB.1",
+    "AB.2",
+    "AB.3",
+    "AB.4",
+    "AB.5"
+   ],
+   "related": [
+    "network-slicing",
+    "network-exposure"
+   ]
+  },
+  {
+   "id": "ims-voice",
+   "title": "IMS Voice",
+   "summary": "Security for IMS emergency sessions and SRVCC.",
+   "clauses": [
+    "10.1",
+    "10.2.1",
+    "10.2.2",
+    "J.1.1",
+    "J.1.2",
+    "J.2.1",
+    "J.2.2"
+   ],
+   "related": [
+    "eps-interworking"
+   ]
+  },
+  {
+   "id": "eps-interworking",
+   "title": "EPS Interworking",
+   "summary": "Interworking security for mobility between EPS and 5GS.",
+   "clauses": [
+    "8.1",
+    "8.2",
+    "8.3.1",
+    "8.3.2",
+    "8.4.1",
+    "8.4.2",
+    "8.5.1",
+    "8.5.2",
+    "8.5.3",
+    "8.6.1",
+    "8.6.2",
+    "8.7"
+   ],
+   "related": [
+    "ims-voice"
+   ]
+  },
+  {
+   "id": "cellular-iot",
+   "title": "Cellular Iot",
+   "summary": "Security for Cellular IoT and MSGin5G.",
+   "clauses": [
+    "6.16.1",
+    "6.16.2",
+    "6.16.3",
+    "6.16.4",
+    "Y.1",
+    "Y.2",
+    "Y.3",
+    "Y.4",
+    "Y.5",
+    "Y.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "positioning",
+   "title": "Positioning",
+   "summary": "Security and privacy for 5GS location services.",
+   "clauses": [
+    "Q.1",
+    "Q.2"
+   ],
+   "related": [
+    "time-sensitive-communications"
+   ]
+  },
+  {
+   "id": "network-data-analytics",
+   "title": "Network Data Analytics",
+   "summary": "Security for enablers of network automation.",
+   "clauses": [
+    "X.1",
+    "X.2",
+    "X.3",
+    "X.4",
+    "X.5",
+    "X.6",
+    "X.7",
+    "X.8.1",
+    "X.8.2",
+    "X.9",
+    "X.10",
+    "X.11.1",
+    "X.11.2",
+    "X.11.3",
+    "X.12.1",
+    "X.12.2",
+    "X.12.3",
+    "X.12.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "extended-reality-services",
+   "title": "eXtended Reality Services",
+   "summary": "Protection of XR media information transported using CONNECT-UDP or UDP Options.",
+   "clauses": [
+    "18.1",
+    "18.2.1",
+    "18.2.2",
+    "18.2.3",
+    "18.2.4",
+    "18.2.5",
+    "18.2.6",
+    "18.2.7",
+    "18.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "multi-radio-dual-connectivity",
+   "title": "Multi-Radio Dual Connectivity",
+   "summary": "5GS security for dual connectivity.",
+   "clauses": [
+    "6.10.2",
+    "6.10.3",
+    "6.10.4",
+    "6.10.5",
+    "6.10.6",
+    "6.10.7"
+   ],
+   "related": []
+  },
+  {
+   "id": "security",
+   "title": "Security",
+   "summary": "5GS security architecture, security functions and baseline requirements.",
+   "clauses": [
+    "4.1",
+    "4.2.0",
+    "4.2.1",
+    "4.2.2",
+    "4.3",
+    "5.1.1",
+    "5.1.2",
+    "5.1.3",
+    "5.2.1",
+    "5.2.2",
+    "5.2.3",
+    "5.2.4",
+    "5.2.5",
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.3.4",
+    "5.3.5",
+    "5.3.6",
+    "5.3.7",
+    "5.3.8",
+    "5.3.9",
+    "5.3.10",
+    "5.4",
+    "5.5.1",
+    "5.5.2",
+    "5.5.3",
+    "5.6",
+    "5.8.1",
+    "5.8.2",
+    "5.8a",
+    "5.8b",
+    "5.9.1",
+    "5.9.2",
+    "5.9.3",
+    "5.9.4",
+    "5.10.1",
+    "5.10.2",
+    "5.11.1",
+    "5.11.2",
+    "5.12",
+    "6.0"
+   ],
+   "related": []
+  },
+  {
+   "id": "5g-primary-authentication",
+   "title": "5G Primary Authentication",
+   "summary": "5GS primary authentication, key agreement and supported EAP methods.",
+   "clauses": [
+    "6.1.1",
+    "6.1.2",
+    "6.1.3",
+    "6.1.4",
+    "6.1.5",
+    "14.1.1",
+    "14.1.2",
+    "14.1.3",
+    "14.1.4",
+    "B.2.1",
+    "B.2.2",
+    "B.3",
+    "F.2",
+    "F.3"
+   ],
+   "related": [
+    "5g-key-hierarchy-and-security-contexts",
+    "5g-access-stratum-security",
+    "5g-nas-security"
+   ]
+  },
+  {
+   "id": "5g-key-hierarchy-and-security-contexts",
+   "title": "5G Key Hierarchy and Security Contexts",
+   "summary": "Key derivation, security contexts, algorithm selection and security mode command.",
+   "clauses": [
+    "6.2.1",
+    "6.2.2",
+    "6.2.3",
+    "6.3.1",
+    "6.3.2",
+    "6.7.1",
+    "6.7.2",
+    "6.7.3",
+    "6.7.4",
+    "A.1.1",
+    "A.1.2",
+    "A.2",
+    "A.3",
+    "A.4",
+    "A.5",
+    "A.6",
+    "A.7.0",
+    "A.7.1",
+    "A.8",
+    "A.9",
+    "A.10",
+    "A.11",
+    "A.12",
+    "A.13",
+    "A.14.1",
+    "A.14.2",
+    "A.15.1",
+    "A.15.2",
+    "A.16",
+    "A.17",
+    "A.18",
+    "A.19",
+    "A.20",
+    "A.21",
+    "A.22",
+    "A.23",
+    "D.1",
+    "D.2.1",
+    "D.3.1",
+    "D.4.1",
+    "D.4.2",
+    "D.4.3",
+    "D.4.4",
+    "D.4.5",
+    "D.4.6",
+    "D.4.7"
+   ],
+   "related": [
+    "5g-primary-authentication",
+    "5g-access-stratum-security",
+    "5g-nas-security"
+   ]
+  },
+  {
+   "id": "5g-nas-security",
+   "title": "5G NAS Security",
+   "summary": "NAS integrity and confidentiality and protection of UE parameter updates.",
+   "clauses": [
+    "6.4.1",
+    "6.4.2",
+    "6.4.3",
+    "6.4.4",
+    "6.4.5",
+    "6.4.6",
+    "6.4.7",
+    "6.15.1",
+    "6.15.2"
+   ],
+   "related": [
+    "5g-primary-authentication",
+    "5g-key-hierarchy-and-security-contexts",
+    "5g-access-stratum-security"
+   ]
+  },
+  {
+   "id": "5g-access-stratum-security",
+   "title": "5G Access Stratum Security",
+   "summary": "5GS RRC and user plane security in normal operation, mobility and failure recovery.",
+   "clauses": [
+    "6.5.1",
+    "6.5.2",
+    "6.5.3",
+    "6.6.1",
+    "6.6.2",
+    "6.6.3",
+    "6.6.4",
+    "6.8.1",
+    "6.8.2",
+    "6.9.2",
+    "6.9.3",
+    "6.9.4",
+    "6.9.5",
+    "6.9.6",
+    "6.11",
+    "6.13",
+    "6.17.1",
+    "6.17.2"
+   ],
+   "related": [
+    "5g-primary-authentication",
+    "5g-key-hierarchy-and-security-contexts",
+    "5g-nas-security"
+   ]
+  },
+  {
+   "id": "subscriber-identity-privacy",
+   "title": "Subscriber Identity Privacy",
+   "summary": "Subscription identifier concealment, user consent and UE-assisted detection of false base stations.",
+   "clauses": [
+    "6.12.1",
+    "6.12.2",
+    "6.12.3",
+    "6.12.4",
+    "6.12.5",
+    "C.2",
+    "C.3.1",
+    "C.3.2",
+    "C.3.3",
+    "C.3.4",
+    "C.4.1",
+    "C.4.2",
+    "C.4.3",
+    "C.4.4",
+    "E.2",
+    "V.1.2",
+    "V.2",
+    "V.3",
+    "V.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "plmn-selection-and-roaming",
+   "title": "PLMN Selection and Roaming",
+   "summary": "Security for steering of roaming and inter-PLMN communication over N32.",
+   "clauses": [
+    "6.14.1",
+    "6.14.2",
+    "13.2.1",
+    "13.2.2",
+    "13.2.3",
+    "13.2.4",
+    "13.5",
+    "G.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "non-3gpp-access",
+   "title": "Non-3GPP Access",
+   "summary": "Security for trusted, untrusted, WLAN and wireline access.",
+   "clauses": [
+    "7.1",
+    "7.1a",
+    "7.2.1",
+    "7A.1",
+    "7A.2.1",
+    "7A.2.3",
+    "7A.2.4",
+    "7B.1",
+    "7B.2",
+    "7B.3",
+    "7B.4",
+    "7B.5",
+    "7B.6",
+    "7B.7.1",
+    "7B.7.2",
+    "7B.7.3",
+    "O.1",
+    "O.2",
+    "O.3",
+    "S.2",
+    "S.3.1",
+    "S.3.2",
+    "S.4",
+    "Z.1",
+    "Z.2",
+    "Z.3"
+   ],
+   "related": [
+    "access-traffic-steering-switching-and-splitting",
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "5g-core-interface-security",
+   "title": "5G Core Interface Security",
+   "summary": "Service-based and non-service-based interface protection, authorization and signaling monitoring.",
+   "clauses": [
+    "9.1.1",
+    "9.1.2",
+    "9.1.3",
+    "9.2",
+    "9.3",
+    "9.4",
+    "9.5",
+    "9.8.1",
+    "9.8.2",
+    "9.8.3",
+    "9.9",
+    "9.10",
+    "13.1.0",
+    "13.1.1",
+    "13.1.2",
+    "13.3.0",
+    "13.3.1",
+    "13.3.2",
+    "13.3.3",
+    "13.3.4",
+    "13.3.5",
+    "13.3.6",
+    "13.3.7",
+    "13.3.8",
+    "13.4.1",
+    "14.2.1",
+    "14.2.2",
+    "14.2.3",
+    "14.2.4",
+    "14.2.5",
+    "14.2.6",
+    "14.2.7",
+    "14.3.1",
+    "14.3.2",
+    "14.3.3",
+    "17.1",
+    "17.2",
+    "17.3",
+    "P.1",
+    "P.2",
+    "P.3",
+    "R"
+   ],
+   "related": []
+  },
+  {
+   "id": "network-exposure",
+   "title": "Network Exposure",
+   "summary": "5GS NEF exposure, authentication and authorization.",
+   "clauses": [
+    "12.1",
+    "12.2",
+    "12.3",
+    "12.4",
+    "12.5"
+   ],
+   "related": [
+    "network-slicing",
+    "non-public-networks"
+   ]
+  },
+  {
+   "id": "5g-lan-services",
+   "title": "5G Lan Services",
+   "summary": "Security for 5G LAN services.",
+   "clauses": [
+    "K.1",
+    "K.2",
+    "K.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "time-sensitive-communications",
+   "title": "Time Sensitive Communications and TSN Transport",
+   "summary": "Security for time-sensitive communication.",
+   "clauses": [
+    "L.1",
+    "L.2",
+    "L.3",
+    "L.4"
+   ],
+   "related": [
+    "positioning"
+   ]
+  },
+  {
+   "id": "integrated-access-and-backhaul",
+   "title": "Integrated Access and Backhaul",
+   "summary": "Security for Integrated Access and Backhaul.",
+   "clauses": [
+    "M.1",
+    "M.2.1",
+    "M.2.2",
+    "M.2.3",
+    "M.2.4",
+    "M.2.5",
+    "M.3.1",
+    "M.3.2",
+    "M.3.3",
+    "M.4",
+    "M.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "urllc",
+   "title": "URLLC",
+   "summary": "Security for ultra-reliable low-latency services.",
+   "clauses": [
+    "N.1",
+    "N.2.1",
+    "N.2.2"
+   ],
+   "related": []
+  },
+  {
+   "id": "edge-computing",
+   "title": "Edge Computing",
+   "summary": "Security for edge computing.",
+   "clauses": [
+    "T.1",
+    "T.2",
+    "T.3",
+    "T.4",
+    "T.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "multicast-broadcast-services",
+   "title": "Multicast and Broadcast Services",
+   "summary": "Security for 5GS multicast and broadcast services.",
+   "clauses": [
+    "W.1",
+    "W.2.1",
+    "W.2.2",
+    "W.3",
+    "W.4.1",
+    "W.4.2",
+    "W.4.3",
+    "W.4.4",
+    "W.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "access-traffic-steering-switching-and-splitting",
+   "title": "Access Traffic Steering, Switching and Splitting (ATSSS)",
+   "summary": "Security for access traffic steering, switching and splitting.",
+   "clauses": [
+    "AA.1",
+    "AA.2"
+   ],
+   "related": [
+    "non-3gpp-access",
+    "pdu-session-management"
+   ]
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "6.10.1",
+  "16.6.1",
+  "B.1",
+  "C.1",
+  "E.1",
+  "F.1",
+  "G.1",
+  "S.1",
+  "U.1",
+  "V.1.1"
+ ]
+}

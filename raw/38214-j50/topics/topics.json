@@ -1,0 +1,483 @@
+{
+ "spec": "TS 38.214",
+ "version": "19.5.0",
+ "topics": [
+  {
+   "id": "downlink-power-allocation",
+   "title": "Downlink Power Allocation",
+   "summary": "UE assumptions on downlink power allocation and EPRE ratios.",
+   "clauses": [
+    "4",
+    "4.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "pdsch-reception-procedure",
+   "title": "PDSCH Reception Procedure",
+   "summary": "General UE procedure for receiving PDSCH, including transmission schemes and code block group based transmission.",
+   "clauses": [
+    "5.1",
+    "5.1.1",
+    "5.1.7"
+   ],
+   "related": [
+    "pdsch-resource-allocation",
+    "pdsch-mcs-tbs",
+    "pdsch-resource-mapping",
+    "pdsch-processing-time"
+   ]
+  },
+  {
+   "id": "pdsch-resource-allocation",
+   "title": "PDSCH Resource Allocation",
+   "summary": "Time-domain, frequency-domain and PRB bundling resource allocation for PDSCH.",
+   "clauses": [
+    "5.1.2.1",
+    "5.1.2.1a",
+    "5.1.2.2",
+    "5.1.2.3"
+   ],
+   "related": [
+    "pdsch-reception-procedure"
+   ]
+  },
+  {
+   "id": "pdsch-mcs-tbs",
+   "title": "PDSCH Modulation, Code Rate and TBS",
+   "summary": "Determination of modulation order, target code rate, redundancy version and transport block size for PDSCH.",
+   "clauses": [
+    "5.1.3"
+   ],
+   "related": [
+    "pdsch-reception-procedure"
+   ]
+  },
+  {
+   "id": "pdsch-resource-mapping",
+   "title": "PDSCH Resource Mapping",
+   "summary": "Mapping of PDSCH to resource elements and rate matching.",
+   "clauses": [
+    "5.1.4"
+   ],
+   "related": [
+    "pdsch-reception-procedure"
+   ]
+  },
+  {
+   "id": "antenna-ports-quasi-co-location",
+   "title": "Antenna Ports Quasi Co-Location",
+   "summary": "UE assumptions on quasi co-location of antenna ports and TCI states.",
+   "clauses": [
+    "5.1.5"
+   ],
+   "related": [
+    "pdsch-reception-procedure"
+   ]
+  },
+  {
+   "id": "dl-reference-signal-reception",
+   "title": "Downlink Reference Signal Reception",
+   "summary": "UE reception procedures for CSI-RS, DM-RS, PT-RS and SRS for CLI.",
+   "clauses": [
+    "5.1.6.1",
+    "5.1.6.2",
+    "5.1.6.3",
+    "5.1.6.4",
+    "5.1.6.5"
+   ],
+   "related": [
+    "csi-framework"
+   ]
+  },
+  {
+   "id": "prs-reception",
+   "title": "PRS Reception Procedure",
+   "summary": "UE procedure for receiving positioning reference signals.",
+   "clauses": [
+    "5.1.6.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "csi-framework",
+   "title": "CSI Framework and Configuration",
+   "summary": "CSI reporting and resource settings and configurations.",
+   "clauses": [
+    "5.2",
+    "5.2.1",
+    "5.2.1.1",
+    "5.2.1.2",
+    "5.2.1.4",
+    "5.2.1.4.1",
+    "5.2.1.4.2"
+   ],
+   "related": [
+    "csi-report-quantities",
+    "csi-triggering-and-activation"
+   ]
+  },
+  {
+   "id": "csi-report-quantities",
+   "title": "CSI Report Quantity Reporting",
+   "summary": "Reporting procedures for L1-RSRP, L1-SINR, TDCP, PAI, SRS-RSRP, CLI-RSSI and CJT-related quantities.",
+   "clauses": [
+    "5.2.1.4.3",
+    "5.2.1.4.3a",
+    "5.2.1.4.3b",
+    "5.2.1.4.4",
+    "5.2.1.4.5",
+    "5.2.1.4.6",
+    "5.2.1.4.7",
+    "5.2.1.4.8",
+    "5.2.1.4.9",
+    "5.2.1.4.10",
+    "5.2.1.4.11"
+   ],
+   "related": [
+    "csi-framework"
+   ]
+  },
+  {
+   "id": "csi-triggering-and-activation",
+   "title": "CSI Triggering and Activation",
+   "summary": "Triggering and activation of aperiodic, semi-persistent and UE-initiated CSI reports and CSI-RS.",
+   "clauses": [
+    "5.2.1.5.1",
+    "5.2.1.5.1a",
+    "5.2.1.5.2",
+    "5.2.1.5.3",
+    "5.2.1.5.4"
+   ],
+   "related": [
+    "csi-framework"
+   ]
+  },
+  {
+   "id": "csi-processing-criteria",
+   "title": "CSI Processing Criteria",
+   "summary": "Criteria for CSI processing units and CSI computation time.",
+   "clauses": [
+    "5.2.1.6",
+    "5.4"
+   ],
+   "related": [
+    "csi-framework"
+   ]
+  },
+  {
+   "id": "csi-cqi-and-resources",
+   "title": "CQI and CSI Measurement Resources",
+   "summary": "CQI definition, CSI-RS, CSI-IM, reference resource and SRS/CLI measurement resources.",
+   "clauses": [
+    "5.2.2",
+    "5.2.2.1",
+    "5.2.2.3",
+    "5.2.2.4",
+    "5.2.2.5",
+    "5.2.2.6",
+    "5.2.2.7"
+   ],
+   "related": [
+    "csi-framework"
+   ]
+  },
+  {
+   "id": "pmi-type-i-codebooks",
+   "title": "Type I Codebooks",
+   "summary": "Type I single-panel and multi-panel codebooks and their refinements.",
+   "clauses": [
+    "5.2.2.2",
+    "5.2.2.2.1",
+    "5.2.2.2.1a",
+    "5.2.2.2.2",
+    "5.2.2.2.2a"
+   ],
+   "related": [
+    "pmi-type-ii-codebooks"
+   ]
+  },
+  {
+   "id": "pmi-type-ii-codebooks",
+   "title": "Type II and Enhanced Type II Codebooks",
+   "summary": "Type II, enhanced Type II and further enhanced Type II codebooks including port selection variants.",
+   "clauses": [
+    "5.2.2.2.3",
+    "5.2.2.2.4",
+    "5.2.2.2.5",
+    "5.2.2.2.5a",
+    "5.2.2.2.6",
+    "5.2.2.2.7"
+   ],
+   "related": [
+    "pmi-type-i-codebooks",
+    "pmi-cjt-codebooks"
+   ]
+  },
+  {
+   "id": "pmi-cjt-codebooks",
+   "title": "CJT Codebooks",
+   "summary": "Enhanced Type II codebooks for coherent joint transmission.",
+   "clauses": [
+    "5.2.2.2.8",
+    "5.2.2.2.9",
+    "5.2.2.2.9a"
+   ],
+   "related": [
+    "pmi-type-ii-codebooks"
+   ]
+  },
+  {
+   "id": "pmi-predicted-codebooks",
+   "title": "Predicted PMI Codebooks",
+   "summary": "Enhanced Type II codebooks for predicted PMI.",
+   "clauses": [
+    "5.2.2.2.10",
+    "5.2.2.2.11",
+    "5.2.2.2.11a"
+   ],
+   "related": [
+    "pmi-type-ii-codebooks",
+    "ai-ml-for-nr-air-interface"
+   ]
+  },
+  {
+   "id": "csi-reporting-on-pusch-pucch",
+   "title": "CSI Reporting on PUSCH and PUCCH",
+   "summary": "CSI reporting using PUSCH and PUCCH, CSI reporting for LTM and handover, and report priority rules.",
+   "clauses": [
+    "5.2.3",
+    "5.2.4",
+    "5.2.4a",
+    "5.2.5"
+   ],
+   "related": [
+    "csi-framework"
+   ]
+  },
+  {
+   "id": "pdsch-processing-time",
+   "title": "PDSCH Processing and Preparation Time",
+   "summary": "UE PDSCH processing procedure time, minimum scheduling offset delay and reception preparation time.",
+   "clauses": [
+    "5.3",
+    "5.3.1",
+    "5.5"
+   ],
+   "related": [
+    "pdsch-reception-procedure"
+   ]
+  },
+  {
+   "id": "pusch-transmission-procedure",
+   "title": "PUSCH Transmission Procedure",
+   "summary": "General UE procedure for transmitting PUSCH, transmission schemes, transform precoding and CBG-based transmission.",
+   "clauses": [
+    "6",
+    "6.1",
+    "6.1.1",
+    "6.1.3",
+    "6.1.5"
+   ],
+   "related": [
+    "pusch-resource-allocation",
+    "pusch-mcs-tbs",
+    "uplink-grant-scheduling"
+   ]
+  },
+  {
+   "id": "pusch-resource-allocation",
+   "title": "PUSCH Resource Allocation",
+   "summary": "Time-domain, frequency-domain, configured grant and muting resource allocation for PUSCH.",
+   "clauses": [
+    "6.1.2.1",
+    "6.1.2.1.1",
+    "6.1.2.1a",
+    "6.1.2.2",
+    "6.1.2.3",
+    "6.1.2.4"
+   ],
+   "related": [
+    "pusch-transmission-procedure",
+    "uplink-grant-scheduling"
+   ]
+  },
+  {
+   "id": "pusch-mcs-tbs",
+   "title": "PUSCH Modulation, RV and TBS",
+   "summary": "Determination of modulation order, redundancy version and transport block size for PUSCH.",
+   "clauses": [
+    "6.1.4"
+   ],
+   "related": [
+    "pusch-transmission-procedure"
+   ]
+  },
+  {
+   "id": "uplink-switching-and-tdw",
+   "title": "Uplink Switching and Time Domain Windows",
+   "summary": "Uplink switching and time domain windows for bundling PUSCH.",
+   "clauses": [
+    "6.1.6",
+    "6.1.7"
+   ],
+   "related": [
+    "pusch-transmission-procedure",
+    "uplink-transmission-switching"
+   ]
+  },
+  {
+   "id": "srs-sounding-procedure",
+   "title": "SRS Sounding Procedure",
+   "summary": "UE sounding procedures including frequency hopping, DL CSI acquisition, inter-carrier, positioning and SBFD.",
+   "clauses": [
+    "6.2.1",
+    "6.2.1.1",
+    "6.2.1.2",
+    "6.2.1.3",
+    "6.2.1.4",
+    "6.2.1.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "ul-dmrs-ptrs-transmission",
+   "title": "UL DM-RS and PT-RS Transmission",
+   "summary": "UE DM-RS and PT-RS transmission procedures.",
+   "clauses": [
+    "6.2.2",
+    "6.2.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "pusch-frequency-hopping",
+   "title": "PUSCH Frequency Hopping",
+   "summary": "UE PUSCH frequency hopping procedures for repetition types and SBFD.",
+   "clauses": [
+    "6.3.1",
+    "6.3.2",
+    "6.3.3"
+   ],
+   "related": [
+    "pusch-transmission-procedure"
+   ]
+  },
+  {
+   "id": "pusch-preparation-time",
+   "title": "PUSCH Preparation Procedure Time",
+   "summary": "UE PUSCH preparation procedure time.",
+   "clauses": [
+    "6.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "shared-spectrum-channel-access",
+   "title": "Operation with Shared Spectrum Channel Access",
+   "summary": "UE procedures for transmitting and receiving on a carrier with shared spectrum channel access.",
+   "clauses": [
+    "7"
+   ],
+   "related": []
+  },
+  {
+   "id": "sidelink-pssch-transmission",
+   "title": "Sidelink PSSCH Transmission",
+   "summary": "General sidelink PSSCH procedure including resource allocation and MCS determination.",
+   "clauses": [
+    "8",
+    "8.1",
+    "8.1.1",
+    "8.1.2",
+    "8.1.3",
+    "8.1.5",
+    "8.1.5A",
+    "8.1.6",
+    "8.1.7",
+    "8.3"
+   ],
+   "related": [
+    "sidelink-resource-selection"
+   ]
+  },
+  {
+   "id": "sidelink-resource-selection",
+   "title": "Sidelink Resource Selection",
+   "summary": "Determination of resource subsets, preferred and non-preferred resource sets for sidelink.",
+   "clauses": [
+    "8.1.4",
+    "8.1.4A",
+    "8.1.4C"
+   ],
+   "related": [
+    "sidelink-pssch-transmission"
+   ]
+  },
+  {
+   "id": "sidelink-reference-signals",
+   "title": "Sidelink Reference Signals",
+   "summary": "Sidelink CSI-RS, DM-RS, PT-RS and SL PRS transmission and reception procedures.",
+   "clauses": [
+    "8.2.1",
+    "8.2.2",
+    "8.2.3",
+    "8.2.4",
+    "8.4.1",
+    "8.4.2",
+    "8.4.3",
+    "8.4.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "sidelink-csi-reporting",
+   "title": "Sidelink CSI Reporting and Preparation Time",
+   "summary": "Sidelink CSI framework and reporting and PSSCH preparation time.",
+   "clauses": [
+    "8.5.1",
+    "8.5.2",
+    "8.5.3",
+    "8.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "rtt-based-positioning",
+   "title": "RTT-Based Propagation Delay Compensation",
+   "summary": "UE procedures for RTT-based propagation delay compensation including PRS reception.",
+   "clauses": [
+    "9",
+    "9.1"
+   ],
+   "related": [
+    "prs-reception"
+   ]
+  },
+  {
+   "id": "sbfd",
+   "title": "Subband Full Duplex (SBFD)",
+   "summary": "Time-domain allocation, sounding and uplink frequency hopping for subband full duplex.",
+   "clauses": [
+    "5.1.2.1a",
+    "6.1.2.1a",
+    "6.2.1.5",
+    "6.3.3"
+   ],
+   "related": [
+    "pdsch-resource-allocation",
+    "pusch-resource-allocation",
+    "srs-sounding-procedure",
+    "pusch-frequency-hopping"
+   ]
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "3.3"
+ ]
+}

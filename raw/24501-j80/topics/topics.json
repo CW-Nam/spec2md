@@ -1,0 +1,1119 @@
+{
+ "spec": "TS 24.501",
+ "version": "19.8.0",
+ "topics": [
+  {
+   "id": "registration-management",
+   "title": "Registration Management",
+   "summary": "NAS registration, deregistration, tracking and registration messages.",
+   "clauses": [
+    "5.5.1.2.1",
+    "5.5.1.2.2",
+    "5.5.1.2.3",
+    "5.5.1.2.4"
+   ],
+   "related": [
+    "registration-management-clause-5-4",
+    "registration-management-clause-5-5-1-1",
+    "registration-management-clause-5-5-1-2-5",
+    "registration-management-clause-5-5-1-3-1",
+    "registration-management-clause-5-5-1-3-4",
+    "registration-management-clause-5-5-1-3-5",
+    "registration-management-clause-5-5-2",
+    "registration-management-clause-8",
+    "network-slicing",
+    "pdu-session-management",
+    "5gs-service-request-and-reachability"
+   ]
+  },
+  {
+   "id": "registration-management-clause-5-4",
+   "title": "Registration Management — 5GMM common procedures (5.4)",
+   "summary": "This topic covers registration Management material in the listed clauses between 5.4.4.1 and 5.4.4.6.",
+   "clauses": [
+    "5.4.4.1",
+    "5.4.4.2",
+    "5.4.4.3",
+    "5.4.4.4",
+    "5.4.4.5",
+    "5.4.4.6"
+   ],
+   "related": [
+    "registration-management"
+   ]
+  },
+  {
+   "id": "registration-management-clause-5-5-1-1",
+   "title": "Registration Management (5.5.1.1)",
+   "summary": "This topic covers general in clause 5.5.1.1.",
+   "clauses": [
+    "5.5.1.1"
+   ],
+   "related": [
+    "registration-management"
+   ]
+  },
+  {
+   "id": "registration-management-clause-5-5-1-2-5",
+   "title": "Registration Management — Initial registration not accepted by the network (5.5.1.2.5)",
+   "summary": "This topic covers registration Management material in the listed clauses between 5.5.1.2.5 and 5.5.1.2.8.",
+   "clauses": [
+    "5.5.1.2.5",
+    "5.5.1.2.6",
+    "5.5.1.2.6A",
+    "5.5.1.2.7",
+    "5.5.1.2.8"
+   ],
+   "related": [
+    "registration-management"
+   ]
+  },
+  {
+   "id": "registration-management-clause-5-5-1-3-1",
+   "title": "Registration Management (5.5.1.3.1)",
+   "summary": "This topic covers registration Management material in the listed clauses between 5.5.1.3.1 and 5.5.1.3.3.",
+   "clauses": [
+    "5.5.1.3.1",
+    "5.5.1.3.2",
+    "5.5.1.3.3"
+   ],
+   "related": [
+    "registration-management"
+   ]
+  },
+  {
+   "id": "registration-management-clause-5-5-1-3-4",
+   "title": "Registration Management — Mobility and periodic registration update accepted by the network (5.5.1.3.4)",
+   "summary": "This topic covers mobility and periodic registration update accepted by the network in clause 5.5.1.3.4.",
+   "clauses": [
+    "5.5.1.3.4"
+   ],
+   "related": [
+    "registration-management"
+   ]
+  },
+  {
+   "id": "registration-management-clause-5-5-1-3-5",
+   "title": "Registration Management — Mobility and periodic registration update not accepted by the network (5.5.1.3.5)",
+   "summary": "This topic covers registration Management material in the listed clauses between 5.5.1.3.5 and 5.5.1.3.8.",
+   "clauses": [
+    "5.5.1.3.5",
+    "5.5.1.3.6",
+    "5.5.1.3.6A",
+    "5.5.1.3.6B",
+    "5.5.1.3.7",
+    "5.5.1.3.8"
+   ],
+   "related": [
+    "registration-management"
+   ]
+  },
+  {
+   "id": "registration-management-clause-5-5-2",
+   "title": "Registration Management — De-registration procedure (5.5.2)",
+   "summary": "This topic covers registration Management material in the listed clauses between 5.5.2.1 and 5.5.2.3.5.",
+   "clauses": [
+    "5.5.2.1",
+    "5.5.2.2",
+    "5.5.2.3.1",
+    "5.5.2.3.2",
+    "5.5.2.3.3",
+    "5.5.2.3.4",
+    "5.5.2.3.5"
+   ],
+   "related": [
+    "registration-management"
+   ]
+  },
+  {
+   "id": "registration-management-clause-8",
+   "title": "Registration Management — Message functional definitions and contents (8)",
+   "summary": "This topic covers registration Management material in the listed clauses between 8.2.6 and C.2.",
+   "clauses": [
+    "8.2.6",
+    "8.2.7",
+    "8.2.8",
+    "8.2.9",
+    "8.2.12",
+    "8.2.13",
+    "8.2.14",
+    "8.2.15",
+    "8.2.19",
+    "8.2.20",
+    "10.2",
+    "A.1",
+    "A.2",
+    "A.3",
+    "A.4",
+    "C.1",
+    "C.2"
+   ],
+   "related": [
+    "registration-management"
+   ]
+  },
+  {
+   "id": "pdu-session-management",
+   "title": "PDU Session Management",
+   "summary": "5GSM procedures, PDU Session messages, information elements and timers.",
+   "clauses": [
+    "6.1.1",
+    "6.1.2",
+    "6.1.3",
+    "6.1.4.1",
+    "6.1.4.2",
+    "6.1.4A",
+    "6.1.5",
+    "6.2.1",
+    "6.2.2",
+    "6.2.3",
+    "6.2.4",
+    "6.2.5",
+    "6.2.6",
+    "6.2.7",
+    "6.2.8",
+    "6.2.9",
+    "6.2.10",
+    "6.2.11",
+    "6.2.12",
+    "6.2.13",
+    "6.2.14",
+    "6.2.15",
+    "6.2.16",
+    "6.2.17",
+    "6.2.18",
+    "6.2.19",
+    "6.2.20"
+   ],
+   "related": [
+    "pdu-session-management-clause-6-3-1",
+    "pdu-session-management-clause-6-3-3",
+    "pdu-session-management-clause-6-4-1-1",
+    "pdu-session-management-clause-6-4-1-4",
+    "pdu-session-management-clause-6-4-2",
+    "pdu-session-management-clause-6-5",
+    "pdu-session-management-clause-8",
+    "pdu-session-management-clause-9-11-4-1",
+    "pdu-session-management-clause-9-11-4-41",
+    "pdu-session-management-clause-10",
+    "registration-management",
+    "network-slicing",
+    "5gs-service-request-and-reachability",
+    "non-3gpp-access",
+    "access-traffic-steering-switching-and-splitting"
+   ]
+  },
+  {
+   "id": "pdu-session-management-clause-6-3-1",
+   "title": "PDU Session Management — PDU session authentication and authorization procedure (6.3.1)",
+   "summary": "This topic covers pDU Session Management material in the listed clauses between 6.3.1 and 6.3.2.6.",
+   "clauses": [
+    "6.3.1",
+    "6.3.1A",
+    "6.3.2.1",
+    "6.3.2.2",
+    "6.3.2.3",
+    "6.3.2.4",
+    "6.3.2.5",
+    "6.3.2.6"
+   ],
+   "related": [
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "pdu-session-management-clause-6-3-3",
+   "title": "PDU Session Management — Network-requested PDU session release procedure (6.3.3)",
+   "summary": "This topic covers pDU Session Management material in the listed clauses between 6.3.3.1 and 6.3.3.6.",
+   "clauses": [
+    "6.3.3.1",
+    "6.3.3.2",
+    "6.3.3.3",
+    "6.3.3.4",
+    "6.3.3.5",
+    "6.3.3.6"
+   ],
+   "related": [
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "pdu-session-management-clause-6-4-1-1",
+   "title": "PDU Session Management (6.4.1.1)",
+   "summary": "This topic covers pDU Session Management material in the listed clauses between 6.4.1.1 and 6.4.1.3.",
+   "clauses": [
+    "6.4.1.1",
+    "6.4.1.2",
+    "6.4.1.3"
+   ],
+   "related": [
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "pdu-session-management-clause-6-4-1-4",
+   "title": "PDU Session Management — UE-requested PDU session establishment procedure not accepted by the network (6.4.1.4)",
+   "summary": "This topic covers pDU Session Management material in the listed clauses between 6.4.1.4.1 and 6.4.1.7.",
+   "clauses": [
+    "6.4.1.4.1",
+    "6.4.1.4.2",
+    "6.4.1.4.3",
+    "6.4.1.5",
+    "6.4.1.5A",
+    "6.4.1.6",
+    "6.4.1.7"
+   ],
+   "related": [
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "pdu-session-management-clause-6-4-2",
+   "title": "PDU Session Management — UE-requested PDU session modification procedure (6.4.2)",
+   "summary": "This topic covers pDU Session Management material in the listed clauses between 6.4.2.1 and 6.4.3.",
+   "clauses": [
+    "6.4.2.1",
+    "6.4.2.2",
+    "6.4.2.3",
+    "6.4.2.4.1",
+    "6.4.2.4.2",
+    "6.4.2.4.3",
+    "6.4.2.5",
+    "6.4.2.6",
+    "6.4.3"
+   ],
+   "related": [
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "pdu-session-management-clause-6-5",
+   "title": "PDU Session Management — 5GSM status procedure (6.5)",
+   "summary": "This topic covers pDU Session Management material in the listed clauses between 6.5.1 and 6.6.2.",
+   "clauses": [
+    "6.5.1",
+    "6.5.2",
+    "6.5.3",
+    "6.6.1",
+    "6.6.2"
+   ],
+   "related": [
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "pdu-session-management-clause-8",
+   "title": "PDU Session Management — Message functional definitions and contents (8)",
+   "summary": "This topic covers pDU Session Management material in the listed clauses between 8.3.1 and 8.3.20.",
+   "clauses": [
+    "8.3.1",
+    "8.3.2",
+    "8.3.3",
+    "8.3.4",
+    "8.3.5",
+    "8.3.6",
+    "8.3.7",
+    "8.3.8",
+    "8.3.9",
+    "8.3.10",
+    "8.3.11",
+    "8.3.12",
+    "8.3.13",
+    "8.3.14",
+    "8.3.15",
+    "8.3.16",
+    "8.3.17",
+    "8.3.18",
+    "8.3.19",
+    "8.3.20"
+   ],
+   "related": [
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "pdu-session-management-clause-9-11-4-1",
+   "title": "PDU Session Management — 5GSM capability (9.11.4.1)",
+   "summary": "This topic covers pDU Session Management material in the listed clauses between 9.11.4.1 and 9.11.4.40.",
+   "clauses": [
+    "9.11.4.1",
+    "9.11.4.2",
+    "9.11.4.3",
+    "9.11.4.4",
+    "9.11.4.5",
+    "9.11.4.6",
+    "9.11.4.7",
+    "9.11.4.8",
+    "9.11.4.9",
+    "9.11.4.10",
+    "9.11.4.11",
+    "9.11.4.12",
+    "9.11.4.13",
+    "9.11.4.14",
+    "9.11.4.15",
+    "9.11.4.16",
+    "9.11.4.17",
+    "9.11.4.18",
+    "9.11.4.20",
+    "9.11.4.21",
+    "9.11.4.22",
+    "9.11.4.23",
+    "9.11.4.24",
+    "9.11.4.25",
+    "9.11.4.26",
+    "9.11.4.27",
+    "9.11.4.28",
+    "9.11.4.29",
+    "9.11.4.30",
+    "9.11.4.31",
+    "9.11.4.32",
+    "9.11.4.33",
+    "9.11.4.34",
+    "9.11.4.36",
+    "9.11.4.37",
+    "9.11.4.38",
+    "9.11.4.39",
+    "9.11.4.40"
+   ],
+   "related": [
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "pdu-session-management-clause-9-11-4-41",
+   "title": "PDU Session Management — Non-3GPP device information (9.11.4.41)",
+   "summary": "This topic covers non-3GPP device information in clause 9.11.4.41.",
+   "clauses": [
+    "9.11.4.41"
+   ],
+   "related": [
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "pdu-session-management-clause-10",
+   "title": "PDU Session Management — List of system parameters (10)",
+   "summary": "This topic covers pDU Session Management material in the listed clauses between 10.3 and B.2.",
+   "clauses": [
+    "10.3",
+    "B.1",
+    "B.2"
+   ],
+   "related": [
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "network-slicing",
+   "title": "Network Slicing",
+   "summary": "5GS NAS slice selection and slice-specific authentication and authorization.",
+   "clauses": [
+    "4.6.1",
+    "4.6.2.1",
+    "4.6.2.2",
+    "4.6.2.3",
+    "4.6.2.4",
+    "4.6.2.5",
+    "4.6.2.6",
+    "4.6.2.7",
+    "4.6.2.8",
+    "4.6.2.9",
+    "4.6.2.10",
+    "4.6.2.11",
+    "4.6.3",
+    "5.4.7",
+    "8.2.31",
+    "8.2.32",
+    "8.2.33",
+    "9.11.3.31B",
+    "9.11.3.37",
+    "9.11.3.37A",
+    "9.11.3.46",
+    "9.11.3.75",
+    "9.11.3.97",
+    "9.11.3.100",
+    "9.11.3.101",
+    "9.11.3.103",
+    "9.11.3.108"
+   ],
+   "related": [
+    "registration-management",
+    "pdu-session-management",
+    "5gs-service-request-and-reachability",
+    "non-public-networks",
+    "qos"
+   ]
+  },
+  {
+   "id": "non-public-networks",
+   "title": "Non-Public Networks",
+   "summary": "5GS NAS support for non-public network selection and access.",
+   "clauses": [
+    "4.14.1",
+    "4.14.2",
+    "4.14.3"
+   ],
+   "related": [
+    "network-slicing",
+    "qos"
+   ]
+  },
+  {
+   "id": "eps-interworking",
+   "title": "EPS Interworking",
+   "summary": "NAS interworking with EPC via E-UTRAN or ePDG and handling of N1 capability.",
+   "clauses": [
+    "4.8.1",
+    "4.8.2",
+    "4.8.3",
+    "4.8.4",
+    "4.8.4A",
+    "4.9.1",
+    "4.9.2",
+    "4.9.3",
+    "4.9.4",
+    "4.10"
+   ],
+   "related": [
+    "emergency-services"
+   ]
+  },
+  {
+   "id": "qos",
+   "title": "QoS",
+   "summary": "NAS support for QoS differentiation by non-3GPP device identifier.",
+   "clauses": [
+    "4.30"
+   ],
+   "related": [
+    "network-slicing",
+    "non-public-networks"
+   ]
+  },
+  {
+   "id": "non-terrestrial-networks",
+   "title": "Non-Terrestrial Networks",
+   "summary": "5GS NAS operation over non-terrestrial access.",
+   "clauses": [
+    "4.23.1",
+    "4.23.2",
+    "4.23.3",
+    "4.23.4",
+    "4.23.5"
+   ],
+   "related": [
+    "cellular-iot"
+   ]
+  },
+  {
+   "id": "cellular-iot",
+   "title": "Cellular Iot",
+   "summary": "5GS NAS mobility and session management for narrowband and wideband IoT.",
+   "clauses": [
+    "4.17",
+    "4.18",
+    "4.19",
+    "4.20"
+   ],
+   "related": [
+    "non-terrestrial-networks"
+   ]
+  },
+  {
+   "id": "5gs-nas-general",
+   "title": "5GS NAS General",
+   "summary": "5GS NAS architecture, message formats, common information elements and error handling.",
+   "clauses": [
+    "4.1",
+    "4.2",
+    "4.2A.1",
+    "4.2A.2",
+    "4.3.1",
+    "4.3.2",
+    "4.3.3",
+    "4.3.4",
+    "4.5.1",
+    "4.5.2",
+    "4.5.2A",
+    "4.5.3",
+    "4.5.4",
+    "4.5.5",
+    "4.5.6",
+    "4.11"
+   ],
+   "related": [
+    "5gs-nas-general-clause-5-1",
+    "5gs-nas-general-clause-5-3-1",
+    "5gs-nas-general-clause-5-3-21",
+    "5gs-nas-general-clause-5-4",
+    "5gs-nas-general-clause-7"
+   ]
+  },
+  {
+   "id": "5gs-nas-general-clause-5-1",
+   "title": "5GS NAS General (5.1)",
+   "summary": "This topic covers 5GS NAS General material in the listed clauses between 5.1.1 and 5.2.3.",
+   "clauses": [
+    "5.1.1",
+    "5.1.2",
+    "5.1.3",
+    "5.1.4",
+    "5.1.5",
+    "5.2.1",
+    "5.2.2",
+    "5.2.3"
+   ],
+   "related": [
+    "5gs-nas-general"
+   ]
+  },
+  {
+   "id": "5gs-nas-general-clause-5-3-1",
+   "title": "5GS NAS General — 5GMM modes and N1 NAS signalling connection (5.3.1)",
+   "summary": "This topic covers 5GS NAS General material in the listed clauses between 5.3.1 and 5.3.20.",
+   "clauses": [
+    "5.3.1",
+    "5.3.2",
+    "5.3.3",
+    "5.3.4",
+    "5.3.5",
+    "5.3.6",
+    "5.3.7",
+    "5.3.8",
+    "5.3.9",
+    "5.3.10",
+    "5.3.11",
+    "5.3.12",
+    "5.3.12A",
+    "5.3.13",
+    "5.3.13A",
+    "5.3.14",
+    "5.3.14A",
+    "5.3.15",
+    "5.3.15A",
+    "5.3.16",
+    "5.3.17",
+    "5.3.18",
+    "5.3.19",
+    "5.3.19A",
+    "5.3.20"
+   ],
+   "related": [
+    "5gs-nas-general"
+   ]
+  },
+  {
+   "id": "5gs-nas-general-clause-5-3-21",
+   "title": "5GS NAS General — CIoT 5GS optimizations (5.3.21)",
+   "summary": "This topic covers 5GS NAS General material in the listed clauses between 5.3.21 and 5.3.27.",
+   "clauses": [
+    "5.3.21",
+    "5.3.22",
+    "5.3.23",
+    "5.3.24",
+    "5.3.25",
+    "5.3.26",
+    "5.3.27"
+   ],
+   "related": [
+    "5gs-nas-general"
+   ]
+  },
+  {
+   "id": "5gs-nas-general-clause-5-4",
+   "title": "5GS NAS General — 5GMM common procedures (5.4)",
+   "summary": "This topic covers 5GMM common procedures in clause 5.4.",
+   "clauses": [
+    "5.4.6"
+   ],
+   "related": [
+    "5gs-nas-general"
+   ]
+  },
+  {
+   "id": "5gs-nas-general-clause-7",
+   "title": "5GS NAS General — Handling of unknown, unforeseen, and erroneous protocol data (7)",
+   "summary": "This topic covers 5GS NAS General material in the listed clauses between 7.1 and 10.1.",
+   "clauses": [
+    "7.1",
+    "7.2.1",
+    "7.2.2",
+    "7.3.1",
+    "7.3.2",
+    "7.4",
+    "7.5.1",
+    "7.5.2",
+    "7.5.3",
+    "7.6.1",
+    "7.6.2",
+    "7.6.3",
+    "7.6.4",
+    "7.7",
+    "7.7.1",
+    "7.7.2",
+    "7.7.3",
+    "7.8",
+    "8.1",
+    "8.2.29",
+    "9.1.1",
+    "9.1.2",
+    "9.2",
+    "9.4",
+    "9.5",
+    "9.6",
+    "9.7",
+    "9.9",
+    "9.10",
+    "9.11.1",
+    "9.11.2",
+    "9.12.1",
+    "10.1"
+   ],
+   "related": [
+    "5gs-nas-general"
+   ]
+  },
+  {
+   "id": "security",
+   "title": "Security",
+   "summary": "5GS NAS authentication, identification, security mode control and key management.",
+   "clauses": [
+    "4.4.1",
+    "4.4.2",
+    "4.4.3",
+    "4.4.4",
+    "4.4.5",
+    "4.4.6",
+    "4.4.7",
+    "4.21"
+   ],
+   "related": [
+    "security-clause-5"
+   ]
+  },
+  {
+   "id": "security-clause-5",
+   "title": "Security — Elementary procedures for 5GS mobility management (5)",
+   "summary": "This topic covers security material in the listed clauses between 5.4.1.1 and 9.8.",
+   "clauses": [
+    "5.4.1.1",
+    "5.4.1.2.1",
+    "5.4.1.2.2",
+    "5.4.1.2.3",
+    "5.4.1.2.3A",
+    "5.4.1.2.3B",
+    "5.4.1.2.3C",
+    "5.4.1.2.4",
+    "5.4.1.2.5",
+    "5.4.1.3",
+    "5.4.2",
+    "5.4.3",
+    "8.2.1",
+    "8.2.2",
+    "8.2.3",
+    "8.2.4",
+    "8.2.5",
+    "8.2.21",
+    "8.2.22",
+    "8.2.25",
+    "8.2.26",
+    "8.2.27",
+    "8.2.28",
+    "9.3",
+    "9.8"
+   ],
+   "related": [
+    "security"
+   ]
+  },
+  {
+   "id": "non-3gpp-access",
+   "title": "Non-3GPP Access",
+   "summary": "NAS procedures over non-3GPP and wireline access.",
+   "clauses": [
+    "4.7.1",
+    "4.7.2",
+    "4.7.3",
+    "4.7.4",
+    "4.7.5",
+    "4.13"
+   ],
+   "related": [
+    "access-traffic-steering-switching-and-splitting",
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "access-traffic-steering-switching-and-splitting",
+   "title": "Access Traffic Steering, Switching and Splitting (ATSSS)",
+   "summary": "5GS NAS signaling for steering, switching and splitting traffic.",
+   "clauses": [
+    "4.12"
+   ],
+   "related": [
+    "non-3gpp-access",
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "time-sensitive-communications",
+   "title": "Time Sensitive Communications and TSN Transport",
+   "summary": "NAS signaling for time synchronization and time-sensitive communication.",
+   "clauses": [
+    "4.15.1",
+    "4.15.3",
+    "4.15.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "ue-capabilities",
+   "title": "UE Capabilities",
+   "summary": "UE radio capability signaling optimization.",
+   "clauses": [
+    "4.16"
+   ],
+   "related": []
+  },
+  {
+   "id": "aerial-ue-communication",
+   "title": "Aerial UE Communication",
+   "summary": "Identification, authorization and restrictions for uncrewed aerial vehicles.",
+   "clauses": [
+    "4.22.1",
+    "4.22.2",
+    "4.22.3",
+    "4.22.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "minimization-of-service-interruption",
+   "title": "Minimization of Service Interruption",
+   "summary": "5GS NAS support for service continuity during disruption.",
+   "clauses": [
+    "4.24"
+   ],
+   "related": []
+  },
+  {
+   "id": "multi-usim-devices",
+   "title": "Multi-USIM Devices",
+   "summary": "5GS NAS support for multi-USIM devices.",
+   "clauses": [
+    "4.25"
+   ],
+   "related": []
+  },
+  {
+   "id": "personal-iot-networks",
+   "title": "Personal Iot Networks",
+   "summary": "5GS NAS support for Personal IoT Network service.",
+   "clauses": [
+    "4.26"
+   ],
+   "related": []
+  },
+  {
+   "id": "mobile-base-station-relay",
+   "title": "Mobile Base Station Relay",
+   "summary": "5GS NAS support for mobile base station relay.",
+   "clauses": [
+    "4.27"
+   ],
+   "related": []
+  },
+  {
+   "id": "nr-femto-nodes-and-wireless-access-backhaul",
+   "title": "NR Femto Nodes and Wireless Access Backhaul",
+   "summary": "NAS aspects of mobile gNB wireless backhaul.",
+   "clauses": [
+    "4.28.1",
+    "4.28.2",
+    "4.28.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "ran-sharing",
+   "title": "Radio Access Network Sharing",
+   "summary": "5GS NAS support for indirect network sharing.",
+   "clauses": [
+    "4.29"
+   ],
+   "related": []
+  },
+  {
+   "id": "5gs-service-request-and-reachability",
+   "title": "5GS Service Request and Reachability",
+   "summary": "5GS NAS service request, paging and notification procedures and messages.",
+   "clauses": [
+    "5.6.1.1",
+    "5.6.1.2",
+    "5.6.1.3",
+    "5.6.1.4",
+    "5.6.1.5",
+    "5.6.1.6",
+    "5.6.1.6A",
+    "5.6.1.7",
+    "5.6.1.8",
+    "5.6.2",
+    "5.6.3"
+   ],
+   "related": [
+    "5gs-service-request-and-reachability-clause-8",
+    "registration-management",
+    "network-slicing",
+    "pdu-session-management"
+   ]
+  },
+  {
+   "id": "5gs-service-request-and-reachability-clause-8",
+   "title": "5GS Service Request and Reachability — Message functional definitions and contents (8)",
+   "summary": "This topic covers 5GS Service Request and Reachability material in the listed clauses between 8.2.16 and 8.2.30.",
+   "clauses": [
+    "8.2.16",
+    "8.2.17",
+    "8.2.18",
+    "8.2.23",
+    "8.2.24",
+    "8.2.30"
+   ],
+   "related": [
+    "5gs-service-request-and-reachability"
+   ]
+  },
+  {
+   "id": "nas-transport",
+   "title": "NAS Transport",
+   "summary": "Uplink and downlink transport of NAS payloads.",
+   "clauses": [
+    "5.4.5.1",
+    "5.4.5.2.1",
+    "5.4.5.2.2",
+    "5.4.5.2.3",
+    "5.4.5.2.4",
+    "5.4.5.2.5",
+    "5.4.5.2.6",
+    "5.4.5.3",
+    "8.2.10",
+    "8.2.11"
+   ],
+   "related": []
+  },
+  {
+   "id": "5gmm-information-elements",
+   "title": "5GMM Information Elements",
+   "summary": "Information elements used in 5GS mobility management messages.",
+   "clauses": [
+    "9.11.3.1",
+    "9.11.3.2",
+    "9.11.3.2A",
+    "9.11.3.3",
+    "9.11.3.4",
+    "9.11.3.5",
+    "9.11.3.6",
+    "9.11.3.7",
+    "9.11.3.8",
+    "9.11.3.9",
+    "9.11.3.9A",
+    "9.11.3.10",
+    "9.11.3.12",
+    "9.11.3.12A",
+    "9.11.3.13",
+    "9.11.3.14",
+    "9.11.3.15",
+    "9.11.3.16",
+    "9.11.3.17",
+    "9.11.3.18",
+    "9.11.3.18A",
+    "9.11.3.18B"
+   ],
+   "related": [
+    "5gmm-information-elements-clause-9-11-3-18c",
+    "5gmm-information-elements-clause-9-11-3-56"
+   ]
+  },
+  {
+   "id": "5gmm-information-elements-clause-9-11-3-18c",
+   "title": "5GMM Information Elements — Ciphering key data (9.11.3.18C)",
+   "summary": "This topic covers 5GMM Information Elements material in the listed clauses between 9.11.3.18C and 9.11.3.55.",
+   "clauses": [
+    "9.11.3.18C",
+    "9.11.3.18D",
+    "9.11.3.19",
+    "9.11.3.20",
+    "9.11.3.23",
+    "9.11.3.23A",
+    "9.11.3.24",
+    "9.11.3.25",
+    "9.11.3.26",
+    "9.11.3.26A",
+    "9.11.3.28",
+    "9.11.3.29",
+    "9.11.3.30",
+    "9.11.3.31",
+    "9.11.3.31A",
+    "9.11.3.31B",
+    "9.11.3.31C",
+    "9.11.3.32",
+    "9.11.3.33",
+    "9.11.3.34",
+    "9.11.3.35",
+    "9.11.3.36",
+    "9.11.3.36A",
+    "9.11.3.37",
+    "9.11.3.37A",
+    "9.11.3.38",
+    "9.11.3.39",
+    "9.11.3.40",
+    "9.11.3.41",
+    "9.11.3.42",
+    "9.11.3.43",
+    "9.11.3.44",
+    "9.11.3.45",
+    "9.11.3.46",
+    "9.11.3.46A",
+    "9.11.3.47",
+    "9.11.3.48",
+    "9.11.3.48A",
+    "9.11.3.49",
+    "9.11.3.50",
+    "9.11.3.50A",
+    "9.11.3.51",
+    "9.11.3.51A",
+    "9.11.3.52",
+    "9.11.3.53",
+    "9.11.3.53A",
+    "9.11.3.54",
+    "9.11.3.55"
+   ],
+   "related": [
+    "5gmm-information-elements"
+   ]
+  },
+  {
+   "id": "5gmm-information-elements-clause-9-11-3-56",
+   "title": "5GMM Information Elements — UE status (9.11.3.56)",
+   "summary": "This topic covers 5GMM Information Elements material in the listed clauses between 9.11.3.56 and 9.11.3.112.",
+   "clauses": [
+    "9.11.3.56",
+    "9.11.3.57",
+    "9.11.3.68",
+    "9.11.3.69",
+    "9.11.3.70",
+    "9.11.3.71",
+    "9.11.3.72",
+    "9.11.3.73",
+    "9.11.3.74",
+    "9.11.3.75",
+    "9.11.3.76",
+    "9.11.3.77",
+    "9.11.3.79",
+    "9.11.3.80",
+    "9.11.3.81",
+    "9.11.3.82",
+    "9.11.3.83",
+    "9.11.3.84",
+    "9.11.3.85",
+    "9.11.3.86",
+    "9.11.3.87",
+    "9.11.3.88",
+    "9.11.3.89",
+    "9.11.3.90",
+    "9.11.3.91",
+    "9.11.3.92",
+    "9.11.3.93",
+    "9.11.3.94",
+    "9.11.3.95",
+    "9.11.3.96",
+    "9.11.3.97",
+    "9.11.3.98",
+    "9.11.3.99",
+    "9.11.3.100",
+    "9.11.3.101",
+    "9.11.3.102",
+    "9.11.3.103",
+    "9.11.3.104",
+    "9.11.3.105",
+    "9.11.3.106",
+    "9.11.3.107",
+    "9.11.3.108",
+    "9.11.3.109",
+    "9.11.3.110",
+    "9.11.3.111",
+    "9.11.3.112"
+   ],
+   "related": [
+    "5gmm-information-elements"
+   ]
+  },
+  {
+   "id": "sidelink-relay",
+   "title": "Sidelink Relay",
+   "summary": "NAS authentication and key agreement for ProSe relay operation.",
+   "clauses": [
+    "5.5.4",
+    "8.2.34",
+    "8.2.35",
+    "8.2.36",
+    "8.2.37",
+    "8.2.38"
+   ],
+   "related": []
+  },
+  {
+   "id": "emergency-services",
+   "title": "Emergency Services",
+   "summary": "NAS eCall inactivity procedure.",
+   "clauses": [
+    "5.5.3"
+   ],
+   "related": [
+    "eps-interworking"
+   ]
+  },
+  {
+   "id": "ue-route-selection-policy",
+   "title": "UE Route Selection Policy",
+   "summary": "Delivery of UE policy over NAS.",
+   "clauses": [
+    "D.1.1",
+    "D.1.2",
+    "D.2.1",
+    "D.2.2",
+    "D.3",
+    "D.5.1",
+    "D.5.2",
+    "D.5.3",
+    "D.5.4",
+    "D.6.1",
+    "D.6.2",
+    "D.6.3",
+    "D.6.4",
+    "D.6.5",
+    "D.6.6",
+    "D.6.7",
+    "D.6.8",
+    "D.7",
+    "D.8.1",
+    "D.8.2",
+    "D.8.3",
+    "D.8.4",
+    "D.8.5",
+    "D.8.6",
+    "D.8.7",
+    "D.8.8"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "4.15.2"
+ ]
+}

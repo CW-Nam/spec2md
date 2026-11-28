@@ -1,0 +1,494 @@
+{
+ "spec": "TS 23.401",
+ "version": "19.6.0",
+ "topics": [
+  {
+   "id": "eps-interworking",
+   "title": "EPS Interworking",
+   "summary": "EPS compatibility, interworking with SGSNs and mapping of temporary identities.",
+   "clauses": [
+    "4.8.1",
+    "D.1",
+    "D.2.1",
+    "D.2.2",
+    "D.3.1",
+    "D.3.3",
+    "D.3.4",
+    "D.3.5",
+    "D.3.6",
+    "D.3.7",
+    "D.3.8",
+    "H"
+   ],
+   "related": [
+    "eps-mobility-management",
+    "eps-session-and-bearer-management"
+   ]
+  },
+  {
+   "id": "qos",
+   "title": "QoS",
+   "summary": "EPS bearer QoS and mapping to Release 99 parameters.",
+   "clauses": [
+    "4.7.1",
+    "4.7.2",
+    "4.7.3",
+    "4.7.4",
+    "4.7.5",
+    "4.7.6",
+    "4.7.7",
+    "4.7.8",
+    "E"
+   ],
+   "related": []
+  },
+  {
+   "id": "non-terrestrial-networks",
+   "title": "Non-Terrestrial Networks",
+   "summary": "Satellite access for Cellular IoT, coverage availability and store-and-forward operation.",
+   "clauses": [
+    "4.13.1",
+    "4.13.2",
+    "4.13.3",
+    "4.13.4",
+    "4.13.5",
+    "4.13.6",
+    "4.13.7",
+    "4.13.8",
+    "4.13.9",
+    "4.13.10",
+    "4.13.11",
+    "N",
+    "O.2",
+    "O.3.1",
+    "O.3.2",
+    "O.3.3"
+   ],
+   "related": [
+    "cellular-iot",
+    "ue-power-saving"
+   ]
+  },
+  {
+   "id": "cellular-iot",
+   "title": "Cellular Iot",
+   "summary": "Control plane and user plane CIoT EPS optimizations, including NB-IoT.",
+   "clauses": [
+    "4.10",
+    "4.11",
+    "L.2",
+    "L.3",
+    "L.4",
+    "M"
+   ],
+   "related": [
+    "non-terrestrial-networks",
+    "ue-power-saving"
+   ]
+  },
+  {
+   "id": "connected-mobility-handover",
+   "title": "Mobility in RRC_CONNECTED",
+   "summary": "EPS handover and network-assisted cell change.",
+   "clauses": [
+    "5.5.1.1",
+    "5.5.1.2",
+    "5.5.2.0",
+    "5.5.2.1",
+    "5.5.2.2",
+    "5.5.2.3",
+    "5.5.2.4",
+    "5.5.2.5",
+    "5.6",
+    "5.6.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "ue-power-saving",
+   "title": "UE Power Saving",
+   "summary": "EPS DRX and extended idle mode DRX.",
+   "clauses": [
+    "5.13",
+    "5.13a"
+   ],
+   "related": [
+    "non-terrestrial-networks",
+    "cellular-iot",
+    "paging"
+   ]
+  },
+  {
+   "id": "lte-epc-architecture",
+   "title": "LTE EPC Architecture",
+   "summary": "EPS reference architecture, network elements, protocol stacks and configuration transfer.",
+   "clauses": [
+    "4.1",
+    "4.2.1",
+    "4.2.2",
+    "4.2.3",
+    "4.2.4",
+    "4.2.5"
+   ],
+   "related": [
+    "lte-epc-architecture-clause-4-3-1",
+    "lte-epc-architecture-clause-4-3-18",
+    "lte-epc-architecture-clause-4-4",
+    "lte-epc-architecture-clause-5"
+   ]
+  },
+  {
+   "id": "lte-epc-architecture-clause-4-3-1",
+   "title": "LTE EPC Architecture (4.3.1)",
+   "summary": "This topic covers lTE EPC Architecture material in the listed clauses between 4.3.1 and 4.3.17.",
+   "clauses": [
+    "4.3.1",
+    "4.3.2",
+    "4.3.2a",
+    "4.3.3",
+    "4.3.4",
+    "4.3.5",
+    "4.3.6",
+    "4.3.7",
+    "4.3.8",
+    "4.3.9",
+    "4.3.10",
+    "4.3.11",
+    "4.3.12",
+    "4.3.12a",
+    "4.3.13",
+    "4.3.14",
+    "4.3.15",
+    "4.3.15a",
+    "4.3.16",
+    "4.3.17"
+   ],
+   "related": [
+    "lte-epc-architecture"
+   ]
+  },
+  {
+   "id": "lte-epc-architecture-clause-4-3-18",
+   "title": "LTE EPC Architecture — Multimedia Priority Service (4.3.18)",
+   "summary": "This topic covers lTE EPC Architecture material in the listed clauses between 4.3.18 and 4.3.34.",
+   "clauses": [
+    "4.3.18",
+    "4.3.19",
+    "4.3.20",
+    "4.3.21",
+    "4.3.22",
+    "4.3.23",
+    "4.3.23a",
+    "4.3.24",
+    "4.3.25",
+    "4.3.26",
+    "4.3.27",
+    "4.3.27a",
+    "4.3.27b",
+    "4.3.28",
+    "4.3.29",
+    "4.3.30",
+    "4.3.31",
+    "4.3.32",
+    "4.3.33",
+    "4.3.34"
+   ],
+   "related": [
+    "lte-epc-architecture"
+   ]
+  },
+  {
+   "id": "lte-epc-architecture-clause-4-4",
+   "title": "LTE EPC Architecture — Network elements (4.4)",
+   "summary": "This topic covers lTE EPC Architecture material in the listed clauses between 4.4.1 and 4.4.13.",
+   "clauses": [
+    "4.4.1",
+    "4.4.2",
+    "4.4.3",
+    "4.4.4",
+    "4.4.5",
+    "4.4.6",
+    "4.4.7",
+    "4.4.8",
+    "4.4.9",
+    "4.4.10",
+    "4.4.11",
+    "4.4.12",
+    "4.4.13"
+   ],
+   "related": [
+    "lte-epc-architecture"
+   ]
+  },
+  {
+   "id": "lte-epc-architecture-clause-5",
+   "title": "LTE EPC Architecture — Functional description and information flows (5)",
+   "summary": "This topic covers lTE EPC Architecture material in the listed clauses between 5.1.0 and 5.15.3.",
+   "clauses": [
+    "5.1.0",
+    "5.1.1",
+    "5.1.2",
+    "5.7",
+    "5.7.1",
+    "5.7.2",
+    "5.7.3",
+    "5.7.4",
+    "5.7.5",
+    "5.7.6",
+    "5.7.7",
+    "5.14",
+    "5.14.1",
+    "5.14.2",
+    "5.15.1",
+    "5.15.2",
+    "5.15.3"
+   ],
+   "related": [
+    "lte-epc-architecture"
+   ]
+  },
+  {
+   "id": "eps-mobility-management",
+   "title": "EPS Mobility Management",
+   "summary": "EPS identities, location management, attachment, tracking area updates and service procedures.",
+   "clauses": [
+    "4.6.1",
+    "4.6.2",
+    "4.6.3",
+    "4.6.4"
+   ],
+   "related": [
+    "eps-mobility-management-clause-5-2",
+    "eps-mobility-management-clause-5-3-1",
+    "eps-mobility-management-clause-5-3-3",
+    "eps-mobility-management-clause-5-3-4",
+    "eps-mobility-management-clause-j",
+    "eps-session-and-bearer-management",
+    "eps-interworking"
+   ]
+  },
+  {
+   "id": "eps-mobility-management-clause-5-2",
+   "title": "EPS Mobility Management — Identities (5.2)",
+   "summary": "This topic covers ePS Mobility Management material in the listed clauses between 5.2.1 and 5.2.7.",
+   "clauses": [
+    "5.2.1",
+    "5.2.2",
+    "5.2.3",
+    "5.2.4",
+    "5.2.5",
+    "5.2.6",
+    "5.2.7"
+   ],
+   "related": [
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-mobility-management-clause-5-3-1",
+   "title": "EPS Mobility Management — IP address allocation (5.3.1)",
+   "summary": "This topic covers ePS Mobility Management material in the listed clauses between 5.3.1 and 5.3.2.2.",
+   "clauses": [
+    "5.3.1",
+    "5.3.2.1",
+    "5.3.2.2"
+   ],
+   "related": [
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-mobility-management-clause-5-3-3",
+   "title": "EPS Mobility Management — Tracking Area Update procedures (5.3.3)",
+   "summary": "This topic covers ePS Mobility Management material in the listed clauses between 5.3.3.0 and 5.3.3.6.",
+   "clauses": [
+    "5.3.3.0",
+    "5.3.3.0A",
+    "5.3.3.1",
+    "5.3.3.1A",
+    "5.3.3.2",
+    "5.3.3.3",
+    "5.3.3.6"
+   ],
+   "related": [
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-mobility-management-clause-5-3-4",
+   "title": "EPS Mobility Management — Service Request procedures (5.3.4)",
+   "summary": "This topic covers ePS Mobility Management material in the listed clauses between 5.3.4 and 5.3.14.",
+   "clauses": [
+    "5.3.4",
+    "5.3.4A",
+    "5.3.4B",
+    "5.3.5",
+    "5.3.5A",
+    "5.3.5B",
+    "5.3.6A",
+    "5.3.7",
+    "5.3.8",
+    "5.3.9",
+    "5.3.10",
+    "5.3.11",
+    "5.3.12",
+    "5.3.13",
+    "5.3.14"
+   ],
+   "related": [
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-mobility-management-clause-j",
+   "title": "EPS Mobility Management — High Level ISR description (J)",
+   "summary": "This topic covers ePS Mobility Management material in the listed clauses between J.1 and J.6.",
+   "clauses": [
+    "J.1",
+    "J.2",
+    "J.3",
+    "J.4",
+    "J.5",
+    "J.6"
+   ],
+   "related": [
+    "eps-mobility-management"
+   ]
+  },
+  {
+   "id": "eps-session-and-bearer-management",
+   "title": "EPS Session and Bearer Management",
+   "summary": "PDN connectivity, bearer lifecycle and policy interaction.",
+   "clauses": [
+    "4.12",
+    "5.4.1",
+    "5.4.2",
+    "5.4.3",
+    "5.4.4",
+    "5.4.5",
+    "5.4.7",
+    "5.4.8",
+    "5.10.1",
+    "5.10.2",
+    "5.10.3",
+    "5.10.4",
+    "5.18",
+    "F"
+   ],
+   "related": [
+    "eps-mobility-management",
+    "eps-interworking"
+   ]
+  },
+  {
+   "id": "paging",
+   "title": "Paging",
+   "summary": "EPS paging policy differentiation.",
+   "clauses": [
+    "4.9"
+   ],
+   "related": [
+    "ue-power-saving"
+   ]
+  },
+  {
+   "id": "multicast-broadcast-services",
+   "title": "Multicast and Broadcast Services",
+   "summary": "MBMS and multicast forwarding by Home eNodeBs.",
+   "clauses": [
+    "5.8",
+    "5.17"
+   ],
+   "related": []
+  },
+  {
+   "id": "public-warning-system",
+   "title": "Public Warning System",
+   "summary": "EPS warning message delivery.",
+   "clauses": [
+    "5.12.1"
+   ],
+   "related": []
+  },
+  {
+   "id": "minimization-of-service-interruption",
+   "title": "Minimization of Service Interruption",
+   "summary": "Disaster roaming and service continuity in EPS.",
+   "clauses": [
+    "4.14.1",
+    "4.14.2",
+    "4.14.3",
+    "4.14.4",
+    "4.14.5",
+    "4.14.6"
+   ],
+   "related": []
+  },
+  {
+   "id": "ue-capabilities",
+   "title": "UE Capabilities",
+   "summary": "EPS UE radio capability handling.",
+   "clauses": [
+    "5.11.1",
+    "5.11.2",
+    "5.11.3",
+    "5.11.3a",
+    "5.11.4",
+    "5.11.5"
+   ],
+   "related": []
+  },
+  {
+   "id": "closed-subscriber-groups",
+   "title": "Closed Subscriber Groups",
+   "summary": "CSG membership changes and dedicated core network procedures.",
+   "clauses": [
+    "5.16",
+    "5.19.1",
+    "5.19.2",
+    "5.19.2a",
+    "5.19.3"
+   ],
+   "related": []
+  },
+  {
+   "id": "charging",
+   "title": "Charging",
+   "summary": "Charging in EPS.",
+   "clauses": [
+    "5.7A.1",
+    "5.7A.2",
+    "5.7A.3",
+    "5.7A.4"
+   ],
+   "related": []
+  },
+  {
+   "id": "eps-service-interworking",
+   "title": "EPS Service Interworking",
+   "summary": "EPS interaction with other services and isolated E-UTRAN operation for public safety.",
+   "clauses": [
+    "5.9.1",
+    "5.9.2",
+    "5.9.3",
+    "K.1",
+    "K.2.1",
+    "K.2.2",
+    "K.2.3",
+    "K.2.4",
+    "K.2.5"
+   ],
+   "related": []
+  }
+ ],
+ "uncategorized": [
+  "foreword",
+  "1",
+  "2",
+  "3.1",
+  "3.2",
+  "I",
+  "L.1",
+  "O.1"
+ ]
+}

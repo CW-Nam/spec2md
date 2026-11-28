@@ -33,7 +33,8 @@ nav.toc{background:var(--soft);border:1px solid var(--line);border-radius:6px;pa
 nav.toc a{display:block;text-decoration:none}
 nav.toc a.l2{padding-left:16px}
 .scroll{overflow-x:auto}
-table{border-collapse:collapse;margin:12px 0}
+table{border-collapse:collapse;margin:12px auto}
+img{display:block;margin:8px auto;max-width:100%}
 th,td{border:1px solid var(--line);padding:4px 8px;vertical-align:top}
 th{background:var(--soft)}
 pre{background:var(--soft);padding:10px;overflow:auto;border-radius:6px}
@@ -141,14 +142,18 @@ class Site:
 
     def _fix_links(self, body_html, src_abs, out_file):
         """Relative .md links -> the .html of the same file, as seen from out_file.
+        Reference links open in a new window; same-page #anchors stay put.
         On the rendered HTML, so links inside raw-HTML tables are covered too."""
+        blank = ' target="_blank" rel="noopener"'
         def href(m):
             u = urlsplit(html.unescape(m.group(1)))
-            if u.scheme or u.netloc or not u.path.endswith(".md"):
-                return m.group(0)
+            if u.scheme or u.netloc:
+                return m.group(0) + blank
+            if not u.path.endswith(".md"):
+                return m.group(0) + blank if u.path else m.group(0)
             target = os.path.normpath(os.path.join(os.path.dirname(src_abs), u.path))
             new = urlunsplit(("", "", self.rel(self.out_path(target), out_file), u.query, u.fragment))
-            return f'href="{html.escape(new)}"'
+            return f'href="{html.escape(new)}"{blank}'
         return _HREF.sub(href, body_html)
 
     def _fix_images(self, body_html, src_abs, out_file):

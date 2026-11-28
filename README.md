@@ -89,6 +89,7 @@ uv run --project plugin spec2md batch 3gpp-specs/ -o raw/ --only 38331-j40 --dep
 uv run --project plugin spec2md convert 3gpp-specs/24007-j50.docx -o raw/  # 한 규격
 uv run --project plugin spec2md link raw -o linked                   # 참조 링크 사본
 uv run --project plugin spec2md topics raw/38213-j50/                # topics/topics.json → 주제 파일
+uv run --project plugin spec2md html -o html                          # 주제·시나리오·위키 HTML 뷰어 (html/index.html)
 ```
 
 `--project`는 작업 폴더를 바꾸지 않으므로 상대 경로는 현재 폴더 기준이다. 검사 스크립트는 `uv run --project plugin python plugin/skills/.../scripts/X.py ...`로 실행한다.

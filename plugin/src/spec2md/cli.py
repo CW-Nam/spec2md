@@ -1,4 +1,4 @@
-"""Command line: convert / batch / topics."""
+"""Command line: convert / batch / topics / link / html."""
 import argparse
 import glob
 import os
@@ -92,6 +92,17 @@ def cmd_link(a):
     return 0
 
 
+def cmd_html(a):
+    from .html_view import build_html
+    try:
+        n = build_html(a.out, ".", a.raw, a.linked, a.wiki, with_linked=not a.no_linked)
+    except (OSError, ValueError, KeyError) as e:
+        log(f"ERROR: {e}")
+        return 2
+    log("html: " + ", ".join(f"{k}={v}" for k, v in n.items()) + f" -> {os.path.join(a.out, 'index.html')}")
+    return 0
+
+
 def main(argv=None):
     if hasattr(sys.stderr, "reconfigure"):
         sys.stderr.reconfigure(errors="replace")
@@ -126,6 +137,15 @@ def main(argv=None):
     k.add_argument("--overrides", help="user-chosen targets JSON (e.g. _workspace/05_link_overrides.json); "
                                        "ignored if the file does not exist")
     k.set_defaults(fn=cmd_link)
+
+    h = sub.add_parser("html", help="static HTML viewer for topics, scenarios, wiki (and linked clauses)")
+    h.add_argument("-o", "--out", default="html")
+    h.add_argument("--raw", default="raw")
+    h.add_argument("--linked", default="linked")
+    h.add_argument("--wiki", default="wiki")
+    h.add_argument("--no-linked", action="store_true",
+                   help="skip linked/ clause pages (faster; wiki and topic source links then do not resolve)")
+    h.set_defaults(fn=cmd_html)
 
     a = ap.parse_args(argv)
     return a.fn(a)

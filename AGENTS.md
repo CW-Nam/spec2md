@@ -18,6 +18,7 @@ uv run --project plugin spec2md batch 3gpp-specs/ -o raw/
 uv run --project plugin spec2md convert 3gpp-specs/X.docx -o raw/
 uv run --project plugin spec2md link raw -o linked --overrides _workspace/05_link_overrides.json
 uv run --project plugin spec2md topics raw/{spec}/
+uv run --project plugin spec2md html -o html
 ```
 
 - 일부 규격만 일괄 변환할 때는 `batch --only`를 사용한다. 여러 파트로 배포된 규격을 `convert`로 처리할 때는 같은 규격의 파트 파일을 모두 넘긴다.

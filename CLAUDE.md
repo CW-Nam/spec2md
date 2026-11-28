@@ -27,6 +27,7 @@ uv run --project plugin spec2md batch 3gpp-specs/ -o raw/      # 일괄 변환 (
 uv run --project plugin spec2md convert 3gpp-specs/X.docx -o raw/   # 분할 규격은 파트 파일을 모두 넘김
 uv run --project plugin spec2md link raw -o linked --overrides _workspace/05_link_overrides.json   # 참조 링크 사본(사용자 지정 대상 반영)
 uv run --project plugin spec2md topics raw/{spec}/        # topics/topics.json → 주제 파일
+uv run --project plugin spec2md html -o html            # 주제·시나리오·위키·linked 조항 정적 HTML 뷰어(file://로 열림, --no-linked로 linked 생략)
 ```
 `--project`는 작업 폴더를 바꾸지 않으므로 `3gpp-specs/`, `raw/` 같은 상대 경로는 저장소 루트 기준이다. 검사 스크립트는 각 스킬의 `scripts/`에 있고 `uv run --project plugin python plugin/skills/.../scripts/X.py`로 실행한다 (check_output.py, check_all.py, check_links.py, check_topics.py, check_scenarios.py, lint_wiki.py). 스킬·에이전트 문서의 명령은 `uv run --project "${CLAUDE_PLUGIN_ROOT}" ...` 형식을 쓴다.
 
@@ -49,3 +50,4 @@ uv run --project plugin spec2md topics raw/{spec}/        # topics/topics.json �
 | 2026-11-27 | 변경 이력 부속서(Change history)를 변환하지 않음(`skipped`에 기록), 검사기가 원본 개요·표 수에서 제외(`tables.change_history`), SA2 23502·23503 추가, 링크 해석에서 번호와 뒤쪽 지시 사이의 괄호 제목(`clause 5.5.1.2.2 (S1-based handover, normal) in TS 23.401 [13]`) 건너뜀, v0.5.0 | convert.py, check_output.py, inspect_docx.py, link_refs.py, output-contract.md, topic-grouping/SKILL.md, test_convert.py, test_link_refs.py, plugin.json | CR 목록은 위키 raw에 불필요(사용자 요청), 23502에서 다른 규격 참조를 자기 규격으로 잘못 해석 |
 | 2026-11-28 | 규격을 가로지르는 시나리오 층(`raw/scenarios.json`, `check_scenarios.py`, `references/scenarios.md`), 위키 시나리오 ingest(`answers/{id}.md`), v0.6.0 | topic-grouping/, llm-wiki/SKILL.md, orchestrator SKILL.md, test_check_scenarios.py, AGENTS.md, README.md, plugin.json | Codex AS 주제 44개 중 41개가 기존 주제의 재조합이라 위키에 같은 본문이 중복됨 |
 | 2026-11-28 | `.gitignore`에서 `raw/*/topics/topics.json`·`raw/scenarios.json`만 추적. Codex가 만든 규격별 질문형 주제 37개와 같은 규격 안의 완전 중복 주제 6개 제거(시나리오와 `related`로 대체) | .gitignore, CLAUDE.md, AGENTS.md, README.md, raw/*/topics/topics.json | 사람이 고른 매니페스트가 버전 관리되지 않음, 같은 본문 중복 |
+| 2026-11-28 | `spec2md html` 명령 추가: 주제(`raw/*/topics`)·시나리오·위키·linked 조항을 정적 HTML 뷰어로 변환(목록 페이지·제목 검색·표/링크 이동, emf/wmf 그림은 안내 문구로 대체). 주제 본문은 linked/ 조항 사본으로 조립(참조 링크 유지), `$…$` 수식은 KaTeX(CDN)로 렌더링(mdit-py-plugins로 `\{` 등 이스케이프 보존). markdown-it-py·mdit-py-plugins 의존성, 출력 `html/`은 gitignore, v0.7.0 | plugin/src/spec2md/html_view.py, cli.py, pyproject.toml, uv.lock, requirements.txt, test_html_view.py, plugin.json, .gitignore | 주제·위키를 위키 단계 없이 브라우저로 읽기 |

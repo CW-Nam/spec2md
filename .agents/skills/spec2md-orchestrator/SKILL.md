@@ -1,6 +1,6 @@
 ---
 name: spec2md-orchestrator
-description: 3GPP TS/TR DOCX를 영어 Markdown으로 변환·재변환하고 결과를 검사한다. 규격 원본 다운로드, spec2md 변환기 개발·수정, 특정 규격 재변환, 참조 링크 갱신, 조항의 주제별 묶음, 여러 규격에 걸친 시나리오에 사용한다. 위키 작성·질의와 규격 내용에 관한 단순 질문은 별도로 다룬다.
+description: 3GPP TS/TR DOCX를 영어 Markdown으로 변환·재변환하고 결과를 검사한다. 규격 원본 다운로드, spec2md 변환기 개발·수정, 특정 규격 재변환, 참조 링크 갱신, 조항의 주제별 묶음, 여러 규격에 걸친 시나리오, 주제·시나리오·위키를 브라우저로 읽는 정적 HTML 뷰어 생성에 사용한다. 위키 작성·질의와 규격 내용에 관한 단순 질문은 별도로 다룬다.
 ---
 
 # spec2md 오케스트레이터
@@ -64,4 +64,17 @@ uv run --project plugin spec2md topics raw/38331-i10
 uv run --project plugin python plugin/skills/topic-grouping/scripts/check_scenarios.py raw --json _workspace/04_scenarios_check.json
 ```
 
-실행한 단계별로 처리한 규격 수, 검사 통과와 실패, 규격별 파일 수와 크기 범위, 남은 경고와 정상으로 본 이유, 링크 결과(규격별 resolved·missing 수, 검사 ERROR 0 여부), 산출물과 보고서 경로를 요약한다. `_workspace/`는 지우지 않는다.
+## HTML 뷰어
+
+사용자가 요청했을 때, 또는 `html/`이 이미 있는데 이번 작업에서 `linked/`·주제·시나리오가 바뀌었을 때 정적 HTML 뷰어를 다시 만든다. 위키를 고친 뒤 뷰어 갱신을 요청받은 경우도 같다. 결과는 `html/index.html`이고 file://로 열린다.
+
+```text
+uv run --project plugin spec2md html -o html
+```
+
+- 주제 페이지는 `spec2md topics`로 만든 `raw/{spec}/topics/*.md`가 있어야 나온다. `topics.json`만 있으면 위 주제 Markdown 생성 명령을 먼저 실행한다.
+- 주제 본문과 조항 링크는 `linked/`에서 조립하므로 `linked/`가 없거나 `raw/`보다 오래됐으면 참조 링크 단계를 먼저 실행한다. 조항 페이지 없이 빨리 보려면 `--no-linked`를 붙인다(이때 위키·주제의 원문 링크는 열리지 않는다).
+- 명령은 `html/`을 비우지 않는다. 주제를 지웠거나 id를 바꿨다면 `html/`을 지우고 다시 만든다. `html/`은 생성물이라 직접 고치지 않는다.
+- 뷰어 자체(`plugin/src/spec2md/html_view.py`)를 고치면 `plugin/tests/test_html_view.py`를 포함해 `uv run --project plugin pytest -q plugin`을 통과시킨다.
+
+실행한 단계별로 처리한 규격 수, 검사 통과와 실패, 규격별 파일 수와 크기 범위, 남은 경고와 정상으로 본 이유, 링크 결과(규격별 resolved·missing 수, 검사 ERROR 0 여부), HTML 뷰어 결과(실행한 경우, CLI가 출력한 topics·scenarios·wiki·linked 수), 산출물과 보고서 경로를 요약한다. `_workspace/`는 지우지 않는다.

@@ -1,6 +1,6 @@
 ---
 name: spec2md-orchestrator
-description: "3GPP 규격 .docx를 LLM 위키용 조항·주제별 Markdown raw 파일로 바꾸는 전체 작업을 조율한다. 변환 도구 spec2md 개발, 새 규격 형식 분석, 3gpp-specs/ 일괄 변환, 변환 결과 검사, 주제별 묶음을 하나의 흐름으로 처리한다. '3GPP 규격 md로 변환해줘', 'spec2md 만들어줘', '이 TS 변환', 'raw 파일 생성', '주제별로 묶어줘'에 사용하며, 변환 다시 실행, 재변환, 업데이트, 수정, 보완, '표 변환만 다시', '38.331만 다시', '이전 결과를 바탕으로 개선', 새 Release 파일 추가 같은 후속 요청에도 사용한다. docx 구조 질문 하나에 답하는 정도의 단순 질문에는 직접 답한다."
+description: "3GPP 규격 .docx를 LLM 위키용 조항·주제별 Markdown raw 파일로 바꾸는 전체 작업을 조율한다. 변환 도구 spec2md 개발, 새 규격 형식 분석, 3gpp-specs/ 일괄 변환, 변환 결과 검사, 주제별 묶음을 하나의 흐름으로 처리한다. '3GPP 규격 md로 변환해줘', 'spec2md 만들어줘', '이 TS 변환', 'raw 파일 생성', '주제별로 묶어줘'에 사용하며, 변환 다시 실행, 재변환, 업데이트, 수정, 보완, '표 변환만 다시', '38.331만 다시', '이전 결과를 바탕으로 개선', 새 Release 파일 추가 같은 후속 요청에도 사용한다. 'HTML로 보여줘', 'HTML 뷰어 만들어줘', '뷰어 다시 만들어줘'처럼 주제·시나리오·위키를 브라우저로 읽는 정적 HTML 생성에도 사용한다. docx 구조 질문 하나에 답하는 정도의 단순 질문에는 직접 답한다."
 ---
 
 # spec2md 오케스트레이터
@@ -16,6 +16,7 @@ description: "3GPP 규격 .docx를 LLM 위키용 조항·주제별 Markdown raw 
 | 3. 일괄 변환·검사 | 메인 직접 실행 + 실패 시 서브에이전트 | 변환은 결정적 CLI이므로 에이전트가 필요 없다. 실패 원인 진단만 맡긴다 |
 | 3.5. 링크 | 메인 직접 실행 + 실패 시 서브에이전트 | 링크 생성·검사도 결정적 CLI다. ERROR 진단만 맡긴다 |
 | 4. 주제 묶음(선택) | 서브에이전트 위임, 규격 6개 이상이면 워크플로 조율 | 규격마다 독립 작업이다. 목록이 정해져 있어 많으면 코드로 분산한다 |
+| 4.5. HTML 뷰어(선택) | 메인 직접 실행 | 결정적 CLI 한 번이다 |
 
 이 스킬을 사용자가 불러오면 4단계의 Workflow 사용에 동의한 것으로 본다. 기본 동시 실행은 규격 5개 이하로 제한한다.
 
@@ -36,6 +37,7 @@ description: "3GPP 규격 .docx를 LLM 위키용 조항·주제별 Markdown raw 
 | `${CLAUDE_PLUGIN_ROOT}/src/spec2md/`, `${CLAUDE_PLUGIN_ROOT}/tests/` | 변환 도구 |
 | `raw/{spec}/` | 최종 산출물(출력 규약: `spec-md-conversion/references/output-contract.md`) |
 | `linked/{spec}/` | 링크·앵커·역참조가 들어간 사본(`raw/`는 그대로). 출력 규약 7절. `spec2md link`가 만들고 매번 다시 쓴다 |
+| `html/` | 주제·시나리오·위키·linked 조항의 정적 HTML 뷰어(`html/index.html`, file://로 열림). `spec2md html`이 만드는 생성물이다 |
 | `_workspace/` | 중간 산출물. `{phase}_{agent}_{artifact}.{ext}`. 사후 확인용으로 남긴다 |
 
 `{spec}`은 규격 코드다. docx 파일 이름에서 확장자를 빼고, 분할 파일 접미사가 있으면 그것도 뺀다(`38331-i10`, `36101-j60_s00-07.docx` → `36101-j60`). 같은 코드의 분할 파일들은 하나의 규격으로 합쳐 변환한다(출력 규약 1절). 분석·검사에서 분할 규격을 다룰 때는 모든 부분 파일을 함께 넘긴다(`inspect_docx.py P1.docx P2.docx …`).
@@ -57,6 +59,7 @@ description: "3GPP 규격 .docx를 LLM 위키용 조항·주제별 Markdown raw 
 | 위키 만들어줘·위키에 질문 | 이 스킬이 다루지 않는다. `spec2md:llm-wiki`로 넘기고, `linked/`가 없거나 `raw/`보다 오래됐으면 3.5를 먼저 실행 |
 | 주제 묶음만 요청 | 4. 이미 `topics.json`이 있으면 기존 결과를 고치는 작업이다 |
 | 여러 규격에 걸친 질문·시나리오("초기 접속 실패 분석 묶어줘") | 규격별 주제를 만들지 않고 `raw/scenarios.json`에 시나리오로 쓴다(`topic-grouping` 스킬 `references/scenarios.md`). `check_scenarios.py raw`로 확인한다 |
+| HTML 뷰어 요청("HTML로 보여줘", "뷰어 다시") | 4.5. `linked/`가 없거나 `raw/`보다 오래됐으면 3.5를 먼저 |
 | `_workspace/`가 있고 완전히 새 입력 세트 | 기존 `_workspace/`를 `_workspace_{YYYYMMDD_HHMM}/`로 옮기고 새로 시작 |
 
 `3gpp-specs/`가 비어 있으면 docx를 `3gpp-specs/`에 직접 넣을지, `3gpp-spec-download` 스킬로 받을지(기본 목록 `specs.txt`, Release 선택) 사용자에게 묻고 멈춘다. 요청한 규격 번호는 실제 파일명과 대조해 릴리스가 포함된 코드(예: `38331-i10`)를 찾는다.
@@ -165,9 +168,24 @@ return { done, failed }
 uv run --project "${CLAUDE_PLUGIN_ROOT}" python "${CLAUDE_PLUGIN_ROOT}/skills/topic-grouping/scripts/check_scenarios.py" raw --json _workspace/04_scenarios_check.json
 ```
 
+### 4.5단계: HTML 뷰어(선택)
+
+**실행 모드:** 메인 직접 실행
+
+사용자가 요청했을 때, 또는 `html/`이 이미 있는데 이번 작업에서 `linked/`·주제·시나리오가 바뀌었을 때 실행한다(뷰어가 옛 내용을 보여 주지 않도록). 위키(`wiki/`)를 고친 뒤 뷰어 갱신을 요청받은 경우도 같다.
+
+```
+uv run --project "${CLAUDE_PLUGIN_ROOT}" spec2md html -o html
+```
+
+- 주제 페이지는 `spec2md topics`로 만든 `raw/{spec}/topics/*.md`가 있어야 나온다. `topics.json`만 있고 주제 파일이 없으면 4단계의 `spec2md topics`를 먼저 실행한다.
+- 주제 본문과 조항 링크는 `linked/`에서 조립하므로 `linked/`가 `raw/`보다 오래됐으면 3.5를 먼저 실행한다. 조항 페이지가 필요 없고 빨리 보려면 `--no-linked`를 붙인다(이때 위키·주제의 원문 링크는 열리지 않는다).
+- 명령은 `html/`을 비우지 않는다. 주제를 지웠거나 id를 바꿨다면 `html/`을 지우고 다시 만든다. `html/`은 생성물이라 직접 고치지 않는다.
+- 뷰어 자체(`${CLAUDE_PLUGIN_ROOT}/src/spec2md/html_view.py`)를 고쳐야 하면 `spec2md:converter-developer`에 맡기고 `tests/test_html_view.py`를 통과시킨다.
+
 ### 5단계: 보고
 
-사용자에게 다음을 알린다: 변환한 규격 수와 PASS 수, 규격별 파일 수와 파일 크기 범위, 남은 경고와 정상으로 본 이유, 실패·누락 규격과 원인, 링크 결과(규격별 resolved·missing 수, 검사 ERROR 0 여부), 주제 묶음 결과(실행한 경우), 산출물 위치. `_workspace/`는 지우지 않는다.
+사용자에게 다음을 알린다: 변환한 규격 수와 PASS 수, 규격별 파일 수와 파일 크기 범위, 남은 경고와 정상으로 본 이유, 실패·누락 규격과 원인, 링크 결과(규격별 resolved·missing 수, 검사 ERROR 0 여부), 주제 묶음 결과(실행한 경우), HTML 뷰어 결과(실행한 경우, CLI가 출력한 topics·scenarios·wiki·linked 수와 `html/index.html` 경로), 산출물 위치. `_workspace/`는 지우지 않는다.
 
 ## 오류 처리
 

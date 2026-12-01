@@ -30,6 +30,7 @@ uv run --project plugin spec2md html -o html
 
 | 작업 | 참고할 `plugin/skills/` 하위 문서 | 실행 스크립트 |
 | --- | --- | --- |
+| 3GPP 규격 원본 다운로드 | `3gpp-spec-download/SKILL.md` | `download_specs.py`(`uv run --no-project`) |
 | DOCX 구조 분석 | `3gpp-docx-structure/SKILL.md` | `inspect_docx.py` |
 | 변환 도구 개발 | `spec-md-conversion/SKILL.md` | |
 | 단일 규격 변환 검사 | `conversion-check/SKILL.md` | `check_output.py` |

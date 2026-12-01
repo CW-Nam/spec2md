@@ -77,6 +77,7 @@ claude plugin install spec2md@spec2md --scope project
 
 자연어로 요청하면 `spec2md-orchestrator` 스킬이 형식 분석 → 도구 수정 → 일괄 변환 → 검사 → 주제 묶음을 조율한다.
 
+- "Rel-19 규격 원본 받아줘"(`3gpp-spec-download` 스킬)
 - "3gpp-specs/ 규격 전부 md로 변환해줘", "38.331만 다시 변환해줘"
 - "변환 결과 검사해줘", "주제별로 묶어줘"
 - "링크 만들어줘", "○○ 주제 위키에 넣어줘", "위키 점검"
@@ -120,7 +121,7 @@ plugin/
 ├── scripts/spec2md.py            패키지 설치 없이 실행하는 진입점 (pip 대안)
 ├── hooks/                        SessionStart uv 설치 확인 훅 (check_deps.py)
 ├── tests/                        pytest
-├── skills/                       스킬 7개 (오케스트레이터, docx 구조 분석, 변환, 검사, 링크, 주제 묶음, 위키)
+├── skills/                       스킬 8개 (오케스트레이터, 규격 다운로드, docx 구조 분석, 변환, 검사, 링크, 주제 묶음, 위키)
 └── agents/                       에이전트 5개 (형식 분석, 변환 개발, 검사, 주제 큐레이션, 위키 편집)
 _workspace/                       에이전트 작업 파일 (01_analyst_*.md만 추적)
 docs/                             설계·계획 문서

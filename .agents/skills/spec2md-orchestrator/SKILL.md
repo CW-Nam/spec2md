@@ -1,6 +1,6 @@
 ---
 name: spec2md-orchestrator
-description: 3GPP TS/TR DOCX를 영어 Markdown으로 변환·재변환하고 결과를 검사한다. spec2md 변환기 개발·수정, 특정 규격 재변환, 참조 링크 갱신, 조항의 주제별 묶음에 사용한다. 위키 작성·질의와 규격 내용에 관한 단순 질문은 별도로 다룬다.
+description: 3GPP TS/TR DOCX를 영어 Markdown으로 변환·재변환하고 결과를 검사한다. 규격 원본 다운로드, spec2md 변환기 개발·수정, 특정 규격 재변환, 참조 링크 갱신, 조항의 주제별 묶음, 여러 규격에 걸친 시나리오에 사용한다. 위키 작성·질의와 규격 내용에 관한 단순 질문은 별도로 다룬다.
 ---
 
 # spec2md 오케스트레이터
@@ -9,9 +9,10 @@ description: 3GPP TS/TR DOCX를 영어 Markdown으로 변환·재변환하고 �
 
 ## 요청 범위 확인
 
-- 변환·검사 전에 `3gpp-specs/`의 입력과 `raw/`의 기존 출력을 확인한다. 요청한 규격 번호를 실제 파일명과 대조해 릴리스가 포함된 코드(예: `38331-i10`)를 찾는다. 같은 코드의 분할 파일은 하나의 규격으로 처리한다. 대상 입력이 없으면 누락을 알리고 진행 가능한 작업을 이어간다.
+- 변환·검사 전에 `3gpp-specs/`의 입력과 `raw/`의 기존 출력을 확인한다. 요청한 규격 번호를 실제 파일명과 대조해 릴리스가 포함된 코드(예: `38331-i10`)를 찾는다. 같은 코드의 분할 파일은 하나의 규격으로 처리한다. 대상 입력이 없으면 누락을 알리고 진행 가능한 작업을 이어간다. 원본 다운로드를 요청받았거나 사용자가 받기로 하면 [규격 다운로드 절차](../../../plugin/skills/3gpp-spec-download/SKILL.md)에 따라 `--output 3gpp-specs`로 받는다.
 - 변환·검사·링크·주제 묶음 중 요청에 필요한 단계만 실행한다. 검사만 요청받으면 기존 출력을 검사한다. 기존 변환기로 처리할 수 있는 입력은 곧바로 변환하고, 새 형식이나 변환 결함을 조사할 때 원본 구조를 분석한다.
-- 기존 작업 보고서는 `_workspace/`에서 확인한다. 새로운 샘플 출력이나 보고서는 해당 작업을 구분할 수 있는 경로에 둔다.
+- 기존 작업 보고서는 `_workspace/`에서 확인한다. 새로운 샘플 출력이나 보고서는 해당 작업을 구분할 수 있는 경로에 둔다. 완전히 새 입력 세트로 시작할 때는 기존 `_workspace/`를 `_workspace_{YYYYMMDD_HHMM}/`로 옮긴다.
+- 위키 작성·질의·점검은 [위키 절차](../../../plugin/skills/llm-wiki/SKILL.md)를 따른다. `linked/`가 없거나 `raw/`보다 오래됐으면 아래 참조 링크 단계를 먼저 실행한다.
 
 ## 분석과 변환기 수정
 
@@ -46,7 +47,7 @@ uv run --project plugin python plugin/skills/spec-linking/scripts/check_links.py
 uv run --project plugin python plugin/skills/spec-linking/scripts/mk_unresolved.py . _workspace/05_link_unresolved.html
 ```
 
-링크 검사가 끝나면 마지막 명령으로 미해결 참조 점검·수정용 HTML을 만든다(템플릿 `unresolved_tpl.html`이 스크립트와 같은 폴더에 있어야 한다). 사용자가 HTML에서 원문을 확인하고 대상을 지정해 `_workspace/05_link_overrides.json`으로 저장하면, 세 명령을 다시 실행할 때 `--overrides`로 반영된다. 이 파일은 사용자가 확인한 판단이므로 임의로 만들거나 고치지 않는다. 링크 검사에서 `ERROR`가 나오면 생성 결과와 원문을 대조해 원인을 찾는다. 미해결 참조는 [링크 규칙](../../../plugin/skills/spec-linking/SKILL.md)에 따라 원문 근거와 함께 보고하고, 점검용 HTML 경로를 함께 알린다.
+링크 검사가 끝나면 마지막 명령으로 미해결 참조 점검·수정용 HTML을 만든다(템플릿 `unresolved_tpl.html`이 스크립트와 같은 폴더에 있어야 한다). 사용자가 HTML에서 원문을 확인하고 대상을 지정해 `_workspace/05_link_overrides.json`으로 저장하면, 세 명령을 다시 실행할 때 `--overrides`로 반영된다. 이 파일은 사용자가 확인한 판단이므로 임의로 만들거나 고치지 않는다. `warning: override not applied`가 나오면 보고에 함께 적는다. 링크 검사에서 `ERROR`가 나오면 생성 결과와 원문을 대조해 원인을 찾고 도구를 고친다. 검사기를 느슨하게 바꿔 통과시키지 않는다. 미해결 참조는 [링크 규칙](../../../plugin/skills/spec-linking/SKILL.md)에 따라 원문 근거와 함께 보고하고, 점검용 HTML 경로를 함께 알린다.
 
 ## 주제별 묶음
 
@@ -63,4 +64,4 @@ uv run --project plugin spec2md topics raw/38331-i10
 uv run --project plugin python plugin/skills/topic-grouping/scripts/check_scenarios.py raw --json _workspace/04_scenarios_check.json
 ```
 
-실행한 단계별로 처리한 규격 수, 검사 통과와 실패, 남은 경고, 산출물과 보고서 경로를 요약한다.
+실행한 단계별로 처리한 규격 수, 검사 통과와 실패, 규격별 파일 수와 크기 범위, 남은 경고와 정상으로 본 이유, 링크 결과(규격별 resolved·missing 수, 검사 ERROR 0 여부), 산출물과 보고서 경로를 요약한다. `_workspace/`는 지우지 않는다.

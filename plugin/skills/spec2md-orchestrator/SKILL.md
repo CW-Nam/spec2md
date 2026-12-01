@@ -48,6 +48,7 @@ description: "3GPP 규격 .docx를 LLM 위키용 조항·주제별 Markdown raw 
 
 | 상황 | 진행 |
 | --- | --- |
+| 원본 다운로드 요청, 요청한 규격의 docx가 `3gpp-specs/`에 없음 | `3gpp-spec-download` 스킬로 `--output 3gpp-specs`에 받은 뒤 이어서 진행 |
 | 도구가 없음 | 1 → 2 → 3 (→ 4는 요청 시) |
 | 도구가 있고 새 규격만 변환 | 3. 형식이 낯선 규격(새 Release, 다른 WG)이면 그 파일만 1을 먼저 실행 |
 | 특정 변환 규칙 수정 요청("표 변환 고쳐줘") | 2를 해당 규칙 범위로만 실행 → 3을 영향받는 규격만 |
@@ -58,7 +59,7 @@ description: "3GPP 규격 .docx를 LLM 위키용 조항·주제별 Markdown raw 
 | 여러 규격에 걸친 질문·시나리오("초기 접속 실패 분석 묶어줘") | 규격별 주제를 만들지 않고 `raw/scenarios.json`에 시나리오로 쓴다(`topic-grouping` 스킬 `references/scenarios.md`). `check_scenarios.py raw`로 확인한다 |
 | `_workspace/`가 있고 완전히 새 입력 세트 | 기존 `_workspace/`를 `_workspace_{YYYYMMDD_HHMM}/`로 옮기고 새로 시작 |
 
-`3gpp-specs/`가 비어 있으면 사용자에게 docx를 `3gpp-specs/`에 넣어 달라고 요청하고 멈춘다.
+`3gpp-specs/`가 비어 있으면 docx를 `3gpp-specs/`에 직접 넣을지, `3gpp-spec-download` 스킬로 받을지(기본 목록 `specs.txt`, Release 선택) 사용자에게 묻고 멈춘다. 요청한 규격 번호는 실제 파일명과 대조해 릴리스가 포함된 코드(예: `38331-i10`)를 찾는다.
 
 ### 1단계: 형식 분석
 
@@ -98,8 +99,9 @@ description: "3GPP 규격 .docx를 LLM 위키용 조항·주제별 Markdown raw 
    권장 깊이가 규격마다 다르면 `convert`로 규격별로 실행한다.
 2. 전체를 검사한다.
    ```
-   uv run --project "${CLAUDE_PLUGIN_ROOT}" python "${CLAUDE_SKILL_DIR}/scripts/check_all.py" --specs specs --raw raw --ws _workspace --phase 03
+   uv run --project "${CLAUDE_PLUGIN_ROOT}" python "${CLAUDE_SKILL_DIR}/scripts/check_all.py" --specs 3gpp-specs --raw raw --ws _workspace --phase 03
    ```
+   일부 규격만 변환했다면 `batch`와 `check_all.py`에 같은 `--only 38331-i10,38300-i00`을 붙인다. 변환 CLI의 실패 목록과 `_workspace/03_check_summary.json`을 함께 확인하고, 실패한 출력은 이후 단계에서 완료본으로 취급하지 않는다.
 3. FAIL·NO_OUTPUT·CHECK_ERROR가 있는 규격만 `subagent_type: "spec2md:conversion-checker"`로 단발 진단을 맡긴다(규격이 여럿이면 한 메시지에서 병렬로 호출). 보고서는 `_workspace/03_checker_report_{spec}.md`에 쓰게 한다.
 4. 진단 결과 도구를 고쳐야 하면 2단계로 돌아간다. developer가 아직 살아 있으면 SendMessage로 이어서 지시하고, 종료됐으면 같은 유형을 새 이름(`developer2`)으로 실행한 뒤 변경 요약 경로를 넘긴다. 수정한 뒤에는 영향받는 규격만 `--only`로 다시 검사한다. 원래 PASS였던 규격도 하나 이상 다시 검사해 회귀가 없는지 확인한다.
 
@@ -109,7 +111,7 @@ description: "3GPP 규격 .docx를 LLM 위키용 조항·주제별 Markdown raw 
 
 3단계에서 PASS한 규격을 대상으로 한다. 재변환했다면 항상 전체를 다시 링크한다(역참조 절이 규격 사이에 걸쳐 있다).
 
-1. 링크를 만든다. `--overrides`는 사용자가 점검 HTML에서 고른 대상이다(파일이 없으면 무시).
+1. 링크를 만든다. `--overrides`는 사용자가 점검 HTML에서 고른 대상이다(파일이 없으면 무시). 사용자가 원문을 확인한 판단이므로 이 파일을 임의로 만들거나 고치지 않는다. 링크 CLI는 입력의 manifest를 모두 읽으므로, 실패한 변환의 잔여 출력이 `raw/`에 있으면 먼저 해결한다.
    ```
    uv run --project "${CLAUDE_PLUGIN_ROOT}" spec2md link raw -o linked --overrides _workspace/05_link_overrides.json
    ```
@@ -128,7 +130,7 @@ description: "3GPP 규격 .docx를 LLM 위키용 조항·주제별 Markdown raw 
 
 **실행 모드:** 규격 5개 이하면 서브에이전트 위임, 6개 이상이면 워크플로 조율
 
-사용자가 주제별 묶음을 요청했을 때만 실행한다. 3단계에서 PASS한 규격만 대상으로 한다.
+사용자가 주제별 묶음을 요청했을 때만 실행한다. 3단계에서 PASS한 규격만 대상으로 한다. 이미 `topics.json`이 있으면 기존 주제 ID를 유지한다.
 
 - **5개 이하**: 한 메시지에서 규격마다 `Agent(subagent_type: "spec2md:topic-curator", prompt: "topic-grouping 스킬로 raw/{spec}/topics/topics.json을 작성하고 check_topics.py로 확인하라")`를 호출한다.
 - **6개 이상**: Workflow에 다음 스크립트를 넘기고 `args: { specs: [PASS한 규격 코드 배열] }`을 전달한다.
@@ -156,6 +158,12 @@ return { done, failed }
 ```
 
 완료 알림을 받은 뒤 `ok`인 규격마다 `uv run --project "${CLAUDE_PLUGIN_ROOT}" spec2md topics raw/{spec}/`를 실행해 주제 파일을 만든다. 워크플로 `runId`는 `_workspace/run_meta.json`에 기록한다. 일부만 다시 실행할 때 `resumeFromRunId`로 재개할 수 있다.
+
+여러 규격에 걸친 질문은 규격별 주제로 만들지 않고 `raw/scenarios.json`에 쓴다. 새로 만들려는 규격별 주제가 기존 주제의 합집합과 같으면 만들지 않는다. 시나리오를 고쳤거나 주제 ID를 없애거나 바꿨으면 시나리오를 검사한다.
+
+```
+uv run --project "${CLAUDE_PLUGIN_ROOT}" python "${CLAUDE_PLUGIN_ROOT}/skills/topic-grouping/scripts/check_scenarios.py" raw --json _workspace/04_scenarios_check.json
+```
 
 ### 5단계: 보고
 
